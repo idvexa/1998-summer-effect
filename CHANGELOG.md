@@ -1,8 +1,18 @@
 # 《1998年的夏天》变更记录
 
-同步任务：2026-11-05-information-system-ordering-fix · 2026-11-05（Asia/Singapore）
+同步任务：2026-11-05-private-github-sync-plan · 2026-11-05（Asia/Singapore）
 
 编译、运行、视觉观察和用户验收分开记录；历史回填不视为本轮重测。
+
+## 2026-11-05 · 2026-11-05-private-github-sync-plan
+
+只读核对Git/GitHub并形成待确认的私仓同步方案；本机idvexa认证有效，GitHub应用未安装，未创建远程或上传，胶片C1状态不变。
+
+版本：Visible Candidate 1 / C1（实验，未验收）；产品版本不变；仅本地协作方案和记录提交。
+
+- `docs/GITHUB_SYNC_PLAN.md`：写明认证现状、待配置事项、源码与证据范围、凭据排除、完整历史/回退和确认后的具体流程；原因：让用户与ChatGPT按同一commit读取可审查状态；测试：本机GCM现有账号经只读GET /user返回200；本地记录检查通过；没有测试仓库写入或ChatGPT私仓读取。
+- `docs/evidence/github-plan-20261105/`：保存去除凭据值的环境、历史检查和源码保护事实；原因：区分本机认证、应用连接和远程读写能力；测试：4提交/88 blob的高置信规则未命中，57+55+55既有文件不变；规则检查不等同完整安全审计。
+- `PROJECT_MASTER.md / PROJECT_STATUS.md / CHANGELOG.md / docs/records/`：按本轮计划任务同步，保留C1未保存未验收事实；原因：每次任务结束更新统一入口；测试：随后执行record/check；不修改胶片源码或原始工程。
 
 ## 2026-11-05 · 2026-11-05-information-system-ordering-fix
 

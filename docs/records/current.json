@@ -1,29 +1,29 @@
 {
-  "task_id": "2026-11-05-information-system-ordering-fix",
+  "task_id": "2026-11-05-private-github-sync-plan",
   "date": "2026-11-05",
-  "summary": "信息系统最终复核：修复追加日志排序缺陷，补充跨持久化一致性测试；产品仍是未验收C1，无算法/图片/版本变化。",
-  "scope": "只建立信息管理与协作机制；只读核对当前工程、整理既有证据，初始化本地Git；不保存像塑场景、不改参数、不编译/预览新效果、不创建远程或上传。",
+  "summary": "只读核对Git/GitHub并形成待确认的私仓同步方案；本机idvexa认证有效，GitHub应用未安装，未创建远程或上传，胶片C1状态不变。",
+  "scope": "检查现有Git、项目记录与GitHub连接；只写本地方案和任务记录；远程创建、origin配置、上传、算法变更均等待用户确认，当前不执行。",
   "product_version": "Visible Candidate 1 / C1（实验，未验收）",
   "product_state": "C1尚未完成第二轮收敛或用户验收。官方回读is_saved=true但is_changed=true、scene_dirty=true；磁盘场景与编辑器控制值不一致。当前夜景输入、freezeTime=true仍保留。本轮未保存或恢复这些状态。",
-  "version_change": "产品版本不变；仅新增项目记录/同步机制与本地版本控制起点",
+  "version_change": "产品版本不变；仅本地协作方案和记录提交",
   "changes": [
     {
-      "file": "tools/project_sync.py",
-      "change": "任务日志按recorded_at再按task_id稳定排序，消除新任务在保存前后顺序不同",
-      "reason": "最终delivery记录的task_id排序早于已有记录，暴露CHANGELOG不同步；此前两次check通过并未覆盖该情况",
-      "test_result": "临时文档项目回归：先渲染再持久化与持久化后重渲染三文档完全一致"
+      "file": "docs/GITHUB_SYNC_PLAN.md",
+      "change": "写明认证现状、待配置事项、源码与证据范围、凭据排除、完整历史/回退和确认后的具体流程",
+      "reason": "让用户与ChatGPT按同一commit读取可审查状态",
+      "test_result": "本机GCM现有账号经只读GET /user返回200；本地记录检查通过；没有测试仓库写入或ChatGPT私仓读取"
+    },
+    {
+      "file": "docs/evidence/github-plan-20261105/",
+      "change": "保存去除凭据值的环境、历史检查和源码保护事实",
+      "reason": "区分本机认证、应用连接和远程读写能力",
+      "test_result": "4提交/88 blob的高置信规则未命中，57+55+55既有文件不变；规则检查不等同完整安全审计"
     },
     {
       "file": "PROJECT_MASTER.md / PROJECT_STATUS.md / CHANGELOG.md / docs/records/",
-      "change": "以修复后的生成器重建三份最终核心记录，明确早先追加检查失败及本次更正",
-      "reason": "保证对ChatGPT交付的状态一致且不掩盖失败",
-      "test_result": "本次record后运行check核验；历史任务日志保持原样"
-    },
-    {
-      "file": "docs/evidence/information-system/ordering-regression.json",
-      "change": "保存真实缺陷、修复及回归证据",
-      "reason": "让记录自动化本身也可审计",
-      "test_result": "仅文档临时目录读写，不运行像塑或图像算法"
+      "change": "按本轮计划任务同步，保留C1未保存未验收事实",
+      "reason": "每次任务结束更新统一入口",
+      "test_result": "随后执行record/check；不修改胶片源码或原始工程"
     }
   ],
   "verification": [
@@ -62,26 +62,6 @@
       ]
     },
     {
-      "status": "已实际验证",
-      "kind": "本地Git",
-      "claim": "此前无Git，现已本地初始化codex/project-records，未创建远程。",
-      "evidence": [
-        "docs/evidence/information-system/git-initialization.json"
-      ]
-    },
-    {
-      "status": "已实际验证",
-      "kind": "记录自动化",
-      "claim": "记录脚本已实际运行。初始同步及防覆盖检查通过；最终追加时发现CHANGELOG排序缺陷，现已修复并通过跨持久化回归。审计ZIP-001已校验；最终修订包在本地提交后导出，收据见docs/audits。工具不替代画质判断或跨聊天读取。",
-      "evidence": [
-        "tools/project_sync.py",
-        "docs/evidence/information-system/records-validation.json",
-        "docs/evidence/information-system/ordering-regression.json",
-        "docs/evidence/information-system/final-integrity.json",
-        "docs/audits/1998-Summer-InfoSystem-20261105-001.json"
-      ]
-    },
-    {
       "status": "尚未验证",
       "kind": "画质验收",
       "claim": "用户尚未验收Visible C1；计划的第二轮颗粒收敛与后续场景回归未做。",
@@ -111,6 +91,53 @@
         "docs/evidence/information-system/current-mcp.json",
         "Assets/Scripts/FilmProbe.ts"
       ]
+    },
+    {
+      "status": "已实际验证",
+      "kind": "Git与文档检查",
+      "claim": "检查起点为f1b6f21、codex/project-records、4个提交、工作区干净、remote为空，三份记录检查通过。",
+      "evidence": [
+        "docs/evidence/github-plan-20261105/environment.json"
+      ]
+    },
+    {
+      "status": "已实际验证",
+      "kind": "本机GitHub认证",
+      "claim": "GCM已保存idvexa账号，禁用交互后使用现有凭据只读访问GitHub用户API返回200；没有输出或保存凭据。",
+      "evidence": [
+        "docs/evidence/github-plan-20261105/environment.json"
+      ]
+    },
+    {
+      "status": "已实际验证",
+      "kind": "应用发现",
+      "claim": "GitHub应用查询installed=false，现有连接器身份调用Unknown tool；未安装或授权，未证明ChatGPT可读取目标私仓。",
+      "evidence": [
+        "docs/evidence/github-plan-20261105/environment.json"
+      ]
+    },
+    {
+      "status": "已实际验证",
+      "kind": "推送准备的有限检查",
+      "claim": "可达历史88个blob中74个文本按所列高置信格式检查未命中；没有跟踪敏感文件名候选或已忽略但仍被跟踪的文件。不是完整敏感信息排除证明。",
+      "evidence": [
+        "docs/evidence/github-plan-20261105/environment.json",
+        "docs/evidence/github-plan-20261105/source-preservation.json"
+      ]
+    },
+    {
+      "status": "尚未验证",
+      "kind": "远程端到端",
+      "claim": "私仓创建/写入、push、远端哈希回读、ChatGPT读取源码/图片和云端CI均未测试，也未配置。",
+      "evidence": []
+    },
+    {
+      "status": "存在问题",
+      "kind": "资料可移植性",
+      "claim": "部分证据在仓库目录外及本机绝对路径下；当前check依赖本机文件，不能直接用于GitHub Actions。方案提出复制证据和新增相对路径索引，尚未执行。",
+      "evidence": [
+        "docs/GITHUB_SYNC_PLAN.md"
+      ]
     }
   ],
   "parameters": [
@@ -132,13 +159,16 @@
     "场景未保存、冻结颗粒、夜景源未恢复；本轮信息整理不擅自修改。",
     "原生Bloom实际运行clamp与输入输出颜色域未核实；没有可靠同景胶片标定。",
     "有损预览PNG和夜景宽度变化限制严格原帧对照；原输入缺失细节不可恢复。",
-    "历史早期V0.1原目录曾有与旧清单不符的记录；本轮只复核明确列出的Visible/V02/V011，不扩展成所有早期版本均已证明一致。"
+    "历史早期V0.1原目录曾有与旧清单不符的记录；本轮只复核明确列出的Visible/V02/V011，不扩展成所有早期版本均已证明一致。",
+    "GitHub应用未安装；本机已认证不能代替ChatGPT的私仓权限。",
+    "当前远程仓库未创建；仓库归属/名称、Private与证据上传范围待用户确认。",
+    "GitHub无法读取仓库外E盘资料，当前记录工具尚未适配云端路径。"
   ],
   "next_actions": [
-    "P0：用户/ChatGPT阅读三份核心记录或本次审计ZIP，确认对当前C1现场和未验证项理解一致；本轮信息机制任务已完成，不继续画质开发。",
-    "P0（后续开发任务）：先记录/解决未保存场景与冻结预览状态，避免覆盖当前现场；再依据用户与ChatGPT方向决定C1是否继续。",
-    "P1（待后续范围确认）：人物颗粒收敛及肤色层次、三场景复核；计划的第二轮尚未实施。",
-    "P2：补齐颜色域/Bloom实值、无损读回与多肤色/真机证据；完整任务A已取消，不自动恢复。"
+    "P0：向用户报告认证状态与待确认方案；确认前不创建远程、不上传。",
+    "P0（确认后）：确认仓库归属/名称/Private、GitHub应用授权范围和证据上传范围，更新协作约定后实施。",
+    "P1（确认后）：准备相对路径证据索引与明确的上传清单，保留历史提交，首次push后核对远端SHA并实测ChatGPT读取。",
+    "P2：按用户后续任务处理C1场景保存和画质验收；本轮不继续算法优化。"
   ],
   "audit_sources": [
     {
@@ -173,18 +203,15 @@
   "evidence_sha256": {
     "../Outputs/capture-observations.json": "2d12e620cb874121c14cd8922ee4ba663a7a6019f771716ff8c32301817a2e64",
     "Assets/Scripts/FilmProbe.ts": "34d01afc185a477bb49715318e8ec7635e1e7d69b8e7a82d7e56e784a6d2bca7",
-    "docs/audits/1998-Summer-InfoSystem-20261105-001.json": "0d4d85adc696a8eca5d0d212711f5068936cf79798ff713c6f784a0ef1978d83",
+    "docs/GITHUB_SYNC_PLAN.md": "523f59da5afcd64bbf8ff2f4788743694e384747b0859ea1a4bb1f7d57a53afe",
+    "docs/evidence/github-plan-20261105/environment.json": "18682958b37d098484ee78799738d5a42241c4cf579d6d5799fe866d792bc765",
+    "docs/evidence/github-plan-20261105/source-preservation.json": "9562e3cf274860655ada89d5fefabdb945c2e4655b123b5430a08d7910187f09",
     "docs/evidence/information-system/current-mcp.json": "e9dcc9883270815617836b93255e6e11cf85d663353dc10f32a99bed429a4238",
     "docs/evidence/information-system/current-source-hashes.json": "79f424445bed90d24698820746b2299f2bb4071059e612a98a42ab7245b1babb",
     "docs/evidence/information-system/existing-media-hashes.json": "cdc5dc20b19ccd44f334c55310cb14807e42b24d66f87e0cd03054a4c60b83d7",
-    "docs/evidence/information-system/final-integrity.json": "9f4e8fa87d1711ec11246a852c4d067395b5b51f74251b5f89e12fda36ba08d2",
-    "docs/evidence/information-system/git-initialization.json": "ae2caa84519c7dfbc803c5aa3192525ffd46c06f6e854be8878f654bb1c84c0b",
     "docs/evidence/information-system/historical-compile-evidence.json": "1f04d9e2e9610100f38535e12269bdaae67a1d083b37c59673fab1d3f340432f",
-    "docs/evidence/information-system/ordering-regression.json": "a8823b46c185765438130eec9a96bb0c049285b6cee1fb2d6ccabe87ed17fc40",
-    "docs/evidence/information-system/records-validation.json": "684e0fa2140a17d8a79a503ca340cf1d54b3597afc57b0178c15c21f4f8f398a",
     "docs/evidence/information-system/saved-scene-excerpt.json": "83a7180cbce48d6204ce0d33490cbfad98210624c87cf2952e1e94d8863e05d6",
-    "docs/evidence/information-system/source-preservation-check.json": "9c1b279321fef1f3f0432d6a193d5d69a97eb92889e45ecd282136e483335069",
-    "tools/project_sync.py": "619c727c0e3349c15b757c55b196efea23e24dd97bf2d1a0d74fca9aa5c753ba"
+    "docs/evidence/information-system/source-preservation-check.json": "9c1b279321fef1f3f0432d6a193d5d69a97eb92889e45ecd282136e483335069"
   },
-  "recorded_at": "2026-11-05T00:20:37+08:00"
+  "recorded_at": "2026-11-05T00:40:39+08:00"
 }

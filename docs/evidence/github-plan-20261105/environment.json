@@ -1,0 +1,32 @@
+{
+  "date": "2026-11-05",
+  "scope": "Read-only checks and local documentation. No remote created, no origin configured, no upload, no shader changes.",
+  "initial_git": {"branch":"codex/project-records","head":"f1b6f21","commits":4,"working_tree_clean":true,"remotes":[]},
+  "tools": {"git":"2.54.0.windows.1","gcm":"2.7.3","git_lfs":"3.7.1","gh_installed":false,"credential_helper":"manager"},
+  "authentication": {
+    "stored_gcm_accounts":["idvexa"],
+    "noninteractive_existing_credential_available":true,
+    "read_only_user_api_http_status":200,
+    "authenticated_login":"idvexa",
+    "oauth_scopes_header":["gist","repo","workflow"],
+    "credentials_printed_or_saved":false,
+    "private_repo_creation_or_push_tested":false,
+    "browser_session_tested":false
+  },
+  "application": {
+    "github_plugin_search_installed":false,
+    "connection_calls":"get_user_login and list_installed_accounts returned Unknown tool",
+    "installation_or_oauth_performed":false,
+    "chatgpt_private_repo_read_access_verified":false
+  },
+  "tracked_content": {"files":84,"largest_bytes":4679957,"largest_file":"V0.1交付/V01_实际人像预览.mp4","sensitive_filename_candidates":[],"tracked_ignored_files":[]},
+  "history_pattern_check": {
+    "commits":4,"unique_blobs":88,"text_blobs":74,"high_confidence_findings":[],
+    "categories":["private key headers","GitHub token formats","OpenAI token formats","AWS access key format","Slack token formats"],
+    "match_values_printed":false,
+    "limitation":"Known-pattern scan only; not proof that all sensitive information is absent."
+  },
+  "records_check":{"status":"passed","task_id":"2026-11-05-information-system-ordering-fix"},
+  "engine_status":{"path":"E:/XiangsuProjects/1998-Summer-Visible-20261104/Visible-Test","is_saved":true,"is_changed":true,"scene_dirty":true},
+  "not_executed":["create repository","add remote","push","install gh","install/connect GitHub plugin","change ignore rules","save scene","edit algorithms"]
+}
