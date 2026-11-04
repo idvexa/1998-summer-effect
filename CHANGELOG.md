@@ -1,8 +1,18 @@
 # 《1998年的夏天》变更记录
 
-同步任务：2026-11-05-information-system-verified · 2026-11-05（Asia/Singapore）
+同步任务：2026-11-05-information-system-delivery · 2026-11-05（Asia/Singapore）
 
 编译、运行、视觉观察和用户验收分开记录；历史回填不视为本轮重测。
+
+## 2026-11-05 · 2026-11-05-information-system-delivery
+
+统一项目信息机制交付：三份核心记录、固定同步流程、本地Git与完整审计ZIP已建立并验证；保持C1未保存、未验收状态，不改算法和图片。
+
+版本：Visible Candidate 1 / C1（实验，未验收）；产品版本不变；仅新增项目记录/同步机制与本地版本控制起点。
+
+- `PROJECT_MASTER.md / PROJECT_STATUS.md / CHANGELOG.md / docs/records/`：完成最终同步，补记实际审计收据和信息工具验证结果；原因：本次任务完成时统一三个记录入口；测试：record/check通过；已有源码与媒体哈希不变。
+- `docs/audits/1998-Summer-InfoSystem-20261105-001.json`：登记120项完整审计ZIP的路径、SHA-256和来源Git提交61d59a9；实际ZIP放在E盘导出目录；原因：供ChatGPT离线独立核对源码、参数、原输入与既有输出；测试：ZIP CRC和118个文件的SHA-256逐一通过；未重新编码图片。
+- `.git / AGENTS.md / tools/project_sync.py / docs/SYNC_WORKFLOW.md`：本地分支codex/project-records建立记录基线和后续交付约定；原因：长期追踪与交接，保持原工程和历史版本；测试：无远程；两项拒绝/防覆盖检查通过；这不是产品升级。
 
 ## 2026-11-05 · 2026-11-05-information-system-verified
 

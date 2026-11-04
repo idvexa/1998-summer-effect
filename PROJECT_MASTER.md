@@ -36,7 +36,7 @@
 
 ## 当前实现快照
 
-同步任务：2026-11-05-information-system-verified · 2026-11-05（Asia/Singapore）
+同步任务：2026-11-05-information-system-delivery · 2026-11-05（Asia/Singapore）
 
 实现版本：Visible Candidate 1 / C1（实验，未验收）。C1尚未完成第二轮收敛或用户验收。官方回读is_saved=true但is_changed=true、scene_dirty=true；磁盘场景与编辑器控制值不一致。当前夜景输入、freezeTime=true仍保留。本轮未保存或恢复这些状态。
 

@@ -1,6 +1,6 @@
 # 《1998年的夏天》项目状态
 
-同步任务：2026-11-05-information-system-verified · 2026-11-05（Asia/Singapore）
+同步任务：2026-11-05-information-system-delivery · 2026-11-05（Asia/Singapore）
 
 当前版本：Visible Candidate 1 / C1（实验，未验收）
 
@@ -15,7 +15,7 @@
 - [既有媒体完整性] 人物/室内/夜景旧版及C1共6张独立PNG和对应6段MP4已存在，本轮只读取与哈希，没有生成图片。；证据：docs/evidence/information-system/existing-media-hashes.json, ../Outputs/capture-observations.json
 - [版本保护] 信息任务开始前的Visible 57文件及原V02/V011各55受检文件未变化；新增文档/Git不属于旧清单。；证据：docs/evidence/information-system/source-preservation-check.json
 - [本地Git] 此前无Git，现已本地初始化codex/project-records，未创建远程。；证据：docs/evidence/information-system/git-initialization.json
-- [记录自动化] record/check已实际运行；缺证据的已验证声明和覆盖旧任务日志被拒绝，失败时三份文档不变。审计导出将在最终本地提交后生成并独立校验。；证据：tools/project_sync.py, docs/evidence/information-system/records-validation.json
+- [记录自动化] record/check及完整audit均实际运行。缺证据的已验证声明和旧任务覆盖被拒绝；失败时核心文档不变。ZIP包含工程源码、参数/状态、既有输入与输出、差异和Git定位，文件完整性通过。该工具不自动判断画质或读取另一聊天。；证据：tools/project_sync.py, docs/evidence/information-system/records-validation.json, docs/evidence/information-system/final-integrity.json, docs/audits/1998-Summer-InfoSystem-20261105-001.json
 
 ## 仅代码实现
 
@@ -41,7 +41,7 @@
 
 ## 下一步与优先级
 
-- P0：完成并验收本轮信息系统、把审计ZIP交给ChatGPT；不继续画质开发。
+- P0：用户/ChatGPT阅读三份核心记录或本次审计ZIP，确认对当前C1现场和未验证项理解一致；本轮信息机制任务已完成，不继续画质开发。
 - P0（后续开发任务）：先记录/解决未保存场景与冻结预览状态，避免覆盖当前现场；再依据用户与ChatGPT方向决定C1是否继续。
 - P1（待后续范围确认）：人物颗粒收敛及肤色层次、三场景复核；计划的第二轮尚未实施。
 - P2：补齐颜色域/Bloom实值、无损读回与多肤色/真机证据；完整任务A已取消，不自动恢复。
