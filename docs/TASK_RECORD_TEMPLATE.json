@@ -1,0 +1,22 @@
+{
+  "task_id": "REPLACE_WITH_UNIQUE_TASK_ID",
+  "date": "YYYY-MM-DD",
+  "summary": "填写本次实际交付，不把计划写为完成",
+  "scope": "用户授权范围及本次明确不做的事项",
+  "product_version": "当前实际实现版本，候选未验收要注明",
+  "product_state": "工程保存状态、画质验收状态、是否存在中断工作",
+  "version_change": "是否实际改变产品版本；文档提交不是产品升级",
+  "changes": [
+    {"file": "实际文件路径", "change": "具体改动", "reason": "原因/用户授权", "test_result": "测试类型、结果及限制"}
+  ],
+  "verification": [
+    {"status": "尚未验证", "kind": "编译/运行/视觉观察/用户验收/真机性能等具体类型", "claim": "单项结论及范围", "evidence": []}
+  ],
+  "parameters": ["记录代码默认值、编辑器值、实际运行读回值的区别；未知项不要猜测"],
+  "pipeline": ["按实际执行顺序填写模块与启用状态"],
+  "issues": ["未解决问题及影响"],
+  "next_actions": ["P0/P1/P2：下一步及授权边界"],
+  "audit_sources": [
+    {"path": "已存在的文件或目录", "archive_prefix": "Evidence/UniqueRole"}
+  ]
+}

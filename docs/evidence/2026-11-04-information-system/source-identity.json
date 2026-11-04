@@ -1,0 +1,16 @@
+{
+  "1998胶片成像.omtl": {
+    "sha256": "ee29df311dc551b312f97df317755daffca02852328c6dc5da33f913657601a8",
+    "md5": "afa8fee3518b8f381bfaccd2d47a1fc5",
+    "bytes": 7585,
+    "equals_candidate_readable_copy": true,
+    "representation": "text"
+  },
+  "1998胶片颗粒.omtl": {
+    "sha256": "c1ab3395b6155f880f506b5ea3d246d7e8ccb2fd79a60034edc09fbcb23f9bac",
+    "md5": "e3dba73567bec81bd308aa998f73f23d",
+    "bytes": 2838,
+    "equals_candidate_readable_copy": true,
+    "representation": "text"
+  }
+}

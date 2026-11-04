@@ -1,0 +1,17 @@
+{
+  "scope": "Checks only files present before information-system work; new records/Git are intentional additions. No engine save/render/algorithm edit during this task.",
+  "checks": {
+    "E:\\XiangsuProjects\\1998-Summer-Visible-20261104\\Visible-Test": {
+      "checked_files": 57,
+      "changed": []
+    },
+    "E:\\XiangsuProjects\\1998-Summer-V02-20261104\\V02-Test": {
+      "checked_files": 55,
+      "changed": []
+    },
+    "E:\\XiangsuProjects\\1998-Summer-V011-20261104\\V011-Test": {
+      "checked_files": 55,
+      "changed": []
+    }
+  }
+}

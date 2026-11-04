@@ -1,0 +1,20 @@
+[
+  {
+    "guid": {
+      "a": "1f54fcf7-1512-2b2c-2e87-8513a89bc270",
+      "b": ""
+    },
+    "extraType": "ResItemMaterialOmtl",
+    "name": "1998胶片颗粒",
+    "version": "0.6.0",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "references": [],
+    "currAuslVersion": "1.0.0"
+  }
+]

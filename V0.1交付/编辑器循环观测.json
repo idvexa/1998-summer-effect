@@ -1,0 +1,32 @@
+{
+  "measurement": "editor script update loop only; not GPU or mobile fps",
+  "source": "preview_env_sky",
+  "foreground": true,
+  "baseline_definition": "effectOn=false; custom postprocess passes still present",
+  "off": [
+    {
+      "frames": 17,
+      "seconds": 2.0320000648498535,
+      "updates_per_second": 8.366141465283933
+    },
+    {
+      "frames": 20,
+      "seconds": 2.0409998893737793,
+      "updates_per_second": 9.799118610504388
+    }
+  ],
+  "on": [
+    {
+      "frames": 20,
+      "seconds": 2.0260000228881836,
+      "updates_per_second": 9.871668200422233
+    },
+    {
+      "frames": 21,
+      "seconds": 2.008000135421753,
+      "updates_per_second": 10.458166625366903
+    }
+  ],
+  "limitation": "short windows include transition boundary; cannot determine effect cost or pass real-time/mobile acceptance",
+  "mobile_tested": false
+}

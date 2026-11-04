@@ -1,0 +1,482 @@
+{
+  "imaging": {
+    "kind": "sceneObject",
+    "name": "1998年的夏天",
+    "guid": "s7",
+    "visible": true,
+    "components": [
+      {
+        "kind": "component",
+        "type": "Transform",
+        "guid": "c9",
+        "properties": {
+          "enabled": true,
+          "localPosition": {
+            "x": 0,
+            "y": 0,
+            "z": 40
+          },
+          "localScale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          },
+          "eulerAngle": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          }
+        }
+      },
+      {
+        "kind": "component",
+        "type": "Camera",
+        "guid": "c10",
+        "properties": {
+          "enabled": true,
+          "renderLayer": {
+            "hexadecimal": 1
+          },
+          "renderTexture": {
+            "guid": "r1"
+          },
+          "depthRenderTexture": {
+            "guid": "null"
+          },
+          "enableMask": false,
+          "maskTexture": {
+            "guid": "r2"
+          },
+          "renderOrder": 0,
+          "viewport": {
+            "x": 0,
+            "y": 0,
+            "width": 1,
+            "height": 1
+          },
+          "cameraType": {
+            "type": "Enum",
+            "data": "PERSPECTIVE",
+            "options": [
+              "PERSPECTIVE",
+              "ORTHO"
+            ]
+          },
+          "orthoHeight": 1,
+          "physicalFovy": false,
+          "fov": 60,
+          "near": 0.1,
+          "far": 1000,
+          "clearType": {
+            "type": "Enum",
+            "data": "DEPTH",
+            "options": [
+              "COLOR_DEPTH",
+              "COLOR",
+              "DEPTH",
+              "DEPTH_STENCIL",
+              "COLOR_DEPTH_STENCIL",
+              "DONT",
+              "STENCIL",
+              "COLOR_STENCIL",
+              "TEXTURE",
+              "TEXTURE_DEPTH"
+            ]
+          },
+          "clearColor": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 1
+          },
+          "inputTexture": {
+            "guid": "null"
+          }
+        }
+      },
+      {
+        "kind": "component",
+        "type": "PostProcess",
+        "guid": "c11",
+        "properties": {
+          "enabled": true,
+          "postProcessList": [
+            {
+              "type": "Enum",
+              "data": "Custom",
+              "options": [
+                "Bloom",
+                "FXAA",
+                "ChromaticAberration",
+                "Distort",
+                "Grain",
+                "Vignette",
+                "LensFlare",
+                "MotionBlur",
+                "BokehBlur",
+                "Custom"
+              ]
+            }
+          ],
+          "custom": {
+            "enabled": true,
+            "_material": {
+              "guid": "r6"
+            },
+            "_passGraphMaterial": null
+          }
+        }
+      },
+      {
+        "kind": "component",
+        "type": "FilmProbe",
+        "guid": "c12",
+        "properties": {
+          "enabled": true,
+          "resGuid": "r7",
+          "effectOn": true,
+          "colorOn": true,
+          "grainOn": true,
+          "bloomOn": true,
+          "halationOn": true,
+          "strength": 1,
+          "colorStrength": 1,
+          "exposure": 0.05,
+          "grainStrength": 0.6,
+          "grainSize": 1,
+          "bloomStrength": 0.22,
+          "halationStrength": 0.35,
+          "glowScale": 1,
+          "diagnosticMode": 0,
+          "freezeTime": true,
+          "profile": false,
+          "material": {
+            "guid": "r6"
+          },
+          "grainMaterial": {
+            "guid": "r8"
+          },
+          "bloomHost": {
+            "guid": "r9"
+          }
+        }
+      }
+    ],
+    "componentTypes": [
+      "Transform",
+      "Camera",
+      "PostProcess",
+      "FilmProbe"
+    ],
+    "childCount": 0,
+    "renderOrder": 4
+  },
+  "bloom": {
+    "kind": "sceneObject",
+    "name": "光学泛光",
+    "guid": "s9",
+    "visible": true,
+    "components": [
+      {
+        "kind": "component",
+        "type": "Transform",
+        "guid": "c13",
+        "properties": {
+          "enabled": true,
+          "localPosition": {
+            "x": 0,
+            "y": 0,
+            "z": 40
+          },
+          "localScale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          },
+          "eulerAngle": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          }
+        }
+      },
+      {
+        "kind": "component",
+        "type": "Camera",
+        "guid": "c14",
+        "properties": {
+          "enabled": true,
+          "renderLayer": {
+            "hexadecimal": 1
+          },
+          "renderTexture": {
+            "guid": "r1"
+          },
+          "depthRenderTexture": {
+            "guid": "null"
+          },
+          "enableMask": false,
+          "maskTexture": {
+            "guid": "r2"
+          },
+          "renderOrder": 0,
+          "viewport": {
+            "x": 0,
+            "y": 0,
+            "width": 1,
+            "height": 1
+          },
+          "cameraType": {
+            "type": "Enum",
+            "data": "PERSPECTIVE",
+            "options": [
+              "PERSPECTIVE",
+              "ORTHO"
+            ]
+          },
+          "orthoHeight": 1,
+          "physicalFovy": false,
+          "fov": 60,
+          "near": 0.1,
+          "far": 1000,
+          "clearType": {
+            "type": "Enum",
+            "data": "DEPTH",
+            "options": [
+              "COLOR_DEPTH",
+              "COLOR",
+              "DEPTH",
+              "DEPTH_STENCIL",
+              "COLOR_DEPTH_STENCIL",
+              "DONT",
+              "STENCIL",
+              "COLOR_STENCIL",
+              "TEXTURE",
+              "TEXTURE_DEPTH"
+            ]
+          },
+          "clearColor": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 1
+          },
+          "inputTexture": {
+            "guid": "null"
+          }
+        }
+      },
+      {
+        "kind": "component",
+        "type": "PostProcess",
+        "guid": "c15",
+        "properties": {
+          "enabled": true,
+          "postProcessList": [
+            {
+              "type": "Enum",
+              "data": "Bloom",
+              "options": [
+                "Bloom",
+                "FXAA",
+                "ChromaticAberration",
+                "Distort",
+                "Grain",
+                "Vignette",
+                "LensFlare",
+                "MotionBlur",
+                "BokehBlur",
+                "Custom"
+              ]
+            }
+          ],
+          "bloom": {
+            "enabled": true,
+            "pBloomColor": {
+              "r": 1,
+              "g": 1,
+              "b": 1,
+              "a": 1
+            },
+            "pBloomIntensity": 0.242,
+            "pBloomThreshold": 0.88,
+            "pBloomSoftknee": 0.15,
+            "pBloomClamp": 65513,
+            "pBloomAnamorphicRatio": 0,
+            "pBloomFastMode": true,
+            "pBloomDiffuse": 2.5
+          }
+        }
+      }
+    ],
+    "componentTypes": [
+      "Transform",
+      "Camera",
+      "PostProcess"
+    ],
+    "childCount": 0,
+    "renderOrder": 5
+  },
+  "grain": {
+    "kind": "sceneObject",
+    "name": "胶片颗粒",
+    "guid": "s11",
+    "visible": true,
+    "components": [
+      {
+        "kind": "component",
+        "type": "Transform",
+        "guid": "c16",
+        "properties": {
+          "enabled": true,
+          "localPosition": {
+            "x": 0,
+            "y": 0,
+            "z": 40
+          },
+          "localScale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          },
+          "eulerAngle": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          }
+        }
+      },
+      {
+        "kind": "component",
+        "type": "Camera",
+        "guid": "c17",
+        "properties": {
+          "enabled": true,
+          "renderLayer": {
+            "hexadecimal": 1
+          },
+          "renderTexture": {
+            "guid": "r1"
+          },
+          "depthRenderTexture": {
+            "guid": "null"
+          },
+          "enableMask": false,
+          "maskTexture": {
+            "guid": "r2"
+          },
+          "renderOrder": 0,
+          "viewport": {
+            "x": 0,
+            "y": 0,
+            "width": 1,
+            "height": 1
+          },
+          "cameraType": {
+            "type": "Enum",
+            "data": "PERSPECTIVE",
+            "options": [
+              "PERSPECTIVE",
+              "ORTHO"
+            ]
+          },
+          "orthoHeight": 1,
+          "physicalFovy": false,
+          "fov": 60,
+          "near": 0.1,
+          "far": 1000,
+          "clearType": {
+            "type": "Enum",
+            "data": "DEPTH",
+            "options": [
+              "COLOR_DEPTH",
+              "COLOR",
+              "DEPTH",
+              "DEPTH_STENCIL",
+              "COLOR_DEPTH_STENCIL",
+              "DONT",
+              "STENCIL",
+              "COLOR_STENCIL",
+              "TEXTURE",
+              "TEXTURE_DEPTH"
+            ]
+          },
+          "clearColor": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 1
+          },
+          "inputTexture": {
+            "guid": "null"
+          }
+        }
+      },
+      {
+        "kind": "component",
+        "type": "PostProcess",
+        "guid": "c18",
+        "properties": {
+          "enabled": true,
+          "postProcessList": [
+            {
+              "type": "Enum",
+              "data": "Custom",
+              "options": [
+                "Bloom",
+                "FXAA",
+                "ChromaticAberration",
+                "Distort",
+                "Grain",
+                "Vignette",
+                "LensFlare",
+                "MotionBlur",
+                "BokehBlur",
+                "Custom"
+              ]
+            }
+          ],
+          "custom": {
+            "enabled": true,
+            "_material": {
+              "guid": "r8"
+            },
+            "_passGraphMaterial": null
+          }
+        }
+      }
+    ],
+    "componentTypes": [
+      "Transform",
+      "Camera",
+      "PostProcess"
+    ],
+    "childCount": 0,
+    "renderOrder": 6
+  },
+  "status": {
+    "has_active_project": true,
+    "path": "E:\\XiangsuProjects\\1998-Summer-Visible-20261104\\Visible-Test",
+    "name": "未命名",
+    "project_id": "7e638477-ac9d-d77c-0fb0-f121e606ee11",
+    "project_status": "Ready",
+    "is_saved": true,
+    "is_changed": true,
+    "scene_dirty": true,
+    "edit_mode": "ShootingEffect"
+  },
+  "preview": {
+    "video_name": "E:\\XiangsuProjects\\1998-Summer-QA-20261104\\Outputs\\Inputs\\night-original.jpg",
+    "tracking_type": null,
+    "source_type": "local_media",
+    "internal_type": "preview_localmedia",
+    "resource_url": "C:\\Users\\32440\\AppData\\Local\\DouyinAR\\Shared\\Resources\\CustomMedias\\b7a41ce6-a4b3-182f-132e-cdf0951d2a55.jpg",
+    "has_local_file": true,
+    "selection_index": 90,
+    "is_current": true,
+    "input_stream": "Video"
+  },
+  "observed_at_utc": {
+    "current_time": "2026-11-04 16:03:08 UTC"
+  }
+}

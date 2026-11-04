@@ -1,0 +1,30 @@
+{
+  "tests": [
+    {
+      "case": "reject unsupported verified claim",
+      "passed": true,
+      "return_code": 1
+    },
+    {
+      "case": "reject overwriting an existing task record",
+      "passed": true,
+      "return_code": 1
+    },
+    {
+      "case": "failed records did not change the three documents",
+      "passed": true
+    },
+    {
+      "case": "all 18 existing media files retain exact bytes",
+      "passed": true
+    },
+    {
+      "case": "Visible57 and historical55+55 protected files retain exact bytes",
+      "passed": true
+    }
+  ],
+  "images_generated": 0,
+  "engine_saves": 0,
+  "algorithm_files_modified": 0,
+  "notes": "Only metadata/tool validation was run. No shader or runtime test was rerun."
+}

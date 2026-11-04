@@ -1,0 +1,7 @@
+{
+  "before": "git rev-parse reported not a git repository",
+  "after_branch": "codex/project-records",
+  "remotes": "",
+  "local_only": true,
+  "note": "No remote created, no upload. Initial commit is a work-in-progress disk snapshot, not a product release."
+}

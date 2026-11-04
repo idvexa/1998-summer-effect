@@ -1,0 +1,26 @@
+{
+  "source": "Assets/main.scene",
+  "matches": [
+    {
+      "line": 316,
+      "text": "colorStrength: 0.8"
+    },
+    {
+      "line": 318,
+      "text": "effectOn: true"
+    },
+    {
+      "line": 320,
+      "text": "freezeTime: false"
+    },
+    {
+      "line": 325,
+      "text": "grainStrength: 0.45"
+    },
+    {
+      "line": 329,
+      "text": "profile: false"
+    }
+  ],
+  "warning": "Saved disk scene excerpt only. Current editor reports scene_dirty=true."
+}

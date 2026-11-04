@@ -1,0 +1,10 @@
+{
+  "captureSize": [
+    320,
+    569
+  ],
+  "jpegResizedEvidence": true,
+  "grainTemporalDifferenceStd8bit": 0.35109201038493415,
+  "grainTemporalChangedFraction": 0.11135802469135803,
+  "neutralRampMeanChannelSpread8bit": 0.0
+}

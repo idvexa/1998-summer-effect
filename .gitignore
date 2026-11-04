@@ -1,0 +1,14 @@
+/Library/
+/.mcp_agent/
+/.vscode/
+/Record/
+Assets/temp*.folder/
+__pycache__/
+*.pyc
+*.tsbuildinfo
+*.zip
+*.bundle
+.env
+.env.*
+*.pem
+*.key

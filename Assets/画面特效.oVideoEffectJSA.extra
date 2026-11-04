@@ -1,0 +1,30 @@
+[
+  {
+    "guid": {
+      "a": "8134a396-14b0-da05-76c7-4ce178324d34",
+      "b": ""
+    },
+    "extraType": "JSAssetVideoEffect",
+    "name": "画面特效",
+    "version": "0.1.0",
+    "rttiType": "Texture",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "resourceFilePath": "C:\\Users\\32440\\AppData\\Local\\DouyinAR\\Instances\\Instance1\\ProjectCreatedTmp\\未命名\\Assets\\画面特效.oVideoEffectJSA",
+    "references": [
+      {
+        "guid": "00000000-0000-0000-0000-000000005036",
+        "propertyName": "JSAssetBaseReference_0"
+      },
+      {
+        "guid": "00000000-0000-0000-0000-000000005037",
+        "propertyName": "JSAssetBaseReference_1"
+      }
+    ]
+  }
+]

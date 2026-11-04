@@ -1,0 +1,23 @@
+[
+  {
+    "guid": {
+      "a": "f2aa49b7-d98e-3195-528b-626cae11c167",
+      "b": ""
+    },
+    "extraType": "ResItemJSScript",
+    "name": "FilmProbe",
+    "version": "0.1.0",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "resourceFilePath": "E:\\XiangsuProjects\\1998-Summer-Validation-20261104\\1998-Summer-Lab\\Assets\\Scripts\\FilmProbe.ts",
+    "references": [],
+    "scriptAnnotation": [],
+    "needCompile": true,
+    "isUserScript": true
+  }
+]

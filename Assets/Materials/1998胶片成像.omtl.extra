@@ -1,0 +1,22 @@
+[
+  {
+    "guid": {
+      "a": "6142ca8a-3ca0-65a6-e047-59897a5b55f3",
+      "b": ""
+    },
+    "extraType": "ResItemMaterialOmtl",
+    "name": "1998胶片成像",
+    "version": "0.6.0",
+    "rttiType": "Material",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "references": [],
+    "skinObjGuid": "Guid(5199884555038200462, 3899503930890968974)",
+    "currAuslVersion": "1.0.0"
+  }
+]

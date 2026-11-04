@@ -1,0 +1,48 @@
+{
+  "source": "E:\\XiangsuProjects\\1998-Summer-Visible-20261104\\Visible-Test\\.mcp_agent\\logs\\runtime-tool-events.ndjson",
+  "collected_from_prior_tool_results": true,
+  "not_recompiled_this_task": true,
+  "records": [
+    {
+      "class_name": "FilmProbe",
+      "compile_state": "succeeded",
+      "compile_duration_ms": 836
+    },
+    {
+      "class_name": "FilmProbe",
+      "compile_state": "succeeded",
+      "compile_duration_ms": 1100
+    },
+    {
+      "class_name": "FilmProbe",
+      "compile_state": "succeeded",
+      "compile_duration_ms": 1510
+    },
+    {
+      "class_name": "FilmProbe",
+      "compile_state": "succeeded",
+      "compile_duration_ms": 2301
+    },
+    {
+      "source_hash": "afa8fee3518b8f381bfaccd2d47a1fc5",
+      "state": "succeeded",
+      "attempt_id": 7,
+      "has_working_version": true,
+      "timed_out": false,
+      "error_message": ""
+    },
+    {
+      "source_hash": "e3dba73567bec81bd308aa998f73f23d",
+      "state": "succeeded",
+      "attempt_id": 2,
+      "has_working_version": true,
+      "timed_out": false,
+      "error_message": ""
+    },
+    {
+      "class_name": "FilmProbe",
+      "compile_state": "succeeded",
+      "compile_duration_ms": 2611
+    }
+  ]
+}

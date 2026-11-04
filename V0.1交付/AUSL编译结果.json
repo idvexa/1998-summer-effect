@@ -1,0 +1,8 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\n  \"executed\": 2,\n  \"failed\": 0,\n  \"skipped\": 0,\n  \"success\": true,\n  \"status\": \"success\",\n  \"results\": [\n    {\n      \"command_type\": \"get_material_compile_status\",\n      \"status\": \"success\",\n      \"result\": {\n        \"found\": true,\n        \"guid\": \"r9\",\n        \"state\": \"succeeded\",\n        \"error_message\": \"\",\n        \"source_hash\": \"c8784035a7b0074b460737390b4759ab\",\n        \"attempt_id\": 2,\n        \"has_working_version\": true,\n        \"timed_out\": false\n      }\n    },\n    {\n      \"command_type\": \"get_material_compile_status\",\n      \"status\": \"success\",\n      \"result\": {\n        \"found\": true,\n        \"guid\": \"r10\",\n        \"state\": \"succeeded\",\n        \"error_message\": \"\",\n        \"source_hash\": \"454a46b8f9fc45986ded107efceb177c\",\n        \"attempt_id\": 1,\n        \"has_working_version\": true,\n        \"timed_out\": false\n      }\n    }\n  ],\n  \"_handoff\": {\n    \"revision\": 5,\n    \"mutation_revision\": 29\n  }\n}"
+    }
+  ]
+}

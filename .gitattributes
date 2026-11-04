@@ -1,0 +1,2 @@
+# Preserve existing project bytes; no automatic newline conversion of assets or scripts.
+* -text

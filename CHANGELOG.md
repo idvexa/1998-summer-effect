@@ -1,0 +1,64 @@
+# 《1998年的夏天》变更记录
+
+同步任务：2026-11-05-information-system-verified · 2026-11-05（Asia/Singapore）
+
+编译、运行、视觉观察和用户验收分开记录；历史回填不视为本轮重测。
+
+## 2026-11-05 · 2026-11-05-information-system-verified
+
+信息系统已建立并完成同步和保护检查；三份核心记录统一生成，本地Git初始化；当前C1未验收状态保留，未改变胶片算法或生成图片。
+
+版本：Visible Candidate 1 / C1（实验，未验收）；产品版本不变；仅新增项目记录/同步机制与本地版本控制起点。
+
+- `PROJECT_MASTER.md / PROJECT_STATUS.md / CHANGELOG.md`：建立长期设计、当前事实和可追溯变更记录，采用四种验证状态；原因：消除聊天与实际工程的信息差；测试：record/check成功，三份文档由同一任务记录生成；编译与画质验收明确分开。
+- `AGENTS.md / docs/MASTER_BASE.md / docs/SYNC_WORKFLOW.md / docs/TASK_RECORD_TEMPLATE.json`：规定接手、证据、每任务同步及关键节点审计流程；原因：让后续AI使用同一记录入口并遵守用户/ChatGPT决策边界；测试：文件已创建，未改运行链路。
+- `tools/project_sync.py / docs/records/ / docs/evidence/`：新增任务日志生成三份核心文档、证据哈希检查和只读审计ZIP导出；原因：统一交付口径，避免只发聊天结论；测试：实际同步检查通过，两项拒绝/防覆盖检查通过；工程源与18份既有媒体哈希不变。
+- `.gitignore / .gitattributes / .git`：仅本地初始化codex/project-records，排除缓存与运行日志，禁止自动换行转换；原因：保留原字节及历史，建立可回溯起点；测试：本地分支已初始化且remote为空；初始快照提交在本次复核后创建。
+
+## 2026-11-05 · 2026-11-05-information-system-setup
+
+建立统一记录与本地同步工具；保留当前未完成C1状态，本次不修改胶片算法、不出新图、不升级产品版本。
+
+版本：Visible Candidate 1 / C1（实验，未验收）；产品版本不变；仅新增项目记录/同步机制与本地版本控制起点。
+
+- `PROJECT_MASTER.md / PROJECT_STATUS.md / CHANGELOG.md`：建立长期设计、当前事实和可追溯变更记录，采用四种验证状态；原因：消除聊天与实际工程的信息差；测试：初次生成后将运行同步一致性检查；不视为画质验收。
+- `AGENTS.md / docs/MASTER_BASE.md / docs/SYNC_WORKFLOW.md / docs/TASK_RECORD_TEMPLATE.json`：规定接手、证据、每任务同步及关键节点审计流程；原因：让后续AI使用同一记录入口并遵守用户/ChatGPT决策边界；测试：文件已创建，未改运行链路。
+- `tools/project_sync.py / docs/records/ / docs/evidence/`：新增任务日志生成三份核心文档、证据哈希检查和只读审计ZIP导出；原因：统一交付口径，避免只发聊天结论；测试：仅代码实现，待本轮信息工具端到端检查。
+- `.gitignore / .gitattributes / .git`：仅本地初始化codex/project-records，排除缓存与运行日志，禁止自动换行转换；原因：保留原字节及历史，建立可回溯起点；测试：Git已初始化，remote为空；初始提交在检查完成后执行。
+
+## 历史回填
+
+### V0.1 / V0.1.1（历史回填）
+
+用户曾表示V0.1.1局部优化验收通过；本轮未重新测试。
+
+- V0.1.1主要改善夜景暗部和室内Bloom/Halation。原V011-Test保留，本轮55受检文件不变。
+- 历史证据：E:/XiangsuProjects/1998-Summer-V011-20261104/Outputs/quality-report.md。具体历史变更以该目录原报告、源码diff及材料为准，不补造当时未测数据。
+
+### V0.2 第一阶段（历史回填）
+
+独立明暗/色彩工程候选已编译与预览；未取得用户对Portra匹配的验收。
+
+- 改成像响应及一条调用；当时颗粒、Bloom、Halation未改。五场景原画/V011/V02录制和PNG在V02 Outputs。
+- 亮度和颜色为工程假设，无同景Portra135标定；录制有损。用户随后指出V011/V02视觉变化微弱并要求独立审计。
+- 历史审查包：E:/XiangsuExports/1998-Summer-V02-Audit-20261104105118.zip；包内已披露夜景宽度变化、未导出内置LUT本体和闲置材质缺明文。
+
+### 任务A（已取消）
+
+从V02另存TaskA-Test，随后用户取消完整任务A；没有完成五场景五阶段矩阵。
+
+- 不能把TaskA计划写成实际测试结果。TaskA-Test只作历史副本，当前活动工程为Visible-Test。
+
+### Visible Candidate 1 / C1（未验收）
+
+2026-11-04实际改动与三场景采集已完成第一轮；第二轮收敛尚未实施，且场景未保存。
+
+- Assets/Materials/1998胶片成像.omtl：低亮度分离强度1.40/尺度.05，.18中灰归一，幂1.10，三次肩部，RGB limit=1.04/1.02/.98；耦合矩阵与肤色权重调整为.65/.55。原因：提升可见层次，避免旧版近乎旁路。
+- Assets/Materials/1998胶片颗粒.omtl：三次hash求和细颗粒+.28低频value noise，混合.72/.28；彩噪.055→.025，幅度.075→.095。原因：改善末端细纹理；目前人物颗粒偏抢眼。
+- Assets/Scripts/FilmProbe.ts：色彩默认.8→1、颗粒默认.45→.6，未改Bloom/Halation控制逻辑。
+- 历史精确编译：成像afa8fee3518b8f381bfaccd2d47a1fc5/attempt7，颗粒e3dba73567bec81bd308aa998f73f23d/attempt2均succeeded；FilmProbe编辑器编译succeeded。当前文件MD5一致，本轮未重编译。
+- 人物/室内/夜景：旧版与C1均使用同一静态输入，freezeTime=true，reset后等待1400ms录1秒，取倒数第3帧；MP4/PNG及已有diff都在Visible Outputs。不是无损GPU读回。
+- 实际观察为夜景层次增加、室内亮部收敛、人物颗粒偏强；这属于执行AI观察，用户尚未验收。计划降低人物颗粒并保持肤色层次，但未执行，不得写为C2。
+- VisibleExport试验：文档中的alpha saveToFile在当前项目SDK类型中不可用；试验编译失败，未绑定，移除后原脚本检查恢复。未证明所有无损导出路线都不支持。
+- 当前磁盘main.scene仍为色彩.8/颗粒.45/freezeTime=false；编辑器当前为1/.6/true，scene_dirty=true。Git记录磁盘文件，不能声称候选场景已完整落盘。
+
