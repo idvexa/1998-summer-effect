@@ -1,0 +1,464 @@
+{
+  "created_at": "2026-11-04T17:07:04.111020+00:00",
+  "copy_policy": "All listed files copied byte for byte; no image generated, resized, cropped, recolored or recompressed. input-sources.json is a new normalized index with machine cache paths omitted.",
+  "files": [
+    {
+      "path": "docs/evidence/shared/inputs/portrait.png",
+      "source": "QA/Inputs/1.png",
+      "role": "fixed_original_test_input",
+      "bytes": 277416,
+      "sha256": "a9acd208055f352bee2e1d80bca6434bffbd4fcfc926ee7c43395c4f111a7476",
+      "dimensions": [
+        720,
+        1280
+      ],
+      "format": "PNG"
+    },
+    {
+      "path": "docs/evidence/shared/inputs/sunlight.png",
+      "source": "QA/Inputs/2.png",
+      "role": "fixed_original_test_input",
+      "bytes": 1293924,
+      "sha256": "2f249993b98aeff79c658096166ae004f124830ada584fbb8d016996876c68cc",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "format": "PNG"
+    },
+    {
+      "path": "docs/evidence/shared/inputs/street.png",
+      "source": "QA/Inputs/3.png",
+      "role": "fixed_original_test_input",
+      "bytes": 1000290,
+      "sha256": "edfd883572bab94decfcccbccb64c3dcdc3bf58f01aacb6cc637e0dfc8e18651",
+      "dimensions": [
+        720,
+        1280
+      ],
+      "format": "PNG"
+    },
+    {
+      "path": "docs/evidence/shared/inputs/interior.png",
+      "source": "QA/Inputs/4.png",
+      "role": "fixed_original_test_input",
+      "bytes": 1372177,
+      "sha256": "7869c741f9356cc987c4624d9973b0320134b6e209867298072d9d6296b0d5a0",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "format": "PNG"
+    },
+    {
+      "path": "docs/evidence/shared/inputs/night.jpg",
+      "source": "QA/Inputs/night-original.jpg",
+      "role": "fixed_original_test_input",
+      "bytes": 4195478,
+      "sha256": "4076e5b689920b1470bde311ba5f0597f0ed6d1fe380e92342f1a88e5683b841",
+      "dimensions": [
+        2304,
+        3636
+      ],
+      "format": "JPEG"
+    },
+    {
+      "path": "docs/evidence/shared/v02/portrait/00_Original.png",
+      "source": "V02/Outputs/portrait/00_Original.png",
+      "role": "historical_preview_decoded_png",
+      "bytes": 273662,
+      "sha256": "1f8da6fb7e2df4e9a7236eb7883520e7b80994e85b1d6a240791aff3e81b40bb",
+      "dimensions": [
+        720,
+        1280
+      ],
+      "format": "PNG"
+    },
+    {
+      "path": "docs/evidence/shared/v02/portrait/01_V011.png",
+      "source": "V02/Outputs/portrait/01_V011.png",
+      "role": "historical_preview_decoded_png",
+      "bytes": 498811,
+      "sha256": "cc0879f14782acbe602dfee086e84512cf6a318e926e65f3f60ac84f0ec5cd5e",
+      "dimensions": [
+        720,
+        1280
+      ],
+      "format": "PNG"
+    },
+    {
+      "path": "docs/evidence/shared/v02/portrait/02_V02.png",
+      "source": "V02/Outputs/portrait/02_V02.png",
+      "role": "historical_preview_decoded_png",
+      "bytes": 468304,
+      "sha256": "3ae733c15b115f4ba7636d5c5102ac00b0703921b033493328a551e6f1571886",
+      "dimensions": [
+        720,
+        1280
+      ],
+      "format": "PNG"
+    },
+    {
+      "path": "docs/evidence/shared/v02/sunlight/00_Original.png",
+      "source": "V02/Outputs/sunlight/00_Original.png",
+      "role": "historical_preview_decoded_png",
+      "bytes": 1416079,
+      "sha256": "e2ab7e08b58b2fe5605d06efd81ef056fc29ece13a675ee9df9f80c32357da5e",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "format": "PNG"
+    },
+    {
+      "path": "docs/evidence/shared/v02/sunlight/01_V011.png",
+      "source": "V02/Outputs/sunlight/01_V011.png",
+      "role": "historical_preview_decoded_png",
+      "bytes": 1472922,
+      "sha256": "2eeb09b134b5948dfb6b2929b674872589714f15a2ea3c6fddc97501fd609daa",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "format": "PNG"
+    },
+    {
+      "path": "docs/evidence/shared/v02/sunlight/02_V02.png",
+      "source": "V02/Outputs/sunlight/02_V02.png",
+      "role": "historical_preview_decoded_png",
+      "bytes": 1477095,
+      "sha256": "e3bbd4b6b303b6b6554e51eff9b9190d88bca9c2bef8ab2c20429fbf72b553c4",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "format": "PNG"
+    },
+    {
+      "path": "docs/evidence/shared/v02/street/00_Original.png",
+      "source": "V02/Outputs/street/00_Original.png",
+      "role": "historical_preview_decoded_png",
+      "bytes": 1004428,
+      "sha256": "5bd80a74fa5b971d2ae457dba41bff5a724195f80ab8730b2c821523f0755f58",
+      "dimensions": [
+        720,
+        1280
+      ],
+      "format": "PNG"
+    },
+    {
+      "path": "docs/evidence/shared/v02/street/01_V011.png",
+      "source": "V02/Outputs/street/01_V011.png",
+      "role": "historical_preview_decoded_png",
+      "bytes": 1076371,
+      "sha256": "64ce9fd261ccf68faac778793bda2504b46b5dd8b65725e917ba880902db5eff",
+      "dimensions": [
+        720,
+        1280
+      ],
+      "format": "PNG"
+    },
+    {
+      "path": "docs/evidence/shared/v02/street/02_V02.png",
+      "source": "V02/Outputs/street/02_V02.png",
+      "role": "historical_preview_decoded_png",
+      "bytes": 1039483,
+      "sha256": "03f5d4f007f3098a3ce71fd17438d54363024650315b0388bf9c60d725dab414",
+      "dimensions": [
+        720,
+        1280
+      ],
+      "format": "PNG"
+    },
+    {
+      "path": "docs/evidence/shared/v02/interior/00_Original.png",
+      "source": "V02/Outputs/interior/00_Original.png",
+      "role": "historical_preview_decoded_png",
+      "bytes": 1435292,
+      "sha256": "1d3e16ddf87b1ccb8f78349787de3e9b13c372c802ceadfbb71e163291f6f585",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "format": "PNG"
+    },
+    {
+      "path": "docs/evidence/shared/v02/interior/01_V011.png",
+      "source": "V02/Outputs/interior/01_V011.png",
+      "role": "historical_preview_decoded_png",
+      "bytes": 1507838,
+      "sha256": "b3abfe9b19b01187add455cfd9dddbcc41e341b430445084701b9abd1e4dd4ce",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "format": "PNG"
+    },
+    {
+      "path": "docs/evidence/shared/v02/interior/02_V02.png",
+      "source": "V02/Outputs/interior/02_V02.png",
+      "role": "historical_preview_decoded_png",
+      "bytes": 1534649,
+      "sha256": "f921660e3f270a0e1e571212b567d3148f1bfb186ea50b6f33844c1e56728254",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "format": "PNG"
+    },
+    {
+      "path": "docs/evidence/shared/v02/night/00_Original.png",
+      "source": "V02/Outputs/night/00_Original.png",
+      "role": "historical_preview_decoded_png",
+      "bytes": 2200548,
+      "sha256": "54e7b835c5e703e39de84f77c2c756bf76e0d394e7a0bf61c3f13fedf632fd50",
+      "dimensions": [
+        1152,
+        2048
+      ],
+      "format": "PNG"
+    },
+    {
+      "path": "docs/evidence/shared/v02/night/01_V011.png",
+      "source": "V02/Outputs/night/01_V011.png",
+      "role": "historical_preview_decoded_png",
+      "bytes": 2171240,
+      "sha256": "2d8a1e9f0198662cc9d1fcdc878d05348853537b0cfb5f41db04981edbd9c835",
+      "dimensions": [
+        1152,
+        2048
+      ],
+      "format": "PNG"
+    },
+    {
+      "path": "docs/evidence/shared/v02/night/02_V02.png",
+      "source": "V02/Outputs/night/02_V02.png",
+      "role": "historical_preview_decoded_png",
+      "bytes": 2197441,
+      "sha256": "3908b1a95afe53b28990c3a7542cd6251b5d6e895e6ec2b9083b2bd349fb4d98",
+      "dimensions": [
+        1152,
+        2048
+      ],
+      "format": "PNG"
+    },
+    {
+      "path": "docs/evidence/shared/c1/portrait/01_V02_old.png",
+      "source": "Visible/Outputs/portrait/01_V02_old.png",
+      "role": "candidate_existing_preview_capture",
+      "bytes": 468304,
+      "sha256": "3ae733c15b115f4ba7636d5c5102ac00b0703921b033493328a551e6f1571886",
+      "dimensions": [
+        720,
+        1280
+      ],
+      "format": "PNG"
+    },
+    {
+      "path": "docs/evidence/shared/c1/portrait/02_Candidate.png",
+      "source": "Visible/Outputs/portrait/02_Candidate.png",
+      "role": "candidate_existing_preview_capture",
+      "bytes": 687820,
+      "sha256": "3d738dbaeefa7f0e7c95916b8754d0607187d537d515df76d3aa8da438b6615e",
+      "dimensions": [
+        720,
+        1280
+      ],
+      "format": "PNG"
+    },
+    {
+      "path": "docs/evidence/shared/c1/portrait/01_V02_old.mp4",
+      "source": "Visible/Outputs/portrait/01_V02_old.mp4",
+      "role": "candidate_existing_preview_capture",
+      "bytes": 1518216,
+      "sha256": "a2703aae1b37c45b053b5d9418ecb0ce988c2ca80649dd97f7798ea6ee6700b9"
+    },
+    {
+      "path": "docs/evidence/shared/c1/portrait/02_Candidate.mp4",
+      "source": "Visible/Outputs/portrait/02_Candidate.mp4",
+      "role": "candidate_existing_preview_capture",
+      "bytes": 1401046,
+      "sha256": "588b71cb95c0566e9d4c2c4cfcd9a8859b226a240bdf4c742ba4b68bbd106580"
+    },
+    {
+      "path": "docs/evidence/shared/c1/interior/01_V02_old.png",
+      "source": "Visible/Outputs/interior/01_V02_old.png",
+      "role": "candidate_existing_preview_capture",
+      "bytes": 1534649,
+      "sha256": "f921660e3f270a0e1e571212b567d3148f1bfb186ea50b6f33844c1e56728254",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "format": "PNG"
+    },
+    {
+      "path": "docs/evidence/shared/c1/interior/02_Candidate.png",
+      "source": "Visible/Outputs/interior/02_Candidate.png",
+      "role": "candidate_existing_preview_capture",
+      "bytes": 1856967,
+      "sha256": "cca4d90c8bfb49f583d40ca06aea974c65ef5b99423dc67d2873765bd7682d66",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "format": "PNG"
+    },
+    {
+      "path": "docs/evidence/shared/c1/interior/01_V02_old.mp4",
+      "source": "Visible/Outputs/interior/01_V02_old.mp4",
+      "role": "candidate_existing_preview_capture",
+      "bytes": 1401058,
+      "sha256": "7a04e850e26d6d1a63caa7c178b0941380af8b7471bfa2c6397db37e613fd559"
+    },
+    {
+      "path": "docs/evidence/shared/c1/interior/02_Candidate.mp4",
+      "source": "Visible/Outputs/interior/02_Candidate.mp4",
+      "role": "candidate_existing_preview_capture",
+      "bytes": 1401058,
+      "sha256": "119bc3a06820d2f16fd6f9b5e1132ecb1879a3a7f6a542cbb076e4af92ff9a45"
+    },
+    {
+      "path": "docs/evidence/shared/c1/night/01_V02_old.png",
+      "source": "Visible/Outputs/night/01_V02_old.png",
+      "role": "candidate_existing_preview_capture",
+      "bytes": 2197441,
+      "sha256": "3908b1a95afe53b28990c3a7542cd6251b5d6e895e6ec2b9083b2bd349fb4d98",
+      "dimensions": [
+        1152,
+        2048
+      ],
+      "format": "PNG"
+    },
+    {
+      "path": "docs/evidence/shared/c1/night/02_Candidate.png",
+      "source": "Visible/Outputs/night/02_Candidate.png",
+      "role": "candidate_existing_preview_capture",
+      "bytes": 2274926,
+      "sha256": "7258f8988a16468834633cd2a0376faffe0a4f9a8d570f6fb88c9947000d329b",
+      "dimensions": [
+        1152,
+        2048
+      ],
+      "format": "PNG"
+    },
+    {
+      "path": "docs/evidence/shared/c1/night/01_V02_old.mp4",
+      "source": "Visible/Outputs/night/01_V02_old.mp4",
+      "role": "candidate_existing_preview_capture",
+      "bytes": 1401053,
+      "sha256": "7e4c165356e33d227d4e0bf4e8c81807cccedad8d121895a369c046c9821d942"
+    },
+    {
+      "path": "docs/evidence/shared/c1/night/02_Candidate.mp4",
+      "source": "Visible/Outputs/night/02_Candidate.mp4",
+      "role": "candidate_existing_preview_capture",
+      "bytes": 1401053,
+      "sha256": "d5c8b5786db05618e9aa645d89424192a554906915cb08c2d039b501a9d19c53"
+    },
+    {
+      "path": "docs/evidence/shared/c1/capture-observations.json",
+      "source": "Visible/Outputs/capture-observations.json",
+      "role": "historical_capture_metadata_or_diff",
+      "bytes": 2799,
+      "sha256": "2d12e620cb874121c14cd8922ee4ba663a7a6019f771716ff8c32301817a2e64"
+    },
+    {
+      "path": "docs/evidence/shared/c1/imaging_changes.diff",
+      "source": "Visible/Outputs/imaging_changes.diff",
+      "role": "historical_capture_metadata_or_diff",
+      "bytes": 3412,
+      "sha256": "4e443cd504151688ad9cd2779fd8c0190ed351072b5aa70640b95dffe62dbe9b"
+    },
+    {
+      "path": "docs/evidence/shared/c1/grain_changes.diff",
+      "source": "Visible/Outputs/grain_changes.diff",
+      "role": "historical_capture_metadata_or_diff",
+      "bytes": 1432,
+      "sha256": "6be35685dd83f7520a70e0f2b09f7ee50abb08df62bf3f89ce34ac0b6a901220"
+    },
+    {
+      "path": "docs/evidence/shared/v02/quality-report.md",
+      "source": "V02/Outputs/quality-report.md",
+      "role": "historical_report_or_compile_evidence",
+      "bytes": 9311,
+      "sha256": "45477bddf5012b932577974c1c70e12dfa4327d3ee604b66ace10955249fee90"
+    },
+    {
+      "path": "docs/evidence/shared/v02/decoded-capture-manifest.json",
+      "source": "V02/Outputs/decoded-capture-manifest.json",
+      "role": "historical_report_or_compile_evidence",
+      "bytes": 4831,
+      "sha256": "306f0644b1f7d19fc08b6fbf75a04adbe67d406790af44cacee6c38ec51648ff"
+    },
+    {
+      "path": "docs/evidence/shared/v02/mcp-verification-evidence.json",
+      "source": "V02/Outputs/mcp-verification-evidence.json",
+      "role": "historical_report_or_compile_evidence",
+      "bytes": 38153,
+      "sha256": "cb864ebb2c45c1d4a7598d92fe42e12e0f437925f199d3dafac8710fb9e44e55"
+    },
+    {
+      "path": "docs/evidence/shared/baselines/v011/Materials/1998胶片成像.omtl",
+      "source": "v011/Assets/Materials/1998胶片成像.omtl",
+      "role": "historical_source_baseline",
+      "bytes": 6619,
+      "sha256": "027260c56e5a539d18d9db953ef5c6eddf08dee44f0f41c706154ed25dbd6b1c"
+    },
+    {
+      "path": "docs/evidence/shared/baselines/v011/Materials/1998胶片颗粒.omtl",
+      "source": "v011/Assets/Materials/1998胶片颗粒.omtl",
+      "role": "historical_source_baseline",
+      "bytes": 2911,
+      "sha256": "8fed680ea64f58ed8e8bdc30bec85c8f61ea06641c72fb863c1781aeea09f5cb"
+    },
+    {
+      "path": "docs/evidence/shared/baselines/v011/Materials/验证透传.omtl",
+      "source": "v011/Assets/Materials/验证透传.omtl",
+      "role": "historical_source_baseline",
+      "bytes": 5268,
+      "sha256": "b84a0c30d68626dd2c74375ab24be7192d46eaab5754eaa2a97bd11d1f3623d0"
+    },
+    {
+      "path": "docs/evidence/shared/baselines/v011/FilmProbe.ts",
+      "source": "v011/Assets/Scripts/FilmProbe.ts",
+      "role": "historical_source_baseline",
+      "bytes": 4628,
+      "sha256": "5c49b9f6d5ab8c52712f974a76ae89ee27c771bddba09a7632647de1cfbc8ad8"
+    },
+    {
+      "path": "docs/evidence/shared/baselines/v02/Materials/1998胶片成像.omtl",
+      "source": "v02/Assets/Materials/1998胶片成像.omtl",
+      "role": "historical_source_baseline",
+      "bytes": 7801,
+      "sha256": "5dc6f5acebf49d51897a7a27f21299aad0cfb0a83773153449653f49fad3926b"
+    },
+    {
+      "path": "docs/evidence/shared/baselines/v02/Materials/1998胶片颗粒.omtl",
+      "source": "v02/Assets/Materials/1998胶片颗粒.omtl",
+      "role": "historical_source_baseline",
+      "bytes": 2911,
+      "sha256": "8fed680ea64f58ed8e8bdc30bec85c8f61ea06641c72fb863c1781aeea09f5cb"
+    },
+    {
+      "path": "docs/evidence/shared/baselines/v02/Materials/验证透传.omtl",
+      "source": "v02/Assets/Materials/验证透传.omtl",
+      "role": "historical_source_baseline",
+      "bytes": 5268,
+      "sha256": "b84a0c30d68626dd2c74375ab24be7192d46eaab5754eaa2a97bd11d1f3623d0"
+    },
+    {
+      "path": "docs/evidence/shared/baselines/v02/FilmProbe.ts",
+      "source": "v02/Assets/Scripts/FilmProbe.ts",
+      "role": "historical_source_baseline",
+      "bytes": 4628,
+      "sha256": "5c49b9f6d5ab8c52712f974a76ae89ee27c771bddba09a7632647de1cfbc8ad8"
+    }
+  ],
+  "limitations": [
+    "Decoded preview PNGs retain prior lossy video compression. They are not lossless framebuffer readback.",
+    "V02 covers five scenes; C1 only portrait/interior/night, unaccepted.",
+    "Night input and preview output differ in dimensions; see actual dimensions per file.",
+    "Current disk scene does not encode the last observed C1 editor control values."
+  ]
+}

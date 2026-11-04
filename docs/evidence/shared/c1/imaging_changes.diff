@@ -1,0 +1,61 @@
+--- V02
++++ Visible_Candidate1
+@@ -15,7 +15,7 @@
+ ---ENDJSON
+ 
+ ---BEGIN UIPROPERTY
+-    _ColorStrength (omtl_strength, Range(0,1)) = 0.8
++    _ColorStrength (omtl_strength, Range(0,1)) = 1
+     _Exposure (omtl_intensity, Range(-1,1)) = 0.05
+     _Halo (omtl_intensity, Range(0,1)) = 0.35
+     _Radius (omtl_scale, Range(0.5,2)) = 1
+@@ -94,18 +94,17 @@
+             z+=0.00390625*(highlight(uv+2.0*d)+highlight(uv-2.0*d)+highlight(uv+vec2(2.0*d.x,-2.0*d.y))+highlight(uv+vec2(-2.0*d.x,2.0*d.y)));
+             return max(z-center,0.0);
+         }
+-        // Analytic developed-and-scanned response proxy, not Kodak density data.
+-        // Engineering hypotheses: fixed black/midgray, mild toe, bounded shoulder.
+-        float layerResponse(float x,float toe,float toeSlope,float limit) {
++        // Print-response candidate, an engineering model rather than a measured Portra fit.
++        // Keep zero black and 18% middle gray; separate low tones before a cubic shoulder.
++        float layerResponse(float x,float limit) {
+             x=max(x,0.0);
+-            float t=x*(x+toeSlope*toe)/(x+toe);
+-            float gray=0.18*(0.18+toeSlope*toe)/(0.18+toe);
+-            t*=0.18/gray;
++            float lifted=x*(1.0+1.40*exp(-x/0.05));
++            float gray=0.18*(1.0+1.40*exp(-0.18/0.05));
++            float normalized=lifted*(0.18/gray);
++            float t=0.18*pow(max(normalized/0.18,0.0),1.10);
+             float z=t/limit;
+-            float z2=z*z;
+             float g=0.18/limit;
+-            float g2=g*g;
+-            return t*pow((1.0+g2*g2*g2)/(1.0+z2*z2*z2),1.0/6.0);
++            return t*pow((1.0+g*g*g)/(1.0+z*z*z),1.0/3.0);
+         }
+         float skinSelection(vec3 encoded) {
+             float ys=dot(encoded,vec3(0.299,0.587,0.114));
+@@ -135,17 +134,17 @@
+             float y=dot(c,luma);
+             float skin=skinSelection(encoded);
+             // Retain the existing neutral-preserving dye-layer coupling.
+-            vec3 dye=vec3(dot(c,vec3(0.94,0.045,0.015)),dot(c,vec3(0.02,0.965,0.015)),dot(c,vec3(0.025,0.055,0.92)));
++            vec3 dye=vec3(dot(c,vec3(0.94,0.055,0.005)),dot(c,vec3(0.02,0.96,0.02)),dot(c,vec3(0.025,0.095,0.88)));
+             dye*=y/max(dot(dye,luma),0.000001);
+-            dye=mix(dye,c,skin*0.85);
++            dye=mix(dye,c,skin*0.65);
+             // Different layer curves produce brightness-dependent color response.
+-            vec3 layer=vec3(layerResponse(dye.r,0.009,0.90,1.00),layerResponse(dye.g,0.010,0.88,0.98),layerResponse(dye.b,0.011,0.86,0.96));
+-            vec3 neutral=vec3(layerResponse(y,0.009,0.90,1.00),layerResponse(y,0.010,0.88,0.98),layerResponse(y,0.011,0.86,0.96));
++            vec3 layer=vec3(layerResponse(dye.r,1.04),layerResponse(dye.g,1.02),layerResponse(dye.b,0.98));
++            vec3 neutral=vec3(layerResponse(y,1.04),layerResponse(y,1.02),layerResponse(y,0.98));
+             float mappedY=neutral.g;
+             vec3 chroma=layer-neutral;
+             chroma-=vec3(dot(chroma,luma));
+             vec3 reference=(c/max(y,0.000001)-vec3(1.0))*mappedY;
+-            chroma=mix(chroma,reference,skin*0.82);
++            chroma=mix(chroma,reference,skin*0.55);
+             float finalY=mix(y,mappedY,amount);
+             vec3 finalChroma=mix(c-vec3(y),chroma,amount);
+             return gamutShoulder(finalY,finalChroma,amount);

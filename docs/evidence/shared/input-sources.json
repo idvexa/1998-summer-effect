@@ -1,0 +1,95 @@
+{
+  "inputs": [
+    {
+      "scene": "portrait",
+      "file": "Inputs/1.png",
+      "origin": "像塑官方预览视频",
+      "frame_index_zero_based": 30,
+      "source_size": [
+        720,
+        1280
+      ],
+      "render_size": [
+        720,
+        1280
+      ],
+      "original_sample_name": "female-blink.mp4",
+      "portable_file": "docs/evidence/shared/inputs/portrait.png"
+    },
+    {
+      "scene": "sunlight",
+      "file": "Inputs/2.png",
+      "origin": "像塑官方预览视频",
+      "frame_index_zero_based": 30,
+      "source_size": [
+        1080,
+        1920
+      ],
+      "render_size": [
+        1080,
+        1920
+      ],
+      "original_sample_name": "sky.mp4",
+      "portable_file": "docs/evidence/shared/inputs/sunlight.png"
+    },
+    {
+      "scene": "street",
+      "file": "Inputs/3.png",
+      "origin": "像塑官方预览视频；覆盖街道路面纹理，不代表完整城市街景",
+      "frame_index_zero_based": 30,
+      "source_size": [
+        720,
+        1280
+      ],
+      "render_size": [
+        720,
+        1280
+      ],
+      "original_sample_name": "road1.mp4",
+      "portable_file": "docs/evidence/shared/inputs/street.png"
+    },
+    {
+      "scene": "interior",
+      "file": "Inputs/4.png",
+      "origin": "像塑官方预览视频",
+      "frame_index_zero_based": 30,
+      "source_size": [
+        1080,
+        1920
+      ],
+      "render_size": [
+        1080,
+        1920
+      ],
+      "original_sample_name": "sofa1.mp4",
+      "portable_file": "docs/evidence/shared/inputs/interior.png"
+    },
+    {
+      "scene": "night",
+      "file": "Inputs/night-original.jpg",
+      "title": "Night Street view in our city",
+      "author": "ONEwhoTHOughts",
+      "license": "CC0 1.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Night_Street_view_in_our_city.jpg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Night_Street_view_in_our_city.jpg",
+      "source_size": [
+        2304,
+        3636
+      ],
+      "render_size": [
+        1152,
+        2048
+      ],
+      "source_capture": "OPPO Reno13 Pro 5G, ISO2000, 2025-03-06, according to Commons metadata",
+      "adaptation": "像塑本地媒体预览转换并裁切至竖屏；全部状态使用同一转换输入。原JPEG留存。",
+      "portable_file": "docs/evidence/shared/inputs/night.jpg"
+    }
+  ],
+  "method": "Fixed original frames loaded via official local media preview UI, selected through official MCP. No added scene image remains. Original film shader/control source unchanged. All comparisons use editor-persisted module flags, reset, 1400ms settle, one-second VESDK recording, decoded frame n-3 as PNG. Native video dimensions retained; no upscale or retouch.",
+  "limitations": [
+    "PNG contains prior input and video export compression. It is not an uncompressed GPU framebuffer dump.",
+    "All module matrices freeze grain time at zero; dynamic evidence is separate.",
+    "Not phone performance, not calibrated 35mm stock matching."
+  ],
+  "discarded": "Each scene/discarded-early-capture contains superseded short clips with reset/initialization transitions and is excluded from final conclusions."
+}

@@ -1,0 +1,189 @@
+[
+  {
+    "file": "diagnostics\\01_V011_Response.mp4",
+    "frame_count": 27,
+    "frame_index_zero_based": 24,
+    "size": [
+      1152,
+      2048
+    ],
+    "encoded_fps_not_render_fps": 30.0,
+    "png_sha256": "7732c5b4cf3c5187723e1aa0100d0f6c60f61bbe6b8a7e630c03e0b527450fbe"
+  },
+  {
+    "file": "diagnostics\\02_V02_Response.mp4",
+    "frame_count": 28,
+    "frame_index_zero_based": 25,
+    "size": [
+      1152,
+      2048
+    ],
+    "encoded_fps_not_render_fps": 30.0,
+    "png_sha256": "e66d62089cf9f883ec0ff174032cc29711e7e35b968eef8ac3cd4aa522c71935"
+  },
+  {
+    "file": "interior\\00_Original.mp4",
+    "frame_count": 27,
+    "frame_index_zero_based": 24,
+    "size": [
+      1080,
+      1920
+    ],
+    "encoded_fps_not_render_fps": 30.0,
+    "png_sha256": "1d3e16ddf87b1ccb8f78349787de3e9b13c372c802ceadfbb71e163291f6f585"
+  },
+  {
+    "file": "interior\\01_V011.mp4",
+    "frame_count": 28,
+    "frame_index_zero_based": 25,
+    "size": [
+      1080,
+      1920
+    ],
+    "encoded_fps_not_render_fps": 30.0,
+    "png_sha256": "b3abfe9b19b01187add455cfd9dddbcc41e341b430445084701b9abd1e4dd4ce"
+  },
+  {
+    "file": "interior\\02_V02.mp4",
+    "frame_count": 28,
+    "frame_index_zero_based": 25,
+    "size": [
+      1080,
+      1920
+    ],
+    "encoded_fps_not_render_fps": 30.0,
+    "png_sha256": "f921660e3f270a0e1e571212b567d3148f1bfb186ea50b6f33844c1e56728254"
+  },
+  {
+    "file": "night\\00_Original.mp4",
+    "frame_count": 28,
+    "frame_index_zero_based": 25,
+    "size": [
+      1152,
+      2048
+    ],
+    "encoded_fps_not_render_fps": 30.0,
+    "png_sha256": "54e7b835c5e703e39de84f77c2c756bf76e0d394e7a0bf61c3f13fedf632fd50"
+  },
+  {
+    "file": "night\\01_V011.mp4",
+    "frame_count": 28,
+    "frame_index_zero_based": 25,
+    "size": [
+      1152,
+      2048
+    ],
+    "encoded_fps_not_render_fps": 30.0,
+    "png_sha256": "2d8a1e9f0198662cc9d1fcdc878d05348853537b0cfb5f41db04981edbd9c835"
+  },
+  {
+    "file": "night\\02_V02.mp4",
+    "frame_count": 28,
+    "frame_index_zero_based": 25,
+    "size": [
+      1152,
+      2048
+    ],
+    "encoded_fps_not_render_fps": 30.0,
+    "png_sha256": "3908b1a95afe53b28990c3a7542cd6251b5d6e895e6ec2b9083b2bd349fb4d98"
+  },
+  {
+    "file": "portrait\\00_Original.mp4",
+    "frame_count": 28,
+    "frame_index_zero_based": 25,
+    "size": [
+      720,
+      1280
+    ],
+    "encoded_fps_not_render_fps": 30.0,
+    "png_sha256": "1f8da6fb7e2df4e9a7236eb7883520e7b80994e85b1d6a240791aff3e81b40bb"
+  },
+  {
+    "file": "portrait\\01_V011.mp4",
+    "frame_count": 28,
+    "frame_index_zero_based": 25,
+    "size": [
+      720,
+      1280
+    ],
+    "encoded_fps_not_render_fps": 30.0,
+    "png_sha256": "cc0879f14782acbe602dfee086e84512cf6a318e926e65f3f60ac84f0ec5cd5e"
+  },
+  {
+    "file": "portrait\\02_V02.mp4",
+    "frame_count": 28,
+    "frame_index_zero_based": 25,
+    "size": [
+      720,
+      1280
+    ],
+    "encoded_fps_not_render_fps": 30.0,
+    "png_sha256": "3ae733c15b115f4ba7636d5c5102ac00b0703921b033493328a551e6f1571886"
+  },
+  {
+    "file": "street\\00_Original.mp4",
+    "frame_count": 28,
+    "frame_index_zero_based": 25,
+    "size": [
+      720,
+      1280
+    ],
+    "encoded_fps_not_render_fps": 30.0,
+    "png_sha256": "5bd80a74fa5b971d2ae457dba41bff5a724195f80ab8730b2c821523f0755f58"
+  },
+  {
+    "file": "street\\01_V011.mp4",
+    "frame_count": 28,
+    "frame_index_zero_based": 25,
+    "size": [
+      720,
+      1280
+    ],
+    "encoded_fps_not_render_fps": 30.0,
+    "png_sha256": "64ce9fd261ccf68faac778793bda2504b46b5dd8b65725e917ba880902db5eff"
+  },
+  {
+    "file": "street\\02_V02.mp4",
+    "frame_count": 28,
+    "frame_index_zero_based": 25,
+    "size": [
+      720,
+      1280
+    ],
+    "encoded_fps_not_render_fps": 30.0,
+    "png_sha256": "03f5d4f007f3098a3ce71fd17438d54363024650315b0388bf9c60d725dab414"
+  },
+  {
+    "file": "sunlight\\00_Original.mp4",
+    "frame_count": 28,
+    "frame_index_zero_based": 25,
+    "size": [
+      1080,
+      1920
+    ],
+    "encoded_fps_not_render_fps": 30.0,
+    "png_sha256": "e2ab7e08b58b2fe5605d06efd81ef056fc29ece13a675ee9df9f80c32357da5e"
+  },
+  {
+    "file": "sunlight\\01_V011.mp4",
+    "frame_count": 28,
+    "frame_index_zero_based": 25,
+    "size": [
+      1080,
+      1920
+    ],
+    "encoded_fps_not_render_fps": 30.0,
+    "png_sha256": "2eeb09b134b5948dfb6b2929b674872589714f15a2ea3c6fddc97501fd609daa"
+  },
+  {
+    "file": "sunlight\\02_V02.mp4",
+    "frame_count": 28,
+    "frame_index_zero_based": 25,
+    "size": [
+      1080,
+      1920
+    ],
+    "encoded_fps_not_render_fps": 30.0,
+    "png_sha256": "e3bbd4b6b303b6b6554e51eff9b9190d88bca9c2bef8ab2c20429fbf72b553c4"
+  }
+]

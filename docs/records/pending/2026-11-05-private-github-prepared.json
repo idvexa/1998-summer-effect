@@ -1,0 +1,143 @@
+{
+  "product_version": "Visible Candidate 1 / C1（实验，未验收）",
+  "pipeline": [
+    "模板Filter关闭、旧前景Image隐藏；启用链路没有原创LUT。",
+    "原输入→近似sRGB解码→Halation→曝光→C1明暗/色彩与色域压缩→sRGB编码/钳位。",
+    "像塑原生Bloom→C1动态颗粒→输出；当前颗粒冻结只是对照采集状态。"
+  ],
+  "parameters": [
+    "编辑器当前：总强度1，色彩1，曝光+.05档，颗粒.6/尺寸1，Bloom .22，Halation .35/尺度1，四模块启用，diagnosticMode=0，freezeTime=true，profile=false。这是静态回读，不是GPU实时getter。",
+    "脚本默认：色彩1、颗粒.6、freezeTime=false；磁盘场景仍保存旧值.8/.45/false。当前仍使用夜景固定图。",
+    "C1明暗：shadowLift=1.40、尺度.05，中灰.18，幂1.10，三次肩部，RGB limit=1.04/1.02/.98；肤色耦合/参考保护=.65/.55。均为工程参数，非Kodak拟合数据。",
+    "C1颗粒：三hash求和细噪声权重.72，低频value noise权重.28、尺度.52，30Hz虚拟颗粒时钟，彩噪.025，幅度系数.095；末端编码RGB叠加。",
+    "Bloom：脚本请求intensity=.242、threshold=.88、softKnee=.15、diffuse=2.5、clamp=3、白色；静态编辑器clamp=65513，未确认GPU实际值。",
+    "Halation：线性高亮smoothstep(.72,.96)，5×5权重，默认采样步长1像素/支持半径2，增益.50×.35，暖色比例[1,.16,.02]。",
+    "采集口径：同一固定输入、颗粒时钟0，reset→1400ms稳定→录1秒→倒数第3帧解码。没有无损读回；近黑/近白及像素差不是胶片评分。"
+  ],
+  "task_id": "2026-11-05-private-github-prepared",
+  "date": "2026-11-05",
+  "summary": "按用户明确授权创建idvexa/1998-summer-effect，API确认Private；补齐可移植证据、备份和上传检查，准备普通推送。此条不宣称push或ChatGPT读取已通过。",
+  "scope": "仅信息同步；创建指定私仓、保留Git历史、复制现有证据、更新协作流程和记录，不改胶片算法或场景、不生成图片、不发布特效。",
+  "product_state": "Visible C1仍未验收。本轮MCP只读核对Visible-Test身份与结构；最后完整保存状态观测为2026-11-04T16:03:08Z的scene_dirty=true，本轮未重查保存标志。磁盘场景与该次编辑器控制值不一致；未保存、重置或调整预览。",
+  "version_change": "产品版本不变；仅私仓同步和项目协作资料",
+  "changes": [
+    {
+      "file": "AGENTS.md / docs/SYNC_WORKFLOW.md / docs/GITHUB_SYNC_PLAN.md / README.md",
+      "change": "登记用户已批准的指定私仓上传范围，建立任务分支、记录、普通推送、SHA回读与revert流程",
+      "reason": "用户明确授权创建1998-summer-effect私仓，避免继续引用旧的待确认限制",
+      "test_result": "仓库官方API回读private=true/visibility=private；push尚未执行"
+    },
+    {
+      "file": "docs/evidence/shared/",
+      "change": "逐字节复制46项既有输入、V011/V02五场景及C1三场景结果、6段C1录制、源码基线及历史报告；建立相对路径manifest和来源导航",
+      "reason": "让ChatGPT在同一commit读取素材、结果和参数，而不依赖E盘外部路径",
+      "test_result": "46项SHA-256/字节数通过；PNG未生成或重编码；C1未验收及有损录制/夜景尺寸变化限制保留"
+    },
+    {
+      "file": ".gitignore / .githooks/pre-push / tools/repo_guard.py",
+      "change": "扩充凭据和缓存排除；增加历史/暂存blob、元数据、体积与证据哈希的本地推送前检查",
+      "reason": "防止后续误传敏感信息和不必要大文件",
+      "test_result": "8项安全工具检查通过；初版将压缩像素误识别成邮箱，修正为文本/解码元数据检查后通过；两份真实报告均保留"
+    },
+    {
+      "file": "docs/evidence/github-sync-20261105/",
+      "change": "登记本地bundle备份、167个受保护文件核对、实时身份只读回读、私仓创建和安全检查结果",
+      "reason": "可核对授权、历史保护与当前同步边界",
+      "test_result": "原Visible57/V02与V011各55文件哈希不变；已有5个Git提交保留"
+    }
+  ],
+  "verification": [
+    {
+      "status": "已实际验证",
+      "kind": "仓库创建与私有性",
+      "claim": "指定个人仓库已创建，API确认Private；本条记录时尚未推送。",
+      "evidence": [
+        "docs/evidence/github-sync-20261105/repository-created.json"
+      ]
+    },
+    {
+      "status": "已实际验证",
+      "kind": "原始文件与历史备份",
+      "claim": "167个受保护文件保持既有哈希，完整5提交Git bundle已建立并verify通过。",
+      "evidence": [
+        "docs/evidence/github-sync-20261105/baseline.json"
+      ]
+    },
+    {
+      "status": "已实际验证",
+      "kind": "证据可访问性与完整性",
+      "claim": "46个现有证据文件在仓库内逐字节复制，尺寸/哈希登记；同一静态输入的历史采集口径保留。",
+      "evidence": [
+        "docs/evidence/shared/manifest.json",
+        "docs/evidence/shared/input-sources.json"
+      ]
+    },
+    {
+      "status": "已实际验证",
+      "kind": "上传范围有限规则检查",
+      "claim": "5提交历史与当前暂存区未命中已知凭据/个人邮箱格式；38图片元数据检查无GPS或身份字段命中，最大blob约4.68MB。机器缓存路径已人工审查，保留原字节/历史；不是绝对隐私保证。",
+      "evidence": [
+        "docs/evidence/github-sync-20261105/pre-upload-check-v2.json",
+        "docs/evidence/github-sync-20261105/guard-validation.json"
+      ]
+    },
+    {
+      "status": "已实际验证",
+      "kind": "MCP工程身份",
+      "claim": "本轮只读确认活动工程仍为Visible-Test；未修改场景、源码、参数或预览。",
+      "evidence": [
+        "docs/evidence/github-sync-20261105/live-project-identity.json"
+      ]
+    },
+    {
+      "status": "尚未验证",
+      "kind": "远程提交一致性",
+      "claim": "下一步执行普通push及远端SHA/文件回读；本记录不提前宣称已上传。",
+      "evidence": []
+    },
+    {
+      "status": "尚未验证",
+      "kind": "ChatGPT私仓读取",
+      "claim": "本轮连接器调用仍返回Unknown tool，本机API认证不能证明ChatGPT授权或源码/图片读取能力。",
+      "evidence": []
+    },
+    {
+      "status": "尚未验证",
+      "kind": "本轮胶片测试",
+      "claim": "本轮未重新编译、运行或渲染；既有编译记录不等于新一轮画质或手机性能验收。",
+      "evidence": []
+    },
+    {
+      "status": "存在问题",
+      "kind": "C1保存与画质限制",
+      "claim": "上次完整回读的控制值与磁盘场景不同；C1未验收、人物颗粒偏强。夜景原JPEG2304×3636、媒体转换曾记录1298×2048、输出1152×2048；PNG来自有损录制，Bloom实际clamp及端到端颜色域未核实。",
+      "evidence": [
+        "docs/evidence/information-system/current-mcp.json",
+        "docs/evidence/information-system/saved-scene-excerpt.json",
+        "docs/evidence/shared/c1/capture-observations.json"
+      ]
+    }
+  ],
+  "issues": [
+    "ChatGPT连接器读取未验证；需ChatGPT侧对同一commit独立检查。",
+    "C1未验收，磁盘场景与最后完整编辑器回读不一致；本轮不保存、不修改算法。",
+    "PNG含原有视频压缩；夜景尺寸映射尚未确认；未进行Portra同景标定或手机性能测试。",
+    "原生Bloom实际clamp与端到端颜色域未核实。",
+    "历史任务日志保留原本机路径；当前共享证据可由相对路径读取，不等于历史完整媒体库已上传。"
+  ],
+  "next_actions": [
+    "P0：普通推送main及codex/project-records，核对远端SHA与关键资料哈希。",
+    "P0：完成交付后等待ChatGPT验证读取，不自动开始画质开发。",
+    "P1：后续任务按记录/检查/提交/私仓普通推送流程维护。"
+  ],
+  "audit_sources": [
+    {
+      "path": "docs/evidence/shared",
+      "archive_prefix": "Evidence/Shared"
+    },
+    {
+      "path": "docs/evidence/github-sync-20261105",
+      "archive_prefix": "Evidence/GitHubSync"
+    }
+  ]
+}

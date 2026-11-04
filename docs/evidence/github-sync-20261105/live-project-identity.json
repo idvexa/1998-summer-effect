@@ -1,0 +1,24 @@
+{
+  "identity": {
+    "instance_id": "1",
+    "instance_generation": "72272-1793769966020",
+    "project_id": "7e638477-ac9d-d77c-0fb0-f121e606ee11",
+    "project_name": "未命名",
+    "project_path": "E:\\XiangsuProjects\\1998-Summer-Visible-20261104\\Visible-Test"
+  },
+  "runtime": {
+    "ready": true,
+    "tool_state": "ready",
+    "project_state": "ready"
+  },
+  "project": {
+    "path": "E:\\XiangsuProjects\\1998-Summer-Visible-20261104\\Visible-Test",
+    "name": "Visible-Test"
+  },
+  "scene_counts": {
+    "renderGroups": 5,
+    "sceneObjects": 7
+  },
+  "scope": "Read-only identity and structure, no scene save, parameter change, preview reset, compilation, or rendering. Last full save-state observation retained separately.",
+  "save_state_requeried": false
+}

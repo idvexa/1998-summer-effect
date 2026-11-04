@@ -1,0 +1,43 @@
+{
+  "status": "blocked",
+  "head": "a7f67fd8d5d58ddc3f72136673327fe6f560158b",
+  "commits": 5,
+  "unique_blobs_in_history_and_index": 146,
+  "tracked_files": 142,
+  "largest_blob_bytes": 4679957,
+  "blob_size_limit_bytes": 26214400,
+  "image_metadata_checked_files": 38,
+  "shared_evidence_verified_files": 46,
+  "findings": [
+    {
+      "category": "personal_email",
+      "path": "docs/evidence/shared/c1/interior/01_V02_old.png",
+      "oid": "5392fa6576a28716bc8fe04bde630e431f10a525",
+      "line": 2140
+    },
+    {
+      "category": "personal_email",
+      "path": "docs/evidence/shared/c1/interior/02_Candidate.mp4",
+      "oid": "dfdae3c7be09a800f83e01c0c6e2c4de5755a569",
+      "line": 1294
+    }
+  ],
+  "machine_path_warning_files": [
+    "Assets/画面特效.oVideoEffectJSA.extra",
+    "docs/evidence/information-system/current-mcp.json",
+    "docs/evidence/shared/v02/mcp-verification-evidence.json",
+    "docs/records/current.json",
+    "docs/records/pending/2026-11-05-information-system-delivery.json",
+    "docs/records/pending/2026-11-05-information-system-ordering-fix.json",
+    "docs/records/pending/2026-11-05-information-system-setup.json",
+    "docs/records/pending/2026-11-05-information-system-verified.json",
+    "docs/records/pending/2026-11-05-private-github-sync-plan.json",
+    "docs/records/tasks/2026-11-05-information-system-delivery.json",
+    "docs/records/tasks/2026-11-05-information-system-ordering-fix.json",
+    "docs/records/tasks/2026-11-05-information-system-setup.json",
+    "docs/records/tasks/2026-11-05-information-system-verified.json",
+    "effect.dyehpj"
+  ],
+  "machine_path_review": "Historical local cache/tool paths retained to preserve project bytes and Git history. Numeric Windows profile directory only; no real name/contact found in the reviewed occurrences.",
+  "limitations": "Known-format checks and metadata review, not a proof that all sensitive content is absent. Matched values never printed. Official preview samples and attributed CC0 night scene are test media, not user private camera captures."
+}

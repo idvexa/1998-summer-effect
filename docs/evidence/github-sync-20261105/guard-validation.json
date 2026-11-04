@@ -1,0 +1,15 @@
+{
+  "checks": {
+    "synthetic_key_detected": true,
+    "synthetic_private_key_detected": true,
+    "synthetic_email_detected": true,
+    "placeholder_email_allowed": true,
+    "env_blocked": true,
+    "credential_directory_blocked": true,
+    "shader_path_allowed": true,
+    "shared_evidence_hashes_pass": true
+  },
+  "initial_rule_issue": "Initial generic email regex hit compressed PNG/MP4 bytes, not text metadata. Original failed report retained; generic patterns now restricted to UTF-8 text and decoded image metadata. High-confidence credential patterns still scan all blob bytes.",
+  "final_report": "pre-upload-check-v2.json",
+  "no_secret_values_printed": true
+}

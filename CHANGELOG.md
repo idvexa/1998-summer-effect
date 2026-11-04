@@ -1,8 +1,19 @@
 # 《1998年的夏天》变更记录
 
-同步任务：2026-11-05-private-github-sync-plan · 2026-11-05（Asia/Singapore）
+同步任务：2026-11-05-private-github-prepared · 2026-11-05（Asia/Singapore）
 
 编译、运行、视觉观察和用户验收分开记录；历史回填不视为本轮重测。
+
+## 2026-11-05 · 2026-11-05-private-github-prepared
+
+按用户明确授权创建idvexa/1998-summer-effect，API确认Private；补齐可移植证据、备份和上传检查，准备普通推送。此条不宣称push或ChatGPT读取已通过。
+
+版本：Visible Candidate 1 / C1（实验，未验收）；产品版本不变；仅私仓同步和项目协作资料。
+
+- `AGENTS.md / docs/SYNC_WORKFLOW.md / docs/GITHUB_SYNC_PLAN.md / README.md`：登记用户已批准的指定私仓上传范围，建立任务分支、记录、普通推送、SHA回读与revert流程；原因：用户明确授权创建1998-summer-effect私仓，避免继续引用旧的待确认限制；测试：仓库官方API回读private=true/visibility=private；push尚未执行。
+- `docs/evidence/shared/`：逐字节复制46项既有输入、V011/V02五场景及C1三场景结果、6段C1录制、源码基线及历史报告；建立相对路径manifest和来源导航；原因：让ChatGPT在同一commit读取素材、结果和参数，而不依赖E盘外部路径；测试：46项SHA-256/字节数通过；PNG未生成或重编码；C1未验收及有损录制/夜景尺寸变化限制保留。
+- `.gitignore / .githooks/pre-push / tools/repo_guard.py`：扩充凭据和缓存排除；增加历史/暂存blob、元数据、体积与证据哈希的本地推送前检查；原因：防止后续误传敏感信息和不必要大文件；测试：8项安全工具检查通过；初版将压缩像素误识别成邮箱，修正为文本/解码元数据检查后通过；两份真实报告均保留。
+- `docs/evidence/github-sync-20261105/`：登记本地bundle备份、167个受保护文件核对、实时身份只读回读、私仓创建和安全检查结果；原因：可核对授权、历史保护与当前同步边界；测试：原Visible57/V02与V011各55文件哈希不变；已有5个Git提交保留。
 
 ## 2026-11-05 · 2026-11-05-private-github-sync-plan
 

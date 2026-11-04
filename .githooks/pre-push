@@ -1,0 +1,4 @@
+#!/bin/sh
+# Repository checks run locally; no credentials are read by these checks.
+python -X utf8 tools/project_sync.py check || exit 1
+python -X utf8 tools/repo_guard.py || exit 1

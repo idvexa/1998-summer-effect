@@ -1,0 +1,1426 @@
+{
+  "editor_version": "9.7.6",
+  "instance_id": "1",
+  "compile_after_save": {"state":"succeeded","source_hash":"451a8fe76cf89368bf2b91d01b84d3c9","attempt_id":6,"has_working_version":true,"timed_out":false,"note":"Official exact compile check after editor saved serialized OMTL; response returned at mutation_revision 272."},
+  "source_inputs": {
+    "portrait": "E:\\XiangsuProjects\\1998-Summer-QA-20261104\\Outputs\\Inputs\\1.png",
+    "sunlight": "E:\\XiangsuProjects\\1998-Summer-QA-20261104\\Outputs\\Inputs\\2.png",
+    "street": "E:\\XiangsuProjects\\1998-Summer-QA-20261104\\Outputs\\Inputs\\3.png",
+    "interior": "E:\\XiangsuProjects\\1998-Summer-QA-20261104\\Outputs\\Inputs\\4.png",
+    "night": "C:\\Users\\32440\\AppData\\Local\\DouyinAR\\Shared\\Resources\\CustomMedias\\b7a41ce6-a4b3-182f-132e-cdf0951d2a55.jpg"
+  },
+  "comparison_capture": [
+    {
+      "scene": "portrait",
+      "mode": "01_V011",
+      "freezeTime": true,
+      "input": "E:\\XiangsuProjects\\1998-Summer-QA-20261104\\Outputs\\Inputs\\1.png",
+      "result": {
+        "executed": 3,
+        "failed": 0,
+        "skipped": 0,
+        "success": true,
+        "status": "success",
+        "results": [
+          {
+            "command_type": "reset_preview",
+            "status": "success",
+            "result": {
+              "success": true
+            }
+          },
+          {
+            "command_type": "wait",
+            "status": "success",
+            "result": {
+              "success": true,
+              "waited_ms": 1400
+            }
+          },
+          {
+            "command_type": "record_preview_video_mp4",
+            "status": "success",
+            "result": {
+              "success": true,
+              "path": "E:\\XiangsuProjects\\1998-Summer-V02-20261104\\Outputs\\portrait\\01_V011.mp4",
+              "duration_ms": 1000,
+              "total_elapsed_ms": 1029,
+              "mime_type": "video/mp4"
+            }
+          }
+        ],
+        "_handoff": {
+          "revision": 13,
+          "mutation_revision": 240
+        }
+      }
+    },
+    {
+      "scene": "sunlight",
+      "mode": "01_V011",
+      "freezeTime": true,
+      "input": "E:\\XiangsuProjects\\1998-Summer-QA-20261104\\Outputs\\Inputs\\2.png",
+      "result": {
+        "executed": 3,
+        "failed": 0,
+        "skipped": 0,
+        "success": true,
+        "status": "success",
+        "results": [
+          {
+            "command_type": "reset_preview",
+            "status": "success",
+            "result": {
+              "success": true
+            }
+          },
+          {
+            "command_type": "wait",
+            "status": "success",
+            "result": {
+              "success": true,
+              "waited_ms": 1400
+            }
+          },
+          {
+            "command_type": "record_preview_video_mp4",
+            "status": "success",
+            "result": {
+              "success": true,
+              "path": "E:\\XiangsuProjects\\1998-Summer-V02-20261104\\Outputs\\sunlight\\01_V011.mp4",
+              "duration_ms": 1000,
+              "total_elapsed_ms": 1046,
+              "mime_type": "video/mp4"
+            }
+          }
+        ],
+        "_handoff": {
+          "revision": 13,
+          "mutation_revision": 241
+        }
+      }
+    },
+    {
+      "scene": "street",
+      "mode": "01_V011",
+      "freezeTime": true,
+      "input": "E:\\XiangsuProjects\\1998-Summer-QA-20261104\\Outputs\\Inputs\\3.png",
+      "result": {
+        "executed": 3,
+        "failed": 0,
+        "skipped": 0,
+        "success": true,
+        "status": "success",
+        "results": [
+          {
+            "command_type": "reset_preview",
+            "status": "success",
+            "result": {
+              "success": true
+            }
+          },
+          {
+            "command_type": "wait",
+            "status": "success",
+            "result": {
+              "success": true,
+              "waited_ms": 1400
+            }
+          },
+          {
+            "command_type": "record_preview_video_mp4",
+            "status": "success",
+            "result": {
+              "success": true,
+              "path": "E:\\XiangsuProjects\\1998-Summer-V02-20261104\\Outputs\\street\\01_V011.mp4",
+              "duration_ms": 1000,
+              "total_elapsed_ms": 1031,
+              "mime_type": "video/mp4"
+            }
+          }
+        ],
+        "_handoff": {
+          "revision": 13,
+          "mutation_revision": 242
+        }
+      }
+    },
+    {
+      "scene": "interior",
+      "mode": "01_V011",
+      "freezeTime": true,
+      "input": "E:\\XiangsuProjects\\1998-Summer-QA-20261104\\Outputs\\Inputs\\4.png",
+      "result": {
+        "executed": 3,
+        "failed": 0,
+        "skipped": 0,
+        "success": true,
+        "status": "success",
+        "results": [
+          {
+            "command_type": "reset_preview",
+            "status": "success",
+            "result": {
+              "success": true
+            }
+          },
+          {
+            "command_type": "wait",
+            "status": "success",
+            "result": {
+              "success": true,
+              "waited_ms": 1400
+            }
+          },
+          {
+            "command_type": "record_preview_video_mp4",
+            "status": "success",
+            "result": {
+              "success": true,
+              "path": "E:\\XiangsuProjects\\1998-Summer-V02-20261104\\Outputs\\interior\\01_V011.mp4",
+              "duration_ms": 1000,
+              "total_elapsed_ms": 1025,
+              "mime_type": "video/mp4"
+            }
+          }
+        ],
+        "_handoff": {
+          "revision": 13,
+          "mutation_revision": 243
+        }
+      }
+    },
+    {
+      "scene": "night",
+      "mode": "01_V011",
+      "freezeTime": true,
+      "input": "C:\\Users\\32440\\AppData\\Local\\DouyinAR\\Shared\\Resources\\CustomMedias\\b7a41ce6-a4b3-182f-132e-cdf0951d2a55.jpg",
+      "result": {
+        "executed": 3,
+        "failed": 0,
+        "skipped": 0,
+        "success": true,
+        "status": "success",
+        "results": [
+          {
+            "command_type": "reset_preview",
+            "status": "success",
+            "result": {
+              "success": true
+            }
+          },
+          {
+            "command_type": "wait",
+            "status": "success",
+            "result": {
+              "success": true,
+              "waited_ms": 1400
+            }
+          },
+          {
+            "command_type": "record_preview_video_mp4",
+            "status": "success",
+            "result": {
+              "success": true,
+              "path": "E:\\XiangsuProjects\\1998-Summer-V02-20261104\\Outputs\\night\\01_V011.mp4",
+              "duration_ms": 1000,
+              "total_elapsed_ms": 1030,
+              "mime_type": "video/mp4"
+            }
+          }
+        ],
+        "_handoff": {
+          "revision": 13,
+          "mutation_revision": 244
+        }
+      }
+    },
+    {
+      "scene": "portrait",
+      "mode": "00_Original",
+      "input": "E:\\XiangsuProjects\\1998-Summer-QA-20261104\\Outputs\\Inputs\\1.png",
+      "result": {
+        "executed": 3,
+        "failed": 0,
+        "skipped": 0,
+        "success": true,
+        "status": "success",
+        "results": [
+          {
+            "command_type": "reset_preview",
+            "status": "success",
+            "result": {
+              "success": true
+            }
+          },
+          {
+            "command_type": "wait",
+            "status": "success",
+            "result": {
+              "success": true,
+              "waited_ms": 1400
+            }
+          },
+          {
+            "command_type": "record_preview_video_mp4",
+            "status": "success",
+            "result": {
+              "success": true,
+              "path": "E:\\XiangsuProjects\\1998-Summer-V02-20261104\\Outputs\\portrait\\00_Original.mp4",
+              "duration_ms": 1000,
+              "total_elapsed_ms": 1026,
+              "mime_type": "video/mp4"
+            }
+          }
+        ],
+        "_handoff": {
+          "revision": 13,
+          "mutation_revision": 248
+        }
+      }
+    },
+    {
+      "scene": "sunlight",
+      "mode": "00_Original",
+      "input": "E:\\XiangsuProjects\\1998-Summer-QA-20261104\\Outputs\\Inputs\\2.png",
+      "result": {
+        "executed": 3,
+        "failed": 0,
+        "skipped": 0,
+        "success": true,
+        "status": "success",
+        "results": [
+          {
+            "command_type": "reset_preview",
+            "status": "success",
+            "result": {
+              "success": true
+            }
+          },
+          {
+            "command_type": "wait",
+            "status": "success",
+            "result": {
+              "success": true,
+              "waited_ms": 1400
+            }
+          },
+          {
+            "command_type": "record_preview_video_mp4",
+            "status": "success",
+            "result": {
+              "success": true,
+              "path": "E:\\XiangsuProjects\\1998-Summer-V02-20261104\\Outputs\\sunlight\\00_Original.mp4",
+              "duration_ms": 1000,
+              "total_elapsed_ms": 1030,
+              "mime_type": "video/mp4"
+            }
+          }
+        ],
+        "_handoff": {
+          "revision": 13,
+          "mutation_revision": 249
+        }
+      }
+    },
+    {
+      "scene": "street",
+      "mode": "00_Original",
+      "input": "E:\\XiangsuProjects\\1998-Summer-QA-20261104\\Outputs\\Inputs\\3.png",
+      "result": {
+        "executed": 3,
+        "failed": 0,
+        "skipped": 0,
+        "success": true,
+        "status": "success",
+        "results": [
+          {
+            "command_type": "reset_preview",
+            "status": "success",
+            "result": {
+              "success": true
+            }
+          },
+          {
+            "command_type": "wait",
+            "status": "success",
+            "result": {
+              "success": true,
+              "waited_ms": 1400
+            }
+          },
+          {
+            "command_type": "record_preview_video_mp4",
+            "status": "success",
+            "result": {
+              "success": true,
+              "path": "E:\\XiangsuProjects\\1998-Summer-V02-20261104\\Outputs\\street\\00_Original.mp4",
+              "duration_ms": 1000,
+              "total_elapsed_ms": 1026,
+              "mime_type": "video/mp4"
+            }
+          }
+        ],
+        "_handoff": {
+          "revision": 13,
+          "mutation_revision": 250
+        }
+      }
+    },
+    {
+      "scene": "interior",
+      "mode": "00_Original",
+      "input": "E:\\XiangsuProjects\\1998-Summer-QA-20261104\\Outputs\\Inputs\\4.png",
+      "result": {
+        "executed": 3,
+        "failed": 0,
+        "skipped": 0,
+        "success": true,
+        "status": "success",
+        "results": [
+          {
+            "command_type": "reset_preview",
+            "status": "success",
+            "result": {
+              "success": true
+            }
+          },
+          {
+            "command_type": "wait",
+            "status": "success",
+            "result": {
+              "success": true,
+              "waited_ms": 1400
+            }
+          },
+          {
+            "command_type": "record_preview_video_mp4",
+            "status": "success",
+            "result": {
+              "success": true,
+              "path": "E:\\XiangsuProjects\\1998-Summer-V02-20261104\\Outputs\\interior\\00_Original.mp4",
+              "duration_ms": 1000,
+              "total_elapsed_ms": 1026,
+              "mime_type": "video/mp4"
+            }
+          }
+        ],
+        "_handoff": {
+          "revision": 13,
+          "mutation_revision": 251
+        }
+      }
+    },
+    {
+      "scene": "night",
+      "mode": "00_Original",
+      "input": "C:\\Users\\32440\\AppData\\Local\\DouyinAR\\Shared\\Resources\\CustomMedias\\b7a41ce6-a4b3-182f-132e-cdf0951d2a55.jpg",
+      "result": {
+        "executed": 3,
+        "failed": 0,
+        "skipped": 0,
+        "success": true,
+        "status": "success",
+        "results": [
+          {
+            "command_type": "reset_preview",
+            "status": "success",
+            "result": {
+              "success": true
+            }
+          },
+          {
+            "command_type": "wait",
+            "status": "success",
+            "result": {
+              "success": true,
+              "waited_ms": 1400
+            }
+          },
+          {
+            "command_type": "record_preview_video_mp4",
+            "status": "success",
+            "result": {
+              "success": true,
+              "path": "E:\\XiangsuProjects\\1998-Summer-V02-20261104\\Outputs\\night\\00_Original.mp4",
+              "duration_ms": 1000,
+              "total_elapsed_ms": 1035,
+              "mime_type": "video/mp4"
+            }
+          }
+        ],
+        "_handoff": {
+          "revision": 13,
+          "mutation_revision": 252
+        }
+      }
+    },
+    {
+      "scene": "portrait",
+      "mode": "02_V02",
+      "freezeTime": true,
+      "input": "E:\\XiangsuProjects\\1998-Summer-QA-20261104\\Outputs\\Inputs\\1.png",
+      "result": {
+        "executed": 3,
+        "failed": 0,
+        "skipped": 0,
+        "success": true,
+        "status": "success",
+        "results": [
+          {
+            "command_type": "reset_preview",
+            "status": "success",
+            "result": {
+              "success": true
+            }
+          },
+          {
+            "command_type": "wait",
+            "status": "success",
+            "result": {
+              "success": true,
+              "waited_ms": 1400
+            }
+          },
+          {
+            "command_type": "record_preview_video_mp4",
+            "status": "success",
+            "result": {
+              "success": true,
+              "path": "E:\\XiangsuProjects\\1998-Summer-V02-20261104\\Outputs\\portrait\\02_V02.mp4",
+              "duration_ms": 1000,
+              "total_elapsed_ms": 1037,
+              "mime_type": "video/mp4"
+            }
+          }
+        ],
+        "_handoff": {
+          "revision": 13,
+          "mutation_revision": 258
+        }
+      }
+    },
+    {
+      "scene": "sunlight",
+      "mode": "02_V02",
+      "freezeTime": true,
+      "input": "E:\\XiangsuProjects\\1998-Summer-QA-20261104\\Outputs\\Inputs\\2.png",
+      "result": {
+        "executed": 3,
+        "failed": 0,
+        "skipped": 0,
+        "success": true,
+        "status": "success",
+        "results": [
+          {
+            "command_type": "reset_preview",
+            "status": "success",
+            "result": {
+              "success": true
+            }
+          },
+          {
+            "command_type": "wait",
+            "status": "success",
+            "result": {
+              "success": true,
+              "waited_ms": 1400
+            }
+          },
+          {
+            "command_type": "record_preview_video_mp4",
+            "status": "success",
+            "result": {
+              "success": true,
+              "path": "E:\\XiangsuProjects\\1998-Summer-V02-20261104\\Outputs\\sunlight\\02_V02.mp4",
+              "duration_ms": 1000,
+              "total_elapsed_ms": 1034,
+              "mime_type": "video/mp4"
+            }
+          }
+        ],
+        "_handoff": {
+          "revision": 13,
+          "mutation_revision": 259
+        }
+      }
+    },
+    {
+      "scene": "street",
+      "mode": "02_V02",
+      "freezeTime": true,
+      "input": "E:\\XiangsuProjects\\1998-Summer-QA-20261104\\Outputs\\Inputs\\3.png",
+      "result": {
+        "executed": 3,
+        "failed": 0,
+        "skipped": 0,
+        "success": true,
+        "status": "success",
+        "results": [
+          {
+            "command_type": "reset_preview",
+            "status": "success",
+            "result": {
+              "success": true
+            }
+          },
+          {
+            "command_type": "wait",
+            "status": "success",
+            "result": {
+              "success": true,
+              "waited_ms": 1400
+            }
+          },
+          {
+            "command_type": "record_preview_video_mp4",
+            "status": "success",
+            "result": {
+              "success": true,
+              "path": "E:\\XiangsuProjects\\1998-Summer-V02-20261104\\Outputs\\street\\02_V02.mp4",
+              "duration_ms": 1000,
+              "total_elapsed_ms": 1023,
+              "mime_type": "video/mp4"
+            }
+          }
+        ],
+        "_handoff": {
+          "revision": 13,
+          "mutation_revision": 260
+        }
+      }
+    },
+    {
+      "scene": "interior",
+      "mode": "02_V02",
+      "freezeTime": true,
+      "input": "E:\\XiangsuProjects\\1998-Summer-QA-20261104\\Outputs\\Inputs\\4.png",
+      "result": {
+        "executed": 3,
+        "failed": 0,
+        "skipped": 0,
+        "success": true,
+        "status": "success",
+        "results": [
+          {
+            "command_type": "reset_preview",
+            "status": "success",
+            "result": {
+              "success": true
+            }
+          },
+          {
+            "command_type": "wait",
+            "status": "success",
+            "result": {
+              "success": true,
+              "waited_ms": 1400
+            }
+          },
+          {
+            "command_type": "record_preview_video_mp4",
+            "status": "success",
+            "result": {
+              "success": true,
+              "path": "E:\\XiangsuProjects\\1998-Summer-V02-20261104\\Outputs\\interior\\02_V02.mp4",
+              "duration_ms": 1000,
+              "total_elapsed_ms": 1034,
+              "mime_type": "video/mp4"
+            }
+          }
+        ],
+        "_handoff": {
+          "revision": 13,
+          "mutation_revision": 261
+        }
+      }
+    },
+    {
+      "scene": "night",
+      "mode": "02_V02",
+      "freezeTime": true,
+      "input": "C:\\Users\\32440\\AppData\\Local\\DouyinAR\\Shared\\Resources\\CustomMedias\\b7a41ce6-a4b3-182f-132e-cdf0951d2a55.jpg",
+      "result": {
+        "executed": 3,
+        "failed": 0,
+        "skipped": 0,
+        "success": true,
+        "status": "success",
+        "results": [
+          {
+            "command_type": "reset_preview",
+            "status": "success",
+            "result": {
+              "success": true
+            }
+          },
+          {
+            "command_type": "wait",
+            "status": "success",
+            "result": {
+              "success": true,
+              "waited_ms": 1400
+            }
+          },
+          {
+            "command_type": "record_preview_video_mp4",
+            "status": "success",
+            "result": {
+              "success": true,
+              "path": "E:\\XiangsuProjects\\1998-Summer-V02-20261104\\Outputs\\night\\02_V02.mp4",
+              "duration_ms": 1000,
+              "total_elapsed_ms": 1038,
+              "mime_type": "video/mp4"
+            }
+          }
+        ],
+        "_handoff": {
+          "revision": 13,
+          "mutation_revision": 262
+        }
+      }
+    }
+  ],
+  "diagnostics_before": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"executed\": 3,\n  \"failed\": 0,\n  \"skipped\": 0,\n  \"success\": true,\n  \"status\": \"success\",\n  \"results\": [\n    {\n      \"command_type\": \"reset_preview\",\n      \"status\": \"success\",\n      \"result\": {\n        \"success\": true\n      }\n    },\n    {\n      \"command_type\": \"wait\",\n      \"status\": \"success\",\n      \"result\": {\n        \"success\": true,\n        \"waited_ms\": 1400\n      }\n    },\n    {\n      \"command_type\": \"record_preview_video_mp4\",\n      \"status\": \"success\",\n      \"result\": {\n        \"success\": true,\n        \"path\": \"E:\\\\XiangsuProjects\\\\1998-Summer-V02-20261104\\\\Outputs\\\\diagnostics\\\\01_V011_Response.mp4\",\n        \"duration_ms\": 1000,\n        \"total_elapsed_ms\": 1039,\n        \"mime_type\": \"video/mp4\"\n      }\n    }\n  ],\n  \"_handoff\": {\n    \"revision\": 13,\n    \"mutation_revision\": 246\n  }\n}"
+      }
+    ]
+  },
+  "diagnostics_after": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"executed\": 3,\n  \"failed\": 0,\n  \"skipped\": 0,\n  \"success\": true,\n  \"status\": \"success\",\n  \"results\": [\n    {\n      \"command_type\": \"reset_preview\",\n      \"status\": \"success\",\n      \"result\": {\n        \"success\": true\n      }\n    },\n    {\n      \"command_type\": \"wait\",\n      \"status\": \"success\",\n      \"result\": {\n        \"success\": true,\n        \"waited_ms\": 1400\n      }\n    },\n    {\n      \"command_type\": \"record_preview_video_mp4\",\n      \"status\": \"success\",\n      \"result\": {\n        \"success\": true,\n        \"path\": \"E:\\\\XiangsuProjects\\\\1998-Summer-V02-20261104\\\\Outputs\\\\diagnostics\\\\02_V02_Response.mp4\",\n        \"duration_ms\": 1000,\n        \"total_elapsed_ms\": 1109,\n        \"mime_type\": \"video/mp4\"\n      }\n    }\n  ],\n  \"_handoff\": {\n    \"revision\": 13,\n    \"mutation_revision\": 264\n  }\n}"
+      }
+    ]
+  },
+  "compile_before_save": {
+    "executed": 1,
+    "failed": 0,
+    "skipped": 0,
+    "success": true,
+    "status": "success",
+    "results": [
+      {
+        "command_type": "get_material_compile_status",
+        "status": "success",
+        "result": {
+          "found": true,
+          "guid": "r6",
+          "state": "succeeded",
+          "error_message": "",
+          "source_hash": "206d58c6977c5860cd5de660e001a6b7",
+          "attempt_id": 5,
+          "has_working_version": true,
+          "timed_out": false
+        }
+      }
+    ],
+    "_handoff": {
+      "revision": 14,
+      "mutation_revision": 266
+    }
+  },
+  "otsc": {
+    "project_path": "E:\\XiangsuProjects\\1998-Summer-V02-20261104\\V02-Test",
+    "tsconfig_path": "tsconfig.json",
+    "tsconfig_abs": "E:\\XiangsuProjects\\1998-Summer-V02-20261104\\V02-Test\\tsconfig.json",
+    "command": "D:\\32440\\Douyin AR\\otsc.exe",
+    "args": [
+      "-b",
+      "C:\\Users\\32440\\AppData\\Local\\Temp\\dyeh-otsc-TmxLaD\\tsconfig.noemit.json",
+      "--incremental",
+      "false",
+      "--pretty",
+      "false"
+    ],
+    "exit_code": 0,
+    "duration_ms": 733,
+    "stdout": "",
+    "stderr": "",
+    "timed_out": false,
+    "truncated": false,
+    "success": true,
+    "_handoff": {
+      "revision": 14,
+      "mutation_revision": 267
+    }
+  },
+  "new_runtime_warn_error_logs": [],
+  "baseline_bloom": {
+    "kind": "sceneObject",
+    "name": "光学泛光",
+    "guid": "s9",
+    "visible": true,
+    "components": [
+      {
+        "kind": "component",
+        "type": "Transform",
+        "guid": "c13",
+        "properties": {
+          "enabled": true,
+          "localPosition": {
+            "x": 0,
+            "y": 0,
+            "z": 40
+          },
+          "localScale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          },
+          "eulerAngle": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          }
+        }
+      },
+      {
+        "kind": "component",
+        "type": "Camera",
+        "guid": "c14",
+        "properties": {
+          "enabled": true,
+          "renderLayer": {
+            "hexadecimal": 1
+          },
+          "renderTexture": {
+            "guid": "r1"
+          },
+          "depthRenderTexture": {
+            "guid": "null"
+          },
+          "enableMask": false,
+          "maskTexture": {
+            "guid": "r2"
+          },
+          "renderOrder": 0,
+          "viewport": {
+            "x": 0,
+            "y": 0,
+            "width": 1,
+            "height": 1
+          },
+          "cameraType": {
+            "type": "Enum",
+            "data": "PERSPECTIVE",
+            "options": [
+              "PERSPECTIVE",
+              "ORTHO"
+            ]
+          },
+          "orthoHeight": 1,
+          "physicalFovy": false,
+          "fov": 60,
+          "near": 0.1,
+          "far": 1000,
+          "clearType": {
+            "type": "Enum",
+            "data": "DEPTH",
+            "options": [
+              "COLOR_DEPTH",
+              "COLOR",
+              "DEPTH",
+              "DEPTH_STENCIL",
+              "COLOR_DEPTH_STENCIL",
+              "DONT",
+              "STENCIL",
+              "COLOR_STENCIL",
+              "TEXTURE",
+              "TEXTURE_DEPTH"
+            ]
+          },
+          "clearColor": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 1
+          },
+          "inputTexture": {
+            "guid": "null"
+          }
+        }
+      },
+      {
+        "kind": "component",
+        "type": "PostProcess",
+        "guid": "c15",
+        "properties": {
+          "enabled": true,
+          "postProcessList": [
+            {
+              "type": "Enum",
+              "data": "Bloom",
+              "options": [
+                "Bloom",
+                "FXAA",
+                "ChromaticAberration",
+                "Distort",
+                "Grain",
+                "Vignette",
+                "LensFlare",
+                "MotionBlur",
+                "BokehBlur",
+                "Custom"
+              ]
+            }
+          ],
+          "bloom": {
+            "enabled": true,
+            "pBloomColor": {
+              "r": 1,
+              "g": 1,
+              "b": 1,
+              "a": 1
+            },
+            "pBloomIntensity": 0.242,
+            "pBloomThreshold": 0.88,
+            "pBloomSoftknee": 0.15,
+            "pBloomClamp": 65513,
+            "pBloomAnamorphicRatio": 0,
+            "pBloomFastMode": true,
+            "pBloomDiffuse": 2.5
+          }
+        }
+      }
+    ],
+    "componentTypes": [
+      "Transform",
+      "Camera",
+      "PostProcess"
+    ],
+    "childCount": 0,
+    "renderOrder": 5
+  },
+  "final_bloom": {
+    "kind": "sceneObject",
+    "name": "光学泛光",
+    "guid": "s9",
+    "visible": true,
+    "components": [
+      {
+        "kind": "component",
+        "type": "Transform",
+        "guid": "c13",
+        "properties": {
+          "enabled": true,
+          "localPosition": {
+            "x": 0,
+            "y": 0,
+            "z": 40
+          },
+          "localScale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          },
+          "eulerAngle": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          }
+        }
+      },
+      {
+        "kind": "component",
+        "type": "Camera",
+        "guid": "c14",
+        "properties": {
+          "enabled": true,
+          "renderLayer": {
+            "hexadecimal": 1
+          },
+          "renderTexture": {
+            "guid": "r1"
+          },
+          "depthRenderTexture": {
+            "guid": "null"
+          },
+          "enableMask": false,
+          "maskTexture": {
+            "guid": "r2"
+          },
+          "renderOrder": 0,
+          "viewport": {
+            "x": 0,
+            "y": 0,
+            "width": 1,
+            "height": 1
+          },
+          "cameraType": {
+            "type": "Enum",
+            "data": "PERSPECTIVE",
+            "options": [
+              "PERSPECTIVE",
+              "ORTHO"
+            ]
+          },
+          "orthoHeight": 1,
+          "physicalFovy": false,
+          "fov": 60,
+          "near": 0.1,
+          "far": 1000,
+          "clearType": {
+            "type": "Enum",
+            "data": "DEPTH",
+            "options": [
+              "COLOR_DEPTH",
+              "COLOR",
+              "DEPTH",
+              "DEPTH_STENCIL",
+              "COLOR_DEPTH_STENCIL",
+              "DONT",
+              "STENCIL",
+              "COLOR_STENCIL",
+              "TEXTURE",
+              "TEXTURE_DEPTH"
+            ]
+          },
+          "clearColor": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 1
+          },
+          "inputTexture": {
+            "guid": "null"
+          }
+        }
+      },
+      {
+        "kind": "component",
+        "type": "PostProcess",
+        "guid": "c15",
+        "properties": {
+          "enabled": true,
+          "postProcessList": [
+            {
+              "type": "Enum",
+              "data": "Bloom",
+              "options": [
+                "Bloom",
+                "FXAA",
+                "ChromaticAberration",
+                "Distort",
+                "Grain",
+                "Vignette",
+                "LensFlare",
+                "MotionBlur",
+                "BokehBlur",
+                "Custom"
+              ]
+            }
+          ],
+          "bloom": {
+            "enabled": true,
+            "pBloomColor": {
+              "r": 1,
+              "g": 1,
+              "b": 1,
+              "a": 1
+            },
+            "pBloomIntensity": 0.242,
+            "pBloomThreshold": 0.88,
+            "pBloomSoftknee": 0.15,
+            "pBloomClamp": 65513,
+            "pBloomAnamorphicRatio": 0,
+            "pBloomFastMode": true,
+            "pBloomDiffuse": 2.5
+          }
+        }
+      }
+    ],
+    "componentTypes": [
+      "Transform",
+      "Camera",
+      "PostProcess"
+    ],
+    "childCount": 0,
+    "renderOrder": 5
+  },
+  "final_controls": {
+    "kind": "sceneObject",
+    "name": "1998年的夏天",
+    "guid": "s7",
+    "visible": true,
+    "components": [
+      {
+        "kind": "component",
+        "type": "Transform",
+        "guid": "c9",
+        "properties": {
+          "enabled": true,
+          "localPosition": {
+            "x": 0,
+            "y": 0,
+            "z": 40
+          },
+          "localScale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          },
+          "eulerAngle": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          }
+        }
+      },
+      {
+        "kind": "component",
+        "type": "Camera",
+        "guid": "c10",
+        "properties": {
+          "enabled": true,
+          "renderLayer": {
+            "hexadecimal": 1
+          },
+          "renderTexture": {
+            "guid": "r1"
+          },
+          "depthRenderTexture": {
+            "guid": "null"
+          },
+          "enableMask": false,
+          "maskTexture": {
+            "guid": "r2"
+          },
+          "renderOrder": 0,
+          "viewport": {
+            "x": 0,
+            "y": 0,
+            "width": 1,
+            "height": 1
+          },
+          "cameraType": {
+            "type": "Enum",
+            "data": "PERSPECTIVE",
+            "options": [
+              "PERSPECTIVE",
+              "ORTHO"
+            ]
+          },
+          "orthoHeight": 1,
+          "physicalFovy": false,
+          "fov": 60,
+          "near": 0.1,
+          "far": 1000,
+          "clearType": {
+            "type": "Enum",
+            "data": "DEPTH",
+            "options": [
+              "COLOR_DEPTH",
+              "COLOR",
+              "DEPTH",
+              "DEPTH_STENCIL",
+              "COLOR_DEPTH_STENCIL",
+              "DONT",
+              "STENCIL",
+              "COLOR_STENCIL",
+              "TEXTURE",
+              "TEXTURE_DEPTH"
+            ]
+          },
+          "clearColor": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 1
+          },
+          "inputTexture": {
+            "guid": "null"
+          }
+        }
+      },
+      {
+        "kind": "component",
+        "type": "PostProcess",
+        "guid": "c11",
+        "properties": {
+          "enabled": true,
+          "postProcessList": [
+            {
+              "type": "Enum",
+              "data": "Custom",
+              "options": [
+                "Bloom",
+                "FXAA",
+                "ChromaticAberration",
+                "Distort",
+                "Grain",
+                "Vignette",
+                "LensFlare",
+                "MotionBlur",
+                "BokehBlur",
+                "Custom"
+              ]
+            }
+          ],
+          "custom": {
+            "enabled": true,
+            "_material": {
+              "guid": "r6"
+            },
+            "_passGraphMaterial": null
+          }
+        }
+      },
+      {
+        "kind": "component",
+        "type": "FilmProbe",
+        "guid": "c12",
+        "properties": {
+          "enabled": true,
+          "resGuid": "r7",
+          "effectOn": true,
+          "colorOn": true,
+          "grainOn": true,
+          "bloomOn": true,
+          "halationOn": true,
+          "strength": 1,
+          "colorStrength": 0.8,
+          "exposure": 0.05,
+          "grainStrength": 0.45,
+          "grainSize": 1,
+          "bloomStrength": 0.22,
+          "halationStrength": 0.35,
+          "glowScale": 1,
+          "diagnosticMode": 0,
+          "freezeTime": false,
+          "profile": false,
+          "material": {
+            "guid": "r6"
+          },
+          "grainMaterial": {
+            "guid": "r8"
+          },
+          "bloomHost": {
+            "guid": "r9"
+          }
+        }
+      }
+    ],
+    "componentTypes": [
+      "Transform",
+      "Camera",
+      "PostProcess",
+      "FilmProbe"
+    ],
+    "childCount": 0,
+    "renderOrder": 4
+  },
+  "final_grain_stage": {
+    "kind": "sceneObject",
+    "name": "胶片颗粒",
+    "guid": "s11",
+    "visible": true,
+    "components": [
+      {
+        "kind": "component",
+        "type": "Transform",
+        "guid": "c16",
+        "properties": {
+          "enabled": true,
+          "localPosition": {
+            "x": 0,
+            "y": 0,
+            "z": 40
+          },
+          "localScale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          },
+          "eulerAngle": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          }
+        }
+      },
+      {
+        "kind": "component",
+        "type": "Camera",
+        "guid": "c17",
+        "properties": {
+          "enabled": true,
+          "renderLayer": {
+            "hexadecimal": 1
+          },
+          "renderTexture": {
+            "guid": "r1"
+          },
+          "depthRenderTexture": {
+            "guid": "null"
+          },
+          "enableMask": false,
+          "maskTexture": {
+            "guid": "r2"
+          },
+          "renderOrder": 0,
+          "viewport": {
+            "x": 0,
+            "y": 0,
+            "width": 1,
+            "height": 1
+          },
+          "cameraType": {
+            "type": "Enum",
+            "data": "PERSPECTIVE",
+            "options": [
+              "PERSPECTIVE",
+              "ORTHO"
+            ]
+          },
+          "orthoHeight": 1,
+          "physicalFovy": false,
+          "fov": 60,
+          "near": 0.1,
+          "far": 1000,
+          "clearType": {
+            "type": "Enum",
+            "data": "DEPTH",
+            "options": [
+              "COLOR_DEPTH",
+              "COLOR",
+              "DEPTH",
+              "DEPTH_STENCIL",
+              "COLOR_DEPTH_STENCIL",
+              "DONT",
+              "STENCIL",
+              "COLOR_STENCIL",
+              "TEXTURE",
+              "TEXTURE_DEPTH"
+            ]
+          },
+          "clearColor": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 1
+          },
+          "inputTexture": {
+            "guid": "null"
+          }
+        }
+      },
+      {
+        "kind": "component",
+        "type": "PostProcess",
+        "guid": "c18",
+        "properties": {
+          "enabled": true,
+          "postProcessList": [
+            {
+              "type": "Enum",
+              "data": "Custom",
+              "options": [
+                "Bloom",
+                "FXAA",
+                "ChromaticAberration",
+                "Distort",
+                "Grain",
+                "Vignette",
+                "LensFlare",
+                "MotionBlur",
+                "BokehBlur",
+                "Custom"
+              ]
+            }
+          ],
+          "custom": {
+            "enabled": true,
+            "_material": {
+              "guid": "r8"
+            },
+            "_passGraphMaterial": null
+          }
+        }
+      }
+    ],
+    "componentTypes": [
+      "Transform",
+      "Camera",
+      "PostProcess"
+    ],
+    "childCount": 0,
+    "renderOrder": 6
+  },
+  "restored_input": {
+    "video_name": "preview_single_blink||女",
+    "tracking_type": "face",
+    "source_type": "face",
+    "internal_type": "preview_face",
+    "resource_url": "C:\\Users\\32440\\AppData\\Local\\DouyinAR\\Shared\\Resources\\PreviewResource\\video\\preview_face\\female\\female-blink.mp4",
+    "has_local_file": true,
+    "selection_index": 0,
+    "is_current": true,
+    "input_stream": "Video",
+    "matched_by": "resource_url",
+    "unchanged": false,
+    "preview_reloaded": true
+  },
+  "dynamic_capture": {
+    "executed": 3,
+    "failed": 0,
+    "skipped": 0,
+    "success": true,
+    "status": "success",
+    "results": [
+      {
+        "command_type": "reset_preview",
+        "status": "success",
+        "result": {
+          "success": true
+        }
+      },
+      {
+        "command_type": "wait",
+        "status": "success",
+        "result": {
+          "success": true,
+          "waited_ms": 1400
+        }
+      },
+      {
+        "command_type": "record_preview_video_mp4",
+        "status": "success",
+        "result": {
+          "success": true,
+          "path": "E:\\XiangsuProjects\\1998-Summer-V02-20261104\\Outputs\\V02-live-preview.mp4",
+          "duration_ms": 3000,
+          "total_elapsed_ms": 3042,
+          "mime_type": "video/mp4"
+        }
+      }
+    ],
+    "_handoff": {
+      "revision": 14,
+      "mutation_revision": 270
+    }
+  },
+  "save": {
+    "save_status": "succeeded",
+    "save_style": "save",
+    "path": "E:\\XiangsuProjects\\1998-Summer-V02-20261104\\V02-Test",
+    "save_duration_orion_part": 46,
+    "save_resource_duration_orion_part": 19,
+    "is_open_resource_dirty_flag": true
+  },
+  "status": {
+    "has_active_project": true,
+    "path": "E:\\XiangsuProjects\\1998-Summer-V02-20261104\\V02-Test",
+    "name": "未命名",
+    "project_id": "7e638477-ac9d-d77c-0fb0-f121e606ee11",
+    "project_status": "Ready",
+    "is_saved": true,
+    "is_changed": false,
+    "scene_dirty": false,
+    "edit_mode": "ShootingEffect"
+  }
+}

@@ -44,4 +44,21 @@
 
 ## 本地Git范围
 
-只在Visible-Test中初始化，分支 `codex/project-records`。不创建远程、不上传；缓存、MCP运行日志、临时源和导出ZIP不入库。首次提交是已有Candidate 1工作中状态的记录起点，不是候选画质验收或产品版本升级。今后以commit+源码哈希+证据定位修改，保持V0.1.1、V0.2及原测试数据原样。
+只在Visible-Test中管理，保留分支`codex/project-records`及全部历史。首次提交是已有Candidate 1工作中状态的记录起点，不是候选画质验收或产品版本升级。以commit+源码哈希+证据定位修改，保持V0.1.1、V0.2及原测试数据原样。
+
+## 已授权的私仓同步（2026-11-05）
+
+用户已明确授权`idvexa/1998-summer-effect`，必须始终为Private，仅同步信息，不等于发布抖音特效。HTTPS origin中不含凭据，Git由本机GCM取用现有登录；不得把令牌写进文件或URL。
+
+首次同步保留原分支，新增main指向同一提交，不生成冲突的远端初始提交。以后按任务在`codex/<任务>`分支修改、记录、验证、提交并推送；通过PR评审后整合main。不自动合并或切换公开性。回退用revert的新提交；查看历史用独立副本/worktree，不覆盖原工程。
+
+每次任务交付前：
+
+1. 补充`docs/evidence/shared/`及其manifest中的相对路径证据，原字节复制、SHA-256核对；原文件留存。大视频/审计ZIP默认保留本地，必要性及配额未确认前不自动上传。
+2. 运行record和check，更新三份文档，区分四种验证状态。当前任务只能引用仓库内证据路径；历史任务原件不改写。
+3. 明确逐项暂存本轮文件，再运行`python -X utf8 tools/repo_guard.py`，检查全部可达历史及暂存blob、敏感文件名、已知凭据格式、个人邮箱、图片GPS/身份元数据、25MiB单文件上限和共享证据哈希。检查是有限规则，不代表绝对排除敏感信息。机器缓存路径已有人工审查说明。
+4. 查看暂存差异，提交本轮文件。推送前用已登录GitHub的仓库页面或官方API确认目标仍为Private；无法确认则停止推送。
+5. `git push -u origin codex/<任务>`进行普通推送，不用force。仓库本地已配置`core.hooksPath=.githooks`，pre-push运行记录检查和上传检查；新克隆需执行`git config core.hooksPath .githooks`，本机需Python 3.11及Pillow。钩子只读检查，不自动读取凭据、提交或联网。
+6. 对比本地/远端分支SHA，必要时从远端读回关键文档、Shader和PNG核对哈希，提供仓库链接、分支和完整commit。ChatGPT读取能力由ChatGPT单独验收，不从本机API成功推断。
+
+新克隆的当前记录check和证据检查只依赖仓库内资料；不要求历史E盘路径存在。不配置云端CI或后台定时上传。完整审计ZIP保留E盘，仓库中保存收据。

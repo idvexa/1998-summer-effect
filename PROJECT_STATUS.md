@@ -1,23 +1,20 @@
 # 《1998年的夏天》项目状态
 
-同步任务：2026-11-05-private-github-sync-plan · 2026-11-05（Asia/Singapore）
+同步任务：2026-11-05-private-github-prepared · 2026-11-05（Asia/Singapore）
 
 当前版本：Visible Candidate 1 / C1（实验，未验收）
 
-当前状态：C1尚未完成第二轮收敛或用户验收。官方回读is_saved=true但is_changed=true、scene_dirty=true；磁盘场景与编辑器控制值不一致。当前夜景输入、freezeTime=true仍保留。本轮未保存或恢复这些状态。
+当前状态：Visible C1仍未验收。本轮MCP只读核对Visible-Test身份与结构；最后完整保存状态观测为2026-11-04T16:03:08Z的scene_dirty=true，本轮未重查保存标志。磁盘场景与该次编辑器控制值不一致；未保存、重置或调整预览。
 
-本次范围：检查现有Git、项目记录与GitHub连接；只写本地方案和任务记录；远程创建、origin配置、上传、算法变更均等待用户确认，当前不执行。
+本次范围：仅信息同步；创建指定私仓、保留Git历史、复制现有证据、更新协作流程和记录，不改胶片算法或场景、不生成图片、不发布特效。
 
 ## 已实际验证
 
-- [只读工程状态] 当前工程确为Visible-Test；C1参数为色彩1、颗粒.6，四模块开、时钟冻结，场景存在未保存修改。；证据：docs/evidence/information-system/current-mcp.json
-- [历史编译证据核对] 当前两份AUSL文件MD5与既存精确编译成功记录相同；本轮未重编译，也不代表画质通过。；证据：docs/evidence/information-system/current-source-hashes.json, docs/evidence/information-system/historical-compile-evidence.json
-- [既有媒体完整性] 人物/室内/夜景旧版及C1共6张独立PNG和对应6段MP4已存在，本轮只读取与哈希，没有生成图片。；证据：docs/evidence/information-system/existing-media-hashes.json, ../Outputs/capture-observations.json
-- [版本保护] 信息任务开始前的Visible 57文件及原V02/V011各55受检文件未变化；新增文档/Git不属于旧清单。；证据：docs/evidence/information-system/source-preservation-check.json
-- [Git与文档检查] 检查起点为f1b6f21、codex/project-records、4个提交、工作区干净、remote为空，三份记录检查通过。；证据：docs/evidence/github-plan-20261105/environment.json
-- [本机GitHub认证] GCM已保存idvexa账号，禁用交互后使用现有凭据只读访问GitHub用户API返回200；没有输出或保存凭据。；证据：docs/evidence/github-plan-20261105/environment.json
-- [应用发现] GitHub应用查询installed=false，现有连接器身份调用Unknown tool；未安装或授权，未证明ChatGPT可读取目标私仓。；证据：docs/evidence/github-plan-20261105/environment.json
-- [推送准备的有限检查] 可达历史88个blob中74个文本按所列高置信格式检查未命中；没有跟踪敏感文件名候选或已忽略但仍被跟踪的文件。不是完整敏感信息排除证明。；证据：docs/evidence/github-plan-20261105/environment.json, docs/evidence/github-plan-20261105/source-preservation.json
+- [仓库创建与私有性] 指定个人仓库已创建，API确认Private；本条记录时尚未推送。；证据：docs/evidence/github-sync-20261105/repository-created.json
+- [原始文件与历史备份] 167个受保护文件保持既有哈希，完整5提交Git bundle已建立并verify通过。；证据：docs/evidence/github-sync-20261105/baseline.json
+- [证据可访问性与完整性] 46个现有证据文件在仓库内逐字节复制，尺寸/哈希登记；同一静态输入的历史采集口径保留。；证据：docs/evidence/shared/manifest.json, docs/evidence/shared/input-sources.json
+- [上传范围有限规则检查] 5提交历史与当前暂存区未命中已知凭据/个人邮箱格式；38图片元数据检查无GPS或身份字段命中，最大blob约4.68MB。机器缓存路径已人工审查，保留原字节/历史；不是绝对隐私保证。；证据：docs/evidence/github-sync-20261105/pre-upload-check-v2.json, docs/evidence/github-sync-20261105/guard-validation.json
+- [MCP工程身份] 本轮只读确认活动工程仍为Visible-Test；未修改场景、源码、参数或预览。；证据：docs/evidence/github-sync-20261105/live-project-identity.json
 
 ## 仅代码实现
 
@@ -25,33 +22,27 @@
 
 ## 尚未验证
 
-- [画质验收] 用户尚未验收Visible C1；计划的第二轮颗粒收敛与后续场景回归未做。
-- [相机与真机] Portra同景标定、真实GPU/FPS/手机功耗温升、RAW/HDR/端到端颜色域、完整无损GPU输出均未验证。
-- [远程端到端] 私仓创建/写入、push、远端哈希回读、ChatGPT读取源码/图片和云端CI均未测试，也未配置。
+- [远程提交一致性] 下一步执行普通push及远端SHA/文件回读；本记录不提前宣称已上传。
+- [ChatGPT私仓读取] 本轮连接器调用仍返回Unknown tool，本机API认证不能证明ChatGPT授权或源码/图片读取能力。
+- [本轮胶片测试] 本轮未重新编译、运行或渲染；既有编译记录不等于新一轮画质或手机性能验收。
 
 ## 存在问题
 
-- [保存状态不一致] 磁盘main.scene为色彩.8/颗粒.45/freezeTime=false，而编辑器为1/.6/true；重新打开不能保证直接复现当前C1渲染。；证据：docs/evidence/information-system/saved-scene-excerpt.json, docs/evidence/information-system/current-mcp.json
-- [画质与证据限制] 人物颗粒在第一轮观察中过强，尚未收敛；PNG经过有损录制，夜景1298×2048输入仅有1152×2048录制输出。Bloom静态clamp=65513而脚本请求3，未作实时getter核实。；证据：../Outputs/capture-observations.json, docs/evidence/information-system/current-mcp.json, Assets/Scripts/FilmProbe.ts
-- [资料可移植性] 部分证据在仓库目录外及本机绝对路径下；当前check依赖本机文件，不能直接用于GitHub Actions。方案提出复制证据和新增相对路径索引，尚未执行。；证据：docs/GITHUB_SYNC_PLAN.md
+- [C1保存与画质限制] 上次完整回读的控制值与磁盘场景不同；C1未验收、人物颗粒偏强。夜景原JPEG2304×3636、媒体转换曾记录1298×2048、输出1152×2048；PNG来自有损录制，Bloom实际clamp及端到端颜色域未核实。；证据：docs/evidence/information-system/current-mcp.json, docs/evidence/information-system/saved-scene-excerpt.json, docs/evidence/shared/c1/capture-observations.json
 
 ## 未解决问题
 
-- C1未验收、未收敛，人物颗粒偏强；不能把当前候选写成已完成版本。
-- 场景未保存、冻结颗粒、夜景源未恢复；本轮信息整理不擅自修改。
-- 原生Bloom实际运行clamp与输入输出颜色域未核实；没有可靠同景胶片标定。
-- 有损预览PNG和夜景宽度变化限制严格原帧对照；原输入缺失细节不可恢复。
-- 历史早期V0.1原目录曾有与旧清单不符的记录；本轮只复核明确列出的Visible/V02/V011，不扩展成所有早期版本均已证明一致。
-- GitHub应用未安装；本机已认证不能代替ChatGPT的私仓权限。
-- 当前远程仓库未创建；仓库归属/名称、Private与证据上传范围待用户确认。
-- GitHub无法读取仓库外E盘资料，当前记录工具尚未适配云端路径。
+- ChatGPT连接器读取未验证；需ChatGPT侧对同一commit独立检查。
+- C1未验收，磁盘场景与最后完整编辑器回读不一致；本轮不保存、不修改算法。
+- PNG含原有视频压缩；夜景尺寸映射尚未确认；未进行Portra同景标定或手机性能测试。
+- 原生Bloom实际clamp与端到端颜色域未核实。
+- 历史任务日志保留原本机路径；当前共享证据可由相对路径读取，不等于历史完整媒体库已上传。
 
 ## 下一步与优先级
 
-- P0：向用户报告认证状态与待确认方案；确认前不创建远程、不上传。
-- P0（确认后）：确认仓库归属/名称/Private、GitHub应用授权范围和证据上传范围，更新协作约定后实施。
-- P1（确认后）：准备相对路径证据索引与明确的上传清单，保留历史提交，首次push后核对远端SHA并实测ChatGPT读取。
-- P2：按用户后续任务处理C1场景保存和画质验收；本轮不继续算法优化。
+- P0：普通推送main及codex/project-records，核对远端SHA与关键资料哈希。
+- P0：完成交付后等待ChatGPT验证读取，不自动开始画质开发。
+- P1：后续任务按记录/检查/提交/私仓普通推送流程维护。
 
 ## 同步与审计
 

@@ -36,9 +36,9 @@
 
 ## 当前实现快照
 
-同步任务：2026-11-05-private-github-sync-plan · 2026-11-05（Asia/Singapore）
+同步任务：2026-11-05-private-github-prepared · 2026-11-05（Asia/Singapore）
 
-实现版本：Visible Candidate 1 / C1（实验，未验收）。C1尚未完成第二轮收敛或用户验收。官方回读is_saved=true但is_changed=true、scene_dirty=true；磁盘场景与编辑器控制值不一致。当前夜景输入、freezeTime=true仍保留。本轮未保存或恢复这些状态。
+实现版本：Visible Candidate 1 / C1（实验，未验收）。Visible C1仍未验收。本轮MCP只读核对Visible-Test身份与结构；最后完整保存状态观测为2026-11-04T16:03:08Z的scene_dirty=true，本轮未重查保存标志。磁盘场景与该次编辑器控制值不一致；未保存、重置或调整预览。
 
 执行顺序：
 

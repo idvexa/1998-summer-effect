@@ -1,0 +1,30 @@
+--- V02_grain
++++ Visible_grain
+@@ -16,7 +16,7 @@
+ 
+ ---BEGIN UIPROPERTY
+     _Clock (omtl_offset, Float) = 0
+-    _Strength (omtl_intensity, Range(0,1)) = 0.45
++    _Strength (omtl_intensity, Range(0,1)) = 0.6
+     _Size (omtl_scale, Range(0.6,1.8)) = 1
+ ---END UIPROPERTY
+ 
+@@ -67,13 +67,15 @@
+             float frame=floor(_Clock*30.0);
+             vec2 seed=vec2(mod(frame*37.0,4096.0),mod(frame*67.0,4096.0));
+             vec2 p=uv*u_ScreenParams.xy/max(_Size,0.6);
+-            float n=0.86*fineNoise(p*0.94+seed)+0.14*fineNoise(p*0.47+seed+81.0);
+-            float chroma=fineNoise(p*1.13+seed+173.0)*0.055;
++            vec2 pixel=floor(p);
++            float fine=hash12(pixel+seed)+hash12(pixel+seed+vec2(53.17,19.73))+hash12(pixel+seed+vec2(101.93,71.11))-1.5;
++            float n=0.72*fine+0.28*fineNoise(p*0.52+seed+81.0);
++            float chroma=fineNoise(p*1.13+seed+173.0)*0.025;
+             float ys=dot(s.rgb,vec3(0.2126,0.7152,0.0722));
+             float y=pow(max(ys,0.0),2.2);
+             float density=sqrt(0.003+0.90*y*(1.0-y));
+             float guard=smoothstep(0.0,0.025,ys)*(1.0-smoothstep(0.88,1.0,ys));
+-            vec3 grain=(vec3(n)+chroma*vec3(1.0,-0.5,0.25))*(_Strength*0.075*density*guard);
++            vec3 grain=(vec3(n)+chroma*vec3(1.0,-0.5,0.25))*(_Strength*0.095*density*guard);
+             return vec4(clamp(s.rgb+grain,0.0,1.0),s.a);
+         }
+ 
