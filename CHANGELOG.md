@@ -1,8 +1,19 @@
 # 《1998年的夏天》变更记录
 
-同步任务：2026-11-05-private-github-prepared · 2026-11-05（Asia/Singapore）
+同步任务：2026-11-05-private-github-delivered · 2026-11-05（Asia/Singapore）
 
 编译、运行、视觉观察和用户验收分开记录；历史回填不视为本轮重测。
+
+## 2026-11-05 · 2026-11-05-private-github-delivered
+
+指定Private仓库已建立并普通推送完整历史与资料；149个远端克隆文件逐项哈希一致，状态/Shader/PNG经API读回一致；可移植检查通过。ChatGPT独立读取仍待验收。
+
+版本：Visible Candidate 1 / C1（实验，未验收）；无产品版本升级；新增私仓信息同步及其验证记录。
+
+- `Git origin / main / codex/project-records`：创建idvexa/1998-summer-effect Private，配置无凭据HTTPS origin，普通推送main与原记录分支，保留原始5提交及新增记录提交；原因：用户明确授权私仓创建与信息同步，支持完整对比和回退；测试：首推提交bffd6cccfb4864923540013f0d40ede081806e7b，两远端分支SHA一致；重新克隆149文件逐项SHA-256一致；最终记录提交随后普通推送。
+- `docs/evidence/shared/ / README.md / docs/SYNC_WORKFLOW.md / AGENTS.md`：交付46项原字节共享证据与相对路径索引，登记私仓同步/任务分支/普通推送/revert和检查钩子；历史记录不改写；原因：让ChatGPT按同一commit读取源代码、实际参数、渲染证据与状态；测试：全新远端克隆中project_sync check与repo_guard通过，46项证据哈希通过；本地core.hooksPath已配置且首推实际执行两检查。
+- `docs/evidence/github-sync-20261105/remote-roundtrip.json / source-preservation-final.json`：记录私仓元数据、两远端ref、重新克隆及API文件读回、可移植性和原文件保护结果；原因：用实际远程结果区分本机认证、上传成功和ChatGPT读取权限；测试：149文件一致，API状态/成像Shader/PNG三项一致；167个受保护文件最终仍不变。Python API间歇证书错误后改用Windows curl的正常TLS验证成功，未关闭证书校验。
+- `PROJECT_MASTER.md / PROJECT_STATUS.md / CHANGELOG.md / docs/records/ / docs/audits/`：同步最终真实状态并在本记录生成后导出完整审计ZIP；收据保存在docs/audits，ZIP留E盘不上传；原因：任务交付需统一记录和可离线独立审查的证据包；测试：record/check已按流程运行；随后audit执行CRC与每文件SHA-256检查，实际结果以对应审计收据为准。
 
 ## 2026-11-05 · 2026-11-05-private-github-prepared
 

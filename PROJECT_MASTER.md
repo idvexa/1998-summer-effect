@@ -36,7 +36,7 @@
 
 ## 当前实现快照
 
-同步任务：2026-11-05-private-github-prepared · 2026-11-05（Asia/Singapore）
+同步任务：2026-11-05-private-github-delivered · 2026-11-05（Asia/Singapore）
 
 实现版本：Visible Candidate 1 / C1（实验，未验收）。Visible C1仍未验收。本轮MCP只读核对Visible-Test身份与结构；最后完整保存状态观测为2026-11-04T16:03:08Z的scene_dirty=true，本轮未重查保存标志。磁盘场景与该次编辑器控制值不一致；未保存、重置或调整预览。
 
@@ -48,10 +48,10 @@
 
 参数事实：
 
-- 编辑器当前：总强度1，色彩1，曝光+.05档，颗粒.6/尺寸1，Bloom .22，Halation .35/尺度1，四模块启用，diagnosticMode=0，freezeTime=true，profile=false。这是静态回读，不是GPU实时getter。
+- 2026-11-04T16:03:08Z编辑器最后完整回读（本轮未复测）：总强度1，色彩1，曝光+.05档，颗粒.6/尺寸1，Bloom .22，Halation .35/尺度1，四模块启用，diagnosticMode=0，freezeTime=true，profile=false。这是静态回读，不是GPU实时getter。
 - 脚本默认：色彩1、颗粒.6、freezeTime=false；磁盘场景仍保存旧值.8/.45/false。当前仍使用夜景固定图。
 - C1明暗：shadowLift=1.40、尺度.05，中灰.18，幂1.10，三次肩部，RGB limit=1.04/1.02/.98；肤色耦合/参考保护=.65/.55。均为工程参数，非Kodak拟合数据。
 - C1颗粒：三hash求和细噪声权重.72，低频value noise权重.28、尺度.52，30Hz虚拟颗粒时钟，彩噪.025，幅度系数.095；末端编码RGB叠加。
-- Bloom：脚本请求intensity=.242、threshold=.88、softKnee=.15、diffuse=2.5、clamp=3、白色；静态编辑器clamp=65513，未确认GPU实际值。
+- Bloom：脚本请求intensity=.242、threshold=.88、softKnee=.15、diffuse=2.5、clamp=3、白色；上次静态编辑器回读clamp=65513，未确认GPU实际值。
 - Halation：线性高亮smoothstep(.72,.96)，5×5权重，默认采样步长1像素/支持半径2，增益.50×.35，暖色比例[1,.16,.02]。
 - 采集口径：同一固定输入、颗粒时钟0，reset→1400ms稳定→录1秒→倒数第3帧解码。没有无损读回；近黑/近白及像素差不是胶片评分。

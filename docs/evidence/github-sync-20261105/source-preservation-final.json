@@ -1,0 +1,843 @@
+{
+  "checked_at": "2026-11-04T17:16:44.361582+00:00",
+  "status": "passed",
+  "files_unchanged": 167,
+  "no_source_scene_or_algorithm_change": true,
+  "files": [
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-Visible-20261104\\Visible-Test",
+      "path": "effect.dyehpj",
+      "sha256": "f37c82b9a0291e6dbf104a1add4de64021a345ca25313ab26b9e941228cc2885"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-Visible-20261104\\Visible-Test",
+      "path": "tsconfig.json",
+      "sha256": "e4a566052144d7d81e6771351feb70418f4635eae5b8bf1044253d47a9bcc074"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-Visible-20261104\\Visible-Test",
+      "path": ".vscode\\settings.json",
+      "sha256": "862f4706e6edb310e6ea33d98e82770d3ea505817a523243164d0e8c48ee9c2b"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-Visible-20261104\\Visible-Test",
+      "path": "Assets\\main.scene",
+      "sha256": "567261ad60d282d29d2e6be97260cd00451a1d89aa7ed0900d7f4c38b70106af"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-Visible-20261104\\Visible-Test",
+      "path": "Assets\\main.scene.extra",
+      "sha256": "04970d7f7cb9ab5c4420d38c48589475af033e506d5a6f0213d5b980edefced9"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-Visible-20261104\\Visible-Test",
+      "path": "Assets\\Materials.extra",
+      "sha256": "4a2e657cb26077497c08fa14b2b043323390cee2581648125dda16b2db8ce5c9"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-Visible-20261104\\Visible-Test",
+      "path": "Assets\\Scripts.extra",
+      "sha256": "f21b6193fd2a1b8fbd0e847d99e80e67d15390d5ac3dc2a9d780322a0f48bab3"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-Visible-20261104\\Visible-Test",
+      "path": "Assets\\_DynamicAsset.extra",
+      "sha256": "8f826f9e351e08aba5b444f94a3277c0baeaed344c1d0ae5183c78cf76b24e4b"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-Visible-20261104\\Visible-Test",
+      "path": "Assets\\画面特效.oVideoEffectJSA",
+      "sha256": "fea590b1b4c9b02c3bf80f505447f2efebee6a0109b0f014383bc2eea1df2d4a"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-Visible-20261104\\Visible-Test",
+      "path": "Assets\\画面特效.oVideoEffectJSA.extra",
+      "sha256": "32b5fcb3f8a25f3e7953274d6b0167fcc72fc4a22e88358ee495aa47ed3a245b"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-Visible-20261104\\Visible-Test",
+      "path": "Assets\\Materials\\1998胶片成像.omtl",
+      "sha256": "ee29df311dc551b312f97df317755daffca02852328c6dc5da33f913657601a8"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-Visible-20261104\\Visible-Test",
+      "path": "Assets\\Materials\\1998胶片成像.omtl.extra",
+      "sha256": "59d514dfdc5fbd5989ddb224b7aedb29bb0240fbc08871af5358e4cf1b736693"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-Visible-20261104\\Visible-Test",
+      "path": "Assets\\Materials\\1998胶片颗粒.omtl",
+      "sha256": "c1ab3395b6155f880f506b5ea3d246d7e8ccb2fd79a60034edc09fbcb23f9bac"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-Visible-20261104\\Visible-Test",
+      "path": "Assets\\Materials\\1998胶片颗粒.omtl.extra",
+      "sha256": "23a210c914edca280a94faf53764d71b874cd2963d7f27d11a1bb3dec07d3e83"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-Visible-20261104\\Visible-Test",
+      "path": "Assets\\Materials\\验证透传.omtl",
+      "sha256": "b84a0c30d68626dd2c74375ab24be7192d46eaab5754eaa2a97bd11d1f3623d0"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-Visible-20261104\\Visible-Test",
+      "path": "Assets\\Materials\\验证透传.omtl.extra",
+      "sha256": "86117ac84aeb99ca5314102d7bbb204fbf5f8cd05ebdc425cb99f130b9d303a8"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-Visible-20261104\\Visible-Test",
+      "path": "Assets\\Scripts\\FilmProbe.ts",
+      "sha256": "34d01afc185a477bb49715318e8ec7635e1e7d69b8e7a82d7e56e784a6d2bca7"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-Visible-20261104\\Visible-Test",
+      "path": "Assets\\Scripts\\FilmProbe.ts.extra",
+      "sha256": "6dbf3b6227028b95282af93541efb7159ee08b5d5160bf129f3f429f34fbe0d1"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-Visible-20261104\\Visible-Test",
+      "path": "Assets\\temp (1).folder\\folder.ignore",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-Visible-20261104\\Visible-Test",
+      "path": "Assets\\temp (1).folder\\VisibleExport.ts.extra",
+      "sha256": "2560d450cbad65b523fe17e44d9f5da50b5d1221a5f20dc4cfa9e107e49bb429"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-Visible-20261104\\Visible-Test",
+      "path": "Assets\\temp.folder\\1.png",
+      "sha256": "a9acd208055f352bee2e1d80bca6434bffbd4fcfc926ee7c43395c4f111a7476"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-Visible-20261104\\Visible-Test",
+      "path": "Assets\\temp.folder\\1.png.extra",
+      "sha256": "a6266484977a93d6191d2e9f20a5436b2666027820b25c494c62f66db3322b2c"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-Visible-20261104\\Visible-Test",
+      "path": "Assets\\temp.folder\\folder.ignore",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-Visible-20261104\\Visible-Test",
+      "path": "Assets\\temp.folder\\QAProfiler.ts.extra",
+      "sha256": "1d1f1045ee93701254f25a8ad7aac653712cd6b7d2bf82970a2c180a64da8188"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-Visible-20261104\\Visible-Test",
+      "path": "Assets\\_DynamicAsset\\folder.ignore",
+      "sha256": "684c2b57197a1a68867a3b85fa47a30836cfcfe84f7d66294ac783f2f9f78600"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-Visible-20261104\\Visible-Test",
+      "path": "EffectSettings\\BuiltinPropertySettingsModule.json",
+      "sha256": "07b5524e579fda4892299bfd6b1fa5dba35035b2f970ef5e4e71394b6e7b4643"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-Visible-20261104\\Visible-Test",
+      "path": "EffectSettings\\Physics2DSettingsModule.json",
+      "sha256": "893fdb395c22fd58f6605970e3ba1b7bfa6c4ceae1e2da6ecbd88ee34f41b8ef"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-Visible-20261104\\Visible-Test",
+      "path": "EffectSettings\\PhysicsSettingsModule.json",
+      "sha256": "036f2a50d52f99e2bbfc4046ca479d6f35728a75250bd94e86feacc003380f72"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-Visible-20261104\\Visible-Test",
+      "path": "EventChains\\eventchains.backup",
+      "sha256": "a3c24a3296f88aa90a2266e6024ad1175c3761fcab66f0173daf1d60332dfc7b"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-Visible-20261104\\Visible-Test",
+      "path": "EventChains\\eventchains.json",
+      "sha256": "a3c24a3296f88aa90a2266e6024ad1175c3761fcab66f0173daf1d60332dfc7b"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-Visible-20261104\\Visible-Test",
+      "path": "Graph\\graph.backup",
+      "sha256": "0409e6a86617018eefb7d3e92bfd5ed05cd3c0f34fcb77747a8fdcf01b632610"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-Visible-20261104\\Visible-Test",
+      "path": "Graph\\graph.json",
+      "sha256": "0409e6a86617018eefb7d3e92bfd5ed05cd3c0f34fcb77747a8fdcf01b632610"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-Visible-20261104\\Visible-Test",
+      "path": "Graph\\ScriptTemplate\\OnStart\\CGOnStart.js",
+      "sha256": "ccc95679287ea4c4e2ed305ebbc5dafd840d17962eb88ada5301671296deb09e"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-Visible-20261104\\Visible-Test",
+      "path": "Graph\\ScriptTemplate\\OnStart\\node.json",
+      "sha256": "e1c253e491d6d025d1509219430fb244a0ab278228605da2dee8981e3241a039"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-Visible-20261104\\Visible-Test",
+      "path": "Graph\\ScriptTemplate\\OnUpdate\\CGOnUpdate.js",
+      "sha256": "719e97277a3a0f2695d4b16c4abd30c0fc4ad71e74ff1ae7c6c3d468325a5257"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-Visible-20261104\\Visible-Test",
+      "path": "Graph\\ScriptTemplate\\OnUpdate\\node.json",
+      "sha256": "4a63ab2bea527aa69c960c3a377192ba87224152a4be675395822414e48c2e8e"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-Visible-20261104\\Visible-Test",
+      "path": "Icon\\iconInfo.json",
+      "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-Visible-20261104\\Visible-Test",
+      "path": "Record\\createdRecord.json",
+      "sha256": "f3c71f9730ec79469e988eb2e4edc9060b02093591128bd4203919313e417a7a"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-Visible-20261104\\Visible-Test",
+      "path": "V0.1交付\\01_全关闭基线.jpg",
+      "sha256": "1492b6fa5c0dcd69f0bf8eb3e2b45c70d5a05c26d3ba3356938e2a42a389410a"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-Visible-20261104\\Visible-Test",
+      "path": "V0.1交付\\02_负片色彩.jpg",
+      "sha256": "8dcb60e8daf208fd2fc4a315a2222f45bd71b694d9ba3a12f40733363802683f"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-Visible-20261104\\Visible-Test",
+      "path": "V0.1交付\\03_加入Halation.jpg",
+      "sha256": "fd2ceabc1d674b19513bcd31516ea3c4b8def102edccf8d6c04c44d04ef5ab7b"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-Visible-20261104\\Visible-Test",
+      "path": "V0.1交付\\04_加入Bloom.jpg",
+      "sha256": "088cac4d8b5032a7538dee63ac2a13ea6577347a5fbcdaece66e2dc7924eb6d2"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-Visible-20261104\\Visible-Test",
+      "path": "V0.1交付\\05_颗粒时刻一.jpg",
+      "sha256": "94bb2913c6cb3209eb92517d8883ea3c94ce588e6adb698d5355a12304e84f5a"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-Visible-20261104\\Visible-Test",
+      "path": "V0.1交付\\06_颗粒时刻二.jpg",
+      "sha256": "5a73b6912ae4ec0ddbc50c05e28f1cb907b0a600e03b47351d22ecd5029d3778"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-Visible-20261104\\Visible-Test",
+      "path": "V0.1交付\\AUSL编译结果.json",
+      "sha256": "0a5c4d27eed19a2d2ac2a4b2953cc95ffe7ff5d5a14b54ced27b56194c659ed7"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-Visible-20261104\\Visible-Test",
+      "path": "V0.1交付\\V01_实际人像预览.mp4",
+      "sha256": "b9b4b264b8395a0190016d9ddc294e6ae4fd841a18a5c3364aa6a57e6fde54c1"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-Visible-20261104\\Visible-Test",
+      "path": "V0.1交付\\人像_V01已保存默认.jpg",
+      "sha256": "7d8270e1b7755f3cb454626623f0af2c3c26dcf237a2d4d834e3a6217d832717"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-Visible-20261104\\Visible-Test",
+      "path": "V0.1交付\\人像_V01默认效果.jpg",
+      "sha256": "8b9254c21f5153d0686966f531bbcf767409e603a30cdcab910556c69e3b897c"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-Visible-20261104\\Visible-Test",
+      "path": "V0.1交付\\人像_初始组合.jpg",
+      "sha256": "ebf56b5c8d1b0ae69acc04b18266587e476387ce16806cb3c9f8723722b9faed"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-Visible-20261104\\Visible-Test",
+      "path": "V0.1交付\\人像_原画_不同时刻.jpg",
+      "sha256": "5a1ca316f812109b3efba3dcb5d55dc67edb0a8cb2fd2811c6e77ab5a45dfce9"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-Visible-20261104\\Visible-Test",
+      "path": "V0.1交付\\使用与完成报告.md",
+      "sha256": "6c571eac9a306db983696e2a60ff61b6de54d5e1ba016c90ec17ac9fc48874ee"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-Visible-20261104\\Visible-Test",
+      "path": "V0.1交付\\天空_V01_不同时刻.jpg",
+      "sha256": "9a0329ce928d05f3a252ebaddc3f2d600086162d250d8cf1c53f68803cabdb21"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-Visible-20261104\\Visible-Test",
+      "path": "V0.1交付\\天空_原画_不同时刻.jpg",
+      "sha256": "d77d93ba6a113d3787839598e8dc5d5998694a6658a8614781c522b6640ea5f0"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-Visible-20261104\\Visible-Test",
+      "path": "V0.1交付\\模块测量.json",
+      "sha256": "a032583f92b2d285c149b3bf5749211e9e8576d54ae2e17b0e3c7b933800b038"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-Visible-20261104\\Visible-Test",
+      "path": "V0.1交付\\编辑器循环观测.json",
+      "sha256": "7180a0096524268c8d11f6aa30d2aaf91a1cffac0abfe24847519644eceda812"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-Visible-20261104\\Visible-Test",
+      "path": "开发资料\\1998胶片成像_AUSL源码.txt",
+      "sha256": "db2a9b31213b5e8c795e9bb78062dfe6ba427cac71d992f2c19b1bed72e86173"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-Visible-20261104\\Visible-Test",
+      "path": "开发资料\\1998胶片颗粒_AUSL源码.txt",
+      "sha256": "2e28659b6b136c08132576330295888baa4bfc5b795b0686c032c285d6678ed6"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V02-20261104\\V02-Test",
+      "path": "effect.dyehpj",
+      "sha256": "5120ec71389eae85a146e94a8fbe6f4d1b8216ed09a993fb9f12eed5d0f3abb4"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V02-20261104\\V02-Test",
+      "path": "tsconfig.json",
+      "sha256": "e4a566052144d7d81e6771351feb70418f4635eae5b8bf1044253d47a9bcc074"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V02-20261104\\V02-Test",
+      "path": ".vscode\\settings.json",
+      "sha256": "862f4706e6edb310e6ea33d98e82770d3ea505817a523243164d0e8c48ee9c2b"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V02-20261104\\V02-Test",
+      "path": "Assets\\main.scene",
+      "sha256": "567261ad60d282d29d2e6be97260cd00451a1d89aa7ed0900d7f4c38b70106af"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V02-20261104\\V02-Test",
+      "path": "Assets\\main.scene.extra",
+      "sha256": "04970d7f7cb9ab5c4420d38c48589475af033e506d5a6f0213d5b980edefced9"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V02-20261104\\V02-Test",
+      "path": "Assets\\Materials.extra",
+      "sha256": "4a2e657cb26077497c08fa14b2b043323390cee2581648125dda16b2db8ce5c9"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V02-20261104\\V02-Test",
+      "path": "Assets\\Scripts.extra",
+      "sha256": "f21b6193fd2a1b8fbd0e847d99e80e67d15390d5ac3dc2a9d780322a0f48bab3"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V02-20261104\\V02-Test",
+      "path": "Assets\\_DynamicAsset.extra",
+      "sha256": "8f826f9e351e08aba5b444f94a3277c0baeaed344c1d0ae5183c78cf76b24e4b"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V02-20261104\\V02-Test",
+      "path": "Assets\\画面特效.oVideoEffectJSA",
+      "sha256": "fea590b1b4c9b02c3bf80f505447f2efebee6a0109b0f014383bc2eea1df2d4a"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V02-20261104\\V02-Test",
+      "path": "Assets\\画面特效.oVideoEffectJSA.extra",
+      "sha256": "32b5fcb3f8a25f3e7953274d6b0167fcc72fc4a22e88358ee495aa47ed3a245b"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V02-20261104\\V02-Test",
+      "path": "Assets\\Materials\\1998胶片成像.omtl",
+      "sha256": "5dc6f5acebf49d51897a7a27f21299aad0cfb0a83773153449653f49fad3926b"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V02-20261104\\V02-Test",
+      "path": "Assets\\Materials\\1998胶片成像.omtl.extra",
+      "sha256": "59d514dfdc5fbd5989ddb224b7aedb29bb0240fbc08871af5358e4cf1b736693"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V02-20261104\\V02-Test",
+      "path": "Assets\\Materials\\1998胶片颗粒.omtl",
+      "sha256": "8fed680ea64f58ed8e8bdc30bec85c8f61ea06641c72fb863c1781aeea09f5cb"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V02-20261104\\V02-Test",
+      "path": "Assets\\Materials\\1998胶片颗粒.omtl.extra",
+      "sha256": "23a210c914edca280a94faf53764d71b874cd2963d7f27d11a1bb3dec07d3e83"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V02-20261104\\V02-Test",
+      "path": "Assets\\Materials\\验证透传.omtl",
+      "sha256": "b84a0c30d68626dd2c74375ab24be7192d46eaab5754eaa2a97bd11d1f3623d0"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V02-20261104\\V02-Test",
+      "path": "Assets\\Materials\\验证透传.omtl.extra",
+      "sha256": "86117ac84aeb99ca5314102d7bbb204fbf5f8cd05ebdc425cb99f130b9d303a8"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V02-20261104\\V02-Test",
+      "path": "Assets\\Scripts\\FilmProbe.ts",
+      "sha256": "5c49b9f6d5ab8c52712f974a76ae89ee27c771bddba09a7632647de1cfbc8ad8"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V02-20261104\\V02-Test",
+      "path": "Assets\\Scripts\\FilmProbe.ts.extra",
+      "sha256": "6dbf3b6227028b95282af93541efb7159ee08b5d5160bf129f3f429f34fbe0d1"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V02-20261104\\V02-Test",
+      "path": "Assets\\temp.folder\\1.png",
+      "sha256": "a9acd208055f352bee2e1d80bca6434bffbd4fcfc926ee7c43395c4f111a7476"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V02-20261104\\V02-Test",
+      "path": "Assets\\temp.folder\\1.png.extra",
+      "sha256": "a6266484977a93d6191d2e9f20a5436b2666027820b25c494c62f66db3322b2c"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V02-20261104\\V02-Test",
+      "path": "Assets\\temp.folder\\folder.ignore",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V02-20261104\\V02-Test",
+      "path": "Assets\\temp.folder\\QAProfiler.ts.extra",
+      "sha256": "1d1f1045ee93701254f25a8ad7aac653712cd6b7d2bf82970a2c180a64da8188"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V02-20261104\\V02-Test",
+      "path": "Assets\\_DynamicAsset\\folder.ignore",
+      "sha256": "684c2b57197a1a68867a3b85fa47a30836cfcfe84f7d66294ac783f2f9f78600"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V02-20261104\\V02-Test",
+      "path": "EffectSettings\\BuiltinPropertySettingsModule.json",
+      "sha256": "07b5524e579fda4892299bfd6b1fa5dba35035b2f970ef5e4e71394b6e7b4643"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V02-20261104\\V02-Test",
+      "path": "EffectSettings\\Physics2DSettingsModule.json",
+      "sha256": "893fdb395c22fd58f6605970e3ba1b7bfa6c4ceae1e2da6ecbd88ee34f41b8ef"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V02-20261104\\V02-Test",
+      "path": "EffectSettings\\PhysicsSettingsModule.json",
+      "sha256": "036f2a50d52f99e2bbfc4046ca479d6f35728a75250bd94e86feacc003380f72"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V02-20261104\\V02-Test",
+      "path": "EventChains\\eventchains.backup",
+      "sha256": "a3c24a3296f88aa90a2266e6024ad1175c3761fcab66f0173daf1d60332dfc7b"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V02-20261104\\V02-Test",
+      "path": "EventChains\\eventchains.json",
+      "sha256": "a3c24a3296f88aa90a2266e6024ad1175c3761fcab66f0173daf1d60332dfc7b"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V02-20261104\\V02-Test",
+      "path": "Graph\\graph.backup",
+      "sha256": "60886d06e684a515af09cd7413db6abf71d40f267c927d20642731e228f942d6"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V02-20261104\\V02-Test",
+      "path": "Graph\\graph.json",
+      "sha256": "0409e6a86617018eefb7d3e92bfd5ed05cd3c0f34fcb77747a8fdcf01b632610"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V02-20261104\\V02-Test",
+      "path": "Graph\\ScriptTemplate\\OnStart\\CGOnStart.js",
+      "sha256": "ccc95679287ea4c4e2ed305ebbc5dafd840d17962eb88ada5301671296deb09e"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V02-20261104\\V02-Test",
+      "path": "Graph\\ScriptTemplate\\OnStart\\node.json",
+      "sha256": "e1c253e491d6d025d1509219430fb244a0ab278228605da2dee8981e3241a039"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V02-20261104\\V02-Test",
+      "path": "Graph\\ScriptTemplate\\OnUpdate\\CGOnUpdate.js",
+      "sha256": "719e97277a3a0f2695d4b16c4abd30c0fc4ad71e74ff1ae7c6c3d468325a5257"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V02-20261104\\V02-Test",
+      "path": "Graph\\ScriptTemplate\\OnUpdate\\node.json",
+      "sha256": "4a63ab2bea527aa69c960c3a377192ba87224152a4be675395822414e48c2e8e"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V02-20261104\\V02-Test",
+      "path": "Icon\\iconInfo.json",
+      "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V02-20261104\\V02-Test",
+      "path": "Record\\createdRecord.json",
+      "sha256": "f3c71f9730ec79469e988eb2e4edc9060b02093591128bd4203919313e417a7a"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V02-20261104\\V02-Test",
+      "path": "V0.1交付\\01_全关闭基线.jpg",
+      "sha256": "1492b6fa5c0dcd69f0bf8eb3e2b45c70d5a05c26d3ba3356938e2a42a389410a"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V02-20261104\\V02-Test",
+      "path": "V0.1交付\\02_负片色彩.jpg",
+      "sha256": "8dcb60e8daf208fd2fc4a315a2222f45bd71b694d9ba3a12f40733363802683f"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V02-20261104\\V02-Test",
+      "path": "V0.1交付\\03_加入Halation.jpg",
+      "sha256": "fd2ceabc1d674b19513bcd31516ea3c4b8def102edccf8d6c04c44d04ef5ab7b"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V02-20261104\\V02-Test",
+      "path": "V0.1交付\\04_加入Bloom.jpg",
+      "sha256": "088cac4d8b5032a7538dee63ac2a13ea6577347a5fbcdaece66e2dc7924eb6d2"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V02-20261104\\V02-Test",
+      "path": "V0.1交付\\05_颗粒时刻一.jpg",
+      "sha256": "94bb2913c6cb3209eb92517d8883ea3c94ce588e6adb698d5355a12304e84f5a"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V02-20261104\\V02-Test",
+      "path": "V0.1交付\\06_颗粒时刻二.jpg",
+      "sha256": "5a73b6912ae4ec0ddbc50c05e28f1cb907b0a600e03b47351d22ecd5029d3778"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V02-20261104\\V02-Test",
+      "path": "V0.1交付\\AUSL编译结果.json",
+      "sha256": "0a5c4d27eed19a2d2ac2a4b2953cc95ffe7ff5d5a14b54ced27b56194c659ed7"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V02-20261104\\V02-Test",
+      "path": "V0.1交付\\V01_实际人像预览.mp4",
+      "sha256": "b9b4b264b8395a0190016d9ddc294e6ae4fd841a18a5c3364aa6a57e6fde54c1"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V02-20261104\\V02-Test",
+      "path": "V0.1交付\\人像_V01已保存默认.jpg",
+      "sha256": "7d8270e1b7755f3cb454626623f0af2c3c26dcf237a2d4d834e3a6217d832717"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V02-20261104\\V02-Test",
+      "path": "V0.1交付\\人像_V01默认效果.jpg",
+      "sha256": "8b9254c21f5153d0686966f531bbcf767409e603a30cdcab910556c69e3b897c"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V02-20261104\\V02-Test",
+      "path": "V0.1交付\\人像_初始组合.jpg",
+      "sha256": "ebf56b5c8d1b0ae69acc04b18266587e476387ce16806cb3c9f8723722b9faed"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V02-20261104\\V02-Test",
+      "path": "V0.1交付\\人像_原画_不同时刻.jpg",
+      "sha256": "5a1ca316f812109b3efba3dcb5d55dc67edb0a8cb2fd2811c6e77ab5a45dfce9"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V02-20261104\\V02-Test",
+      "path": "V0.1交付\\使用与完成报告.md",
+      "sha256": "6c571eac9a306db983696e2a60ff61b6de54d5e1ba016c90ec17ac9fc48874ee"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V02-20261104\\V02-Test",
+      "path": "V0.1交付\\天空_V01_不同时刻.jpg",
+      "sha256": "9a0329ce928d05f3a252ebaddc3f2d600086162d250d8cf1c53f68803cabdb21"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V02-20261104\\V02-Test",
+      "path": "V0.1交付\\天空_原画_不同时刻.jpg",
+      "sha256": "d77d93ba6a113d3787839598e8dc5d5998694a6658a8614781c522b6640ea5f0"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V02-20261104\\V02-Test",
+      "path": "V0.1交付\\模块测量.json",
+      "sha256": "a032583f92b2d285c149b3bf5749211e9e8576d54ae2e17b0e3c7b933800b038"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V02-20261104\\V02-Test",
+      "path": "V0.1交付\\编辑器循环观测.json",
+      "sha256": "7180a0096524268c8d11f6aa30d2aaf91a1cffac0abfe24847519644eceda812"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V02-20261104\\V02-Test",
+      "path": "开发资料\\1998胶片成像_AUSL源码.txt",
+      "sha256": "db2a9b31213b5e8c795e9bb78062dfe6ba427cac71d992f2c19b1bed72e86173"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V02-20261104\\V02-Test",
+      "path": "开发资料\\1998胶片颗粒_AUSL源码.txt",
+      "sha256": "2e28659b6b136c08132576330295888baa4bfc5b795b0686c032c285d6678ed6"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V011-20261104\\V011-Test",
+      "path": "effect.dyehpj",
+      "sha256": "c9f572d1bf2d62c70c1ccc249902fd745790f39df9d57474e62d74d6e525ae05"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V011-20261104\\V011-Test",
+      "path": "tsconfig.json",
+      "sha256": "e4a566052144d7d81e6771351feb70418f4635eae5b8bf1044253d47a9bcc074"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V011-20261104\\V011-Test",
+      "path": ".vscode\\settings.json",
+      "sha256": "862f4706e6edb310e6ea33d98e82770d3ea505817a523243164d0e8c48ee9c2b"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V011-20261104\\V011-Test",
+      "path": "Assets\\main.scene",
+      "sha256": "567261ad60d282d29d2e6be97260cd00451a1d89aa7ed0900d7f4c38b70106af"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V011-20261104\\V011-Test",
+      "path": "Assets\\main.scene.extra",
+      "sha256": "04970d7f7cb9ab5c4420d38c48589475af033e506d5a6f0213d5b980edefced9"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V011-20261104\\V011-Test",
+      "path": "Assets\\Materials.extra",
+      "sha256": "4a2e657cb26077497c08fa14b2b043323390cee2581648125dda16b2db8ce5c9"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V011-20261104\\V011-Test",
+      "path": "Assets\\Scripts.extra",
+      "sha256": "f21b6193fd2a1b8fbd0e847d99e80e67d15390d5ac3dc2a9d780322a0f48bab3"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V011-20261104\\V011-Test",
+      "path": "Assets\\_DynamicAsset.extra",
+      "sha256": "8f826f9e351e08aba5b444f94a3277c0baeaed344c1d0ae5183c78cf76b24e4b"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V011-20261104\\V011-Test",
+      "path": "Assets\\画面特效.oVideoEffectJSA",
+      "sha256": "fea590b1b4c9b02c3bf80f505447f2efebee6a0109b0f014383bc2eea1df2d4a"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V011-20261104\\V011-Test",
+      "path": "Assets\\画面特效.oVideoEffectJSA.extra",
+      "sha256": "32b5fcb3f8a25f3e7953274d6b0167fcc72fc4a22e88358ee495aa47ed3a245b"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V011-20261104\\V011-Test",
+      "path": "Assets\\Materials\\1998胶片成像.omtl",
+      "sha256": "027260c56e5a539d18d9db953ef5c6eddf08dee44f0f41c706154ed25dbd6b1c"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V011-20261104\\V011-Test",
+      "path": "Assets\\Materials\\1998胶片成像.omtl.extra",
+      "sha256": "59d514dfdc5fbd5989ddb224b7aedb29bb0240fbc08871af5358e4cf1b736693"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V011-20261104\\V011-Test",
+      "path": "Assets\\Materials\\1998胶片颗粒.omtl",
+      "sha256": "8fed680ea64f58ed8e8bdc30bec85c8f61ea06641c72fb863c1781aeea09f5cb"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V011-20261104\\V011-Test",
+      "path": "Assets\\Materials\\1998胶片颗粒.omtl.extra",
+      "sha256": "23a210c914edca280a94faf53764d71b874cd2963d7f27d11a1bb3dec07d3e83"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V011-20261104\\V011-Test",
+      "path": "Assets\\Materials\\验证透传.omtl",
+      "sha256": "b84a0c30d68626dd2c74375ab24be7192d46eaab5754eaa2a97bd11d1f3623d0"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V011-20261104\\V011-Test",
+      "path": "Assets\\Materials\\验证透传.omtl.extra",
+      "sha256": "86117ac84aeb99ca5314102d7bbb204fbf5f8cd05ebdc425cb99f130b9d303a8"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V011-20261104\\V011-Test",
+      "path": "Assets\\Scripts\\FilmProbe.ts",
+      "sha256": "5c49b9f6d5ab8c52712f974a76ae89ee27c771bddba09a7632647de1cfbc8ad8"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V011-20261104\\V011-Test",
+      "path": "Assets\\Scripts\\FilmProbe.ts.extra",
+      "sha256": "6dbf3b6227028b95282af93541efb7159ee08b5d5160bf129f3f429f34fbe0d1"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V011-20261104\\V011-Test",
+      "path": "Assets\\temp.folder\\1.png",
+      "sha256": "a9acd208055f352bee2e1d80bca6434bffbd4fcfc926ee7c43395c4f111a7476"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V011-20261104\\V011-Test",
+      "path": "Assets\\temp.folder\\1.png.extra",
+      "sha256": "a6266484977a93d6191d2e9f20a5436b2666027820b25c494c62f66db3322b2c"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V011-20261104\\V011-Test",
+      "path": "Assets\\temp.folder\\folder.ignore",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V011-20261104\\V011-Test",
+      "path": "Assets\\temp.folder\\QAProfiler.ts.extra",
+      "sha256": "1d1f1045ee93701254f25a8ad7aac653712cd6b7d2bf82970a2c180a64da8188"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V011-20261104\\V011-Test",
+      "path": "Assets\\_DynamicAsset\\folder.ignore",
+      "sha256": "684c2b57197a1a68867a3b85fa47a30836cfcfe84f7d66294ac783f2f9f78600"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V011-20261104\\V011-Test",
+      "path": "EffectSettings\\BuiltinPropertySettingsModule.json",
+      "sha256": "07b5524e579fda4892299bfd6b1fa5dba35035b2f970ef5e4e71394b6e7b4643"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V011-20261104\\V011-Test",
+      "path": "EffectSettings\\Physics2DSettingsModule.json",
+      "sha256": "893fdb395c22fd58f6605970e3ba1b7bfa6c4ceae1e2da6ecbd88ee34f41b8ef"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V011-20261104\\V011-Test",
+      "path": "EffectSettings\\PhysicsSettingsModule.json",
+      "sha256": "036f2a50d52f99e2bbfc4046ca479d6f35728a75250bd94e86feacc003380f72"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V011-20261104\\V011-Test",
+      "path": "EventChains\\eventchains.backup",
+      "sha256": "bff6cd3397f4290e622625085d92d6b2d536747dae414f911d5c1889670afb15"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V011-20261104\\V011-Test",
+      "path": "EventChains\\eventchains.json",
+      "sha256": "a3c24a3296f88aa90a2266e6024ad1175c3761fcab66f0173daf1d60332dfc7b"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V011-20261104\\V011-Test",
+      "path": "Graph\\graph.backup",
+      "sha256": "052e16277d2a47b20d7edc682e204c27b069e4844d1eb35dfaed3f4cfa96db94"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V011-20261104\\V011-Test",
+      "path": "Graph\\graph.json",
+      "sha256": "60886d06e684a515af09cd7413db6abf71d40f267c927d20642731e228f942d6"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V011-20261104\\V011-Test",
+      "path": "Graph\\ScriptTemplate\\OnStart\\CGOnStart.js",
+      "sha256": "ccc95679287ea4c4e2ed305ebbc5dafd840d17962eb88ada5301671296deb09e"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V011-20261104\\V011-Test",
+      "path": "Graph\\ScriptTemplate\\OnStart\\node.json",
+      "sha256": "e1c253e491d6d025d1509219430fb244a0ab278228605da2dee8981e3241a039"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V011-20261104\\V011-Test",
+      "path": "Graph\\ScriptTemplate\\OnUpdate\\CGOnUpdate.js",
+      "sha256": "719e97277a3a0f2695d4b16c4abd30c0fc4ad71e74ff1ae7c6c3d468325a5257"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V011-20261104\\V011-Test",
+      "path": "Graph\\ScriptTemplate\\OnUpdate\\node.json",
+      "sha256": "4a63ab2bea527aa69c960c3a377192ba87224152a4be675395822414e48c2e8e"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V011-20261104\\V011-Test",
+      "path": "Icon\\iconInfo.json",
+      "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V011-20261104\\V011-Test",
+      "path": "Record\\createdRecord.json",
+      "sha256": "f3c71f9730ec79469e988eb2e4edc9060b02093591128bd4203919313e417a7a"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V011-20261104\\V011-Test",
+      "path": "V0.1交付\\01_全关闭基线.jpg",
+      "sha256": "1492b6fa5c0dcd69f0bf8eb3e2b45c70d5a05c26d3ba3356938e2a42a389410a"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V011-20261104\\V011-Test",
+      "path": "V0.1交付\\02_负片色彩.jpg",
+      "sha256": "8dcb60e8daf208fd2fc4a315a2222f45bd71b694d9ba3a12f40733363802683f"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V011-20261104\\V011-Test",
+      "path": "V0.1交付\\03_加入Halation.jpg",
+      "sha256": "fd2ceabc1d674b19513bcd31516ea3c4b8def102edccf8d6c04c44d04ef5ab7b"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V011-20261104\\V011-Test",
+      "path": "V0.1交付\\04_加入Bloom.jpg",
+      "sha256": "088cac4d8b5032a7538dee63ac2a13ea6577347a5fbcdaece66e2dc7924eb6d2"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V011-20261104\\V011-Test",
+      "path": "V0.1交付\\05_颗粒时刻一.jpg",
+      "sha256": "94bb2913c6cb3209eb92517d8883ea3c94ce588e6adb698d5355a12304e84f5a"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V011-20261104\\V011-Test",
+      "path": "V0.1交付\\06_颗粒时刻二.jpg",
+      "sha256": "5a73b6912ae4ec0ddbc50c05e28f1cb907b0a600e03b47351d22ecd5029d3778"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V011-20261104\\V011-Test",
+      "path": "V0.1交付\\AUSL编译结果.json",
+      "sha256": "0a5c4d27eed19a2d2ac2a4b2953cc95ffe7ff5d5a14b54ced27b56194c659ed7"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V011-20261104\\V011-Test",
+      "path": "V0.1交付\\V01_实际人像预览.mp4",
+      "sha256": "b9b4b264b8395a0190016d9ddc294e6ae4fd841a18a5c3364aa6a57e6fde54c1"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V011-20261104\\V011-Test",
+      "path": "V0.1交付\\人像_V01已保存默认.jpg",
+      "sha256": "7d8270e1b7755f3cb454626623f0af2c3c26dcf237a2d4d834e3a6217d832717"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V011-20261104\\V011-Test",
+      "path": "V0.1交付\\人像_V01默认效果.jpg",
+      "sha256": "8b9254c21f5153d0686966f531bbcf767409e603a30cdcab910556c69e3b897c"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V011-20261104\\V011-Test",
+      "path": "V0.1交付\\人像_初始组合.jpg",
+      "sha256": "ebf56b5c8d1b0ae69acc04b18266587e476387ce16806cb3c9f8723722b9faed"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V011-20261104\\V011-Test",
+      "path": "V0.1交付\\人像_原画_不同时刻.jpg",
+      "sha256": "5a1ca316f812109b3efba3dcb5d55dc67edb0a8cb2fd2811c6e77ab5a45dfce9"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V011-20261104\\V011-Test",
+      "path": "V0.1交付\\使用与完成报告.md",
+      "sha256": "6c571eac9a306db983696e2a60ff61b6de54d5e1ba016c90ec17ac9fc48874ee"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V011-20261104\\V011-Test",
+      "path": "V0.1交付\\天空_V01_不同时刻.jpg",
+      "sha256": "9a0329ce928d05f3a252ebaddc3f2d600086162d250d8cf1c53f68803cabdb21"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V011-20261104\\V011-Test",
+      "path": "V0.1交付\\天空_原画_不同时刻.jpg",
+      "sha256": "d77d93ba6a113d3787839598e8dc5d5998694a6658a8614781c522b6640ea5f0"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V011-20261104\\V011-Test",
+      "path": "V0.1交付\\模块测量.json",
+      "sha256": "a032583f92b2d285c149b3bf5749211e9e8576d54ae2e17b0e3c7b933800b038"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V011-20261104\\V011-Test",
+      "path": "V0.1交付\\编辑器循环观测.json",
+      "sha256": "7180a0096524268c8d11f6aa30d2aaf91a1cffac0abfe24847519644eceda812"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V011-20261104\\V011-Test",
+      "path": "开发资料\\1998胶片成像_AUSL源码.txt",
+      "sha256": "db2a9b31213b5e8c795e9bb78062dfe6ba427cac71d992f2c19b1bed72e86173"
+    },
+    {
+      "root": "E:\\XiangsuProjects\\1998-Summer-V011-20261104\\V011-Test",
+      "path": "开发资料\\1998胶片颗粒_AUSL源码.txt",
+      "sha256": "2e28659b6b136c08132576330295888baa4bfc5b795b0686c032c285d6678ed6"
+    }
+  ]
+}
