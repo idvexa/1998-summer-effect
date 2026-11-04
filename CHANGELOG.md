@@ -1,8 +1,18 @@
 # 《1998年的夏天》变更记录
 
-同步任务：2026-11-05-information-system-delivery · 2026-11-05（Asia/Singapore）
+同步任务：2026-11-05-information-system-ordering-fix · 2026-11-05（Asia/Singapore）
 
 编译、运行、视觉观察和用户验收分开记录；历史回填不视为本轮重测。
+
+## 2026-11-05 · 2026-11-05-information-system-ordering-fix
+
+信息系统最终复核：修复追加日志排序缺陷，补充跨持久化一致性测试；产品仍是未验收C1，无算法/图片/版本变化。
+
+版本：Visible Candidate 1 / C1（实验，未验收）；产品版本不变；仅新增项目记录/同步机制与本地版本控制起点。
+
+- `tools/project_sync.py`：任务日志按recorded_at再按task_id稳定排序，消除新任务在保存前后顺序不同；原因：最终delivery记录的task_id排序早于已有记录，暴露CHANGELOG不同步；此前两次check通过并未覆盖该情况；测试：临时文档项目回归：先渲染再持久化与持久化后重渲染三文档完全一致。
+- `PROJECT_MASTER.md / PROJECT_STATUS.md / CHANGELOG.md / docs/records/`：以修复后的生成器重建三份最终核心记录，明确早先追加检查失败及本次更正；原因：保证对ChatGPT交付的状态一致且不掩盖失败；测试：本次record后运行check核验；历史任务日志保持原样。
+- `docs/evidence/information-system/ordering-regression.json`：保存真实缺陷、修复及回归证据；原因：让记录自动化本身也可审计；测试：仅文档临时目录读写，不运行像塑或图像算法。
 
 ## 2026-11-05 · 2026-11-05-information-system-delivery
 

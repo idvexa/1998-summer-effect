@@ -1,29 +1,29 @@
 {
-  "task_id": "2026-11-05-information-system-delivery",
+  "task_id": "2026-11-05-information-system-ordering-fix",
   "date": "2026-11-05",
-  "summary": "统一项目信息机制交付：三份核心记录、固定同步流程、本地Git与完整审计ZIP已建立并验证；保持C1未保存、未验收状态，不改算法和图片。",
+  "summary": "信息系统最终复核：修复追加日志排序缺陷，补充跨持久化一致性测试；产品仍是未验收C1，无算法/图片/版本变化。",
   "scope": "只建立信息管理与协作机制；只读核对当前工程、整理既有证据，初始化本地Git；不保存像塑场景、不改参数、不编译/预览新效果、不创建远程或上传。",
   "product_version": "Visible Candidate 1 / C1（实验，未验收）",
   "product_state": "C1尚未完成第二轮收敛或用户验收。官方回读is_saved=true但is_changed=true、scene_dirty=true；磁盘场景与编辑器控制值不一致。当前夜景输入、freezeTime=true仍保留。本轮未保存或恢复这些状态。",
   "version_change": "产品版本不变；仅新增项目记录/同步机制与本地版本控制起点",
   "changes": [
     {
+      "file": "tools/project_sync.py",
+      "change": "任务日志按recorded_at再按task_id稳定排序，消除新任务在保存前后顺序不同",
+      "reason": "最终delivery记录的task_id排序早于已有记录，暴露CHANGELOG不同步；此前两次check通过并未覆盖该情况",
+      "test_result": "临时文档项目回归：先渲染再持久化与持久化后重渲染三文档完全一致"
+    },
+    {
       "file": "PROJECT_MASTER.md / PROJECT_STATUS.md / CHANGELOG.md / docs/records/",
-      "change": "完成最终同步，补记实际审计收据和信息工具验证结果",
-      "reason": "本次任务完成时统一三个记录入口",
-      "test_result": "record/check通过；已有源码与媒体哈希不变"
+      "change": "以修复后的生成器重建三份最终核心记录，明确早先追加检查失败及本次更正",
+      "reason": "保证对ChatGPT交付的状态一致且不掩盖失败",
+      "test_result": "本次record后运行check核验；历史任务日志保持原样"
     },
     {
-      "file": "docs/audits/1998-Summer-InfoSystem-20261105-001.json",
-      "change": "登记120项完整审计ZIP的路径、SHA-256和来源Git提交61d59a9；实际ZIP放在E盘导出目录",
-      "reason": "供ChatGPT离线独立核对源码、参数、原输入与既有输出",
-      "test_result": "ZIP CRC和118个文件的SHA-256逐一通过；未重新编码图片"
-    },
-    {
-      "file": ".git / AGENTS.md / tools/project_sync.py / docs/SYNC_WORKFLOW.md",
-      "change": "本地分支codex/project-records建立记录基线和后续交付约定",
-      "reason": "长期追踪与交接，保持原工程和历史版本",
-      "test_result": "无远程；两项拒绝/防覆盖检查通过；这不是产品升级"
+      "file": "docs/evidence/information-system/ordering-regression.json",
+      "change": "保存真实缺陷、修复及回归证据",
+      "reason": "让记录自动化本身也可审计",
+      "test_result": "仅文档临时目录读写，不运行像塑或图像算法"
     }
   ],
   "verification": [
@@ -72,10 +72,11 @@
     {
       "status": "已实际验证",
       "kind": "记录自动化",
-      "claim": "record/check及完整audit均实际运行。缺证据的已验证声明和旧任务覆盖被拒绝；失败时核心文档不变。ZIP包含工程源码、参数/状态、既有输入与输出、差异和Git定位，文件完整性通过。该工具不自动判断画质或读取另一聊天。",
+      "claim": "记录脚本已实际运行。初始同步及防覆盖检查通过；最终追加时发现CHANGELOG排序缺陷，现已修复并通过跨持久化回归。审计ZIP-001已校验；最终修订包在本地提交后导出，收据见docs/audits。工具不替代画质判断或跨聊天读取。",
       "evidence": [
         "tools/project_sync.py",
         "docs/evidence/information-system/records-validation.json",
+        "docs/evidence/information-system/ordering-regression.json",
         "docs/evidence/information-system/final-integrity.json",
         "docs/audits/1998-Summer-InfoSystem-20261105-001.json"
       ]
@@ -179,10 +180,11 @@
     "docs/evidence/information-system/final-integrity.json": "9f4e8fa87d1711ec11246a852c4d067395b5b51f74251b5f89e12fda36ba08d2",
     "docs/evidence/information-system/git-initialization.json": "ae2caa84519c7dfbc803c5aa3192525ffd46c06f6e854be8878f654bb1c84c0b",
     "docs/evidence/information-system/historical-compile-evidence.json": "1f04d9e2e9610100f38535e12269bdaae67a1d083b37c59673fab1d3f340432f",
+    "docs/evidence/information-system/ordering-regression.json": "a8823b46c185765438130eec9a96bb0c049285b6cee1fb2d6ccabe87ed17fc40",
     "docs/evidence/information-system/records-validation.json": "684e0fa2140a17d8a79a503ca340cf1d54b3597afc57b0178c15c21f4f8f398a",
     "docs/evidence/information-system/saved-scene-excerpt.json": "83a7180cbce48d6204ce0d33490cbfad98210624c87cf2952e1e94d8863e05d6",
     "docs/evidence/information-system/source-preservation-check.json": "9c1b279321fef1f3f0432d6a193d5d69a97eb92889e45ecd282136e483335069",
-    "tools/project_sync.py": "27b54140e57d2a9e02d15c726a8b93448a9e97db00d0b2d880d71c1630c5e463"
+    "tools/project_sync.py": "619c727c0e3349c15b757c55b196efea23e24dd97bf2d1a0d74fca9aa5c753ba"
   },
-  "recorded_at": "2026-11-05T00:18:12+08:00"
+  "recorded_at": "2026-11-05T00:20:37+08:00"
 }

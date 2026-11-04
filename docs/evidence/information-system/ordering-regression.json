@@ -1,0 +1,7 @@
+{
+  "problem": "A newly appended task with a lexically earlier ID caused publish/check changelog ordering disagreement. Initial setup/verified pair did not expose it.",
+  "fix": "Sort the combined history by recorded_at and task_id before rendering, both before and after journal persistence.",
+  "actual_regression_test": "In a temporary docs-only project, rendered a lexically earlier new task before and after persisting its record; all three outputs were exactly equal.",
+  "passed": true,
+  "no_algorithm_or_media_files_touched": true
+}

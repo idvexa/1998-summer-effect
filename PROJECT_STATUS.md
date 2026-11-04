@@ -1,6 +1,6 @@
 # 《1998年的夏天》项目状态
 
-同步任务：2026-11-05-information-system-delivery · 2026-11-05（Asia/Singapore）
+同步任务：2026-11-05-information-system-ordering-fix · 2026-11-05（Asia/Singapore）
 
 当前版本：Visible Candidate 1 / C1（实验，未验收）
 
@@ -15,7 +15,7 @@
 - [既有媒体完整性] 人物/室内/夜景旧版及C1共6张独立PNG和对应6段MP4已存在，本轮只读取与哈希，没有生成图片。；证据：docs/evidence/information-system/existing-media-hashes.json, ../Outputs/capture-observations.json
 - [版本保护] 信息任务开始前的Visible 57文件及原V02/V011各55受检文件未变化；新增文档/Git不属于旧清单。；证据：docs/evidence/information-system/source-preservation-check.json
 - [本地Git] 此前无Git，现已本地初始化codex/project-records，未创建远程。；证据：docs/evidence/information-system/git-initialization.json
-- [记录自动化] record/check及完整audit均实际运行。缺证据的已验证声明和旧任务覆盖被拒绝；失败时核心文档不变。ZIP包含工程源码、参数/状态、既有输入与输出、差异和Git定位，文件完整性通过。该工具不自动判断画质或读取另一聊天。；证据：tools/project_sync.py, docs/evidence/information-system/records-validation.json, docs/evidence/information-system/final-integrity.json, docs/audits/1998-Summer-InfoSystem-20261105-001.json
+- [记录自动化] 记录脚本已实际运行。初始同步及防覆盖检查通过；最终追加时发现CHANGELOG排序缺陷，现已修复并通过跨持久化回归。审计ZIP-001已校验；最终修订包在本地提交后导出，收据见docs/audits。工具不替代画质判断或跨聊天读取。；证据：tools/project_sync.py, docs/evidence/information-system/records-validation.json, docs/evidence/information-system/ordering-regression.json, docs/evidence/information-system/final-integrity.json, docs/audits/1998-Summer-InfoSystem-20261105-001.json
 
 ## 仅代码实现
 

@@ -53,6 +53,7 @@ def render(record):
     for p in sorted(RECORDS.glob('*.json')):
         entries.append(json.loads(p.read_text(encoding='utf8')))
     if not any(x['task_id']==record['task_id'] for x in entries): entries.append(record)
+    entries.sort(key=lambda x:(x.get('recorded_at',x.get('date','')),x['task_id']))
     log='# 《1998年的夏天》变更记录\n\n'+sync+'\n\n编译、运行、视觉观察和用户验收分开记录；历史回填不视为本轮重测。\n\n'
     for item in reversed(entries):
         log+=f"## {item['date']} · {item['task_id']}\n\n{item['summary']}\n\n版本：{item['product_version']}；{item.get('version_change','无新产品版本号')}。\n\n"

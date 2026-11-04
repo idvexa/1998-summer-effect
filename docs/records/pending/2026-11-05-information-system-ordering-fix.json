@@ -1,0 +1,173 @@
+{
+  "task_id": "2026-11-05-information-system-ordering-fix",
+  "date": "2026-11-05",
+  "summary": "信息系统最终复核：修复追加日志排序缺陷，补充跨持久化一致性测试；产品仍是未验收C1，无算法/图片/版本变化。",
+  "scope": "只建立信息管理与协作机制；只读核对当前工程、整理既有证据，初始化本地Git；不保存像塑场景、不改参数、不编译/预览新效果、不创建远程或上传。",
+  "product_version": "Visible Candidate 1 / C1（实验，未验收）",
+  "product_state": "C1尚未完成第二轮收敛或用户验收。官方回读is_saved=true但is_changed=true、scene_dirty=true；磁盘场景与编辑器控制值不一致。当前夜景输入、freezeTime=true仍保留。本轮未保存或恢复这些状态。",
+  "version_change": "产品版本不变；仅新增项目记录/同步机制与本地版本控制起点",
+  "changes": [
+    {
+      "file": "tools/project_sync.py",
+      "change": "任务日志按recorded_at再按task_id稳定排序，消除新任务在保存前后顺序不同",
+      "reason": "最终delivery记录的task_id排序早于已有记录，暴露CHANGELOG不同步；此前两次check通过并未覆盖该情况",
+      "test_result": "临时文档项目回归：先渲染再持久化与持久化后重渲染三文档完全一致"
+    },
+    {
+      "file": "PROJECT_MASTER.md / PROJECT_STATUS.md / CHANGELOG.md / docs/records/",
+      "change": "以修复后的生成器重建三份最终核心记录，明确早先追加检查失败及本次更正",
+      "reason": "保证对ChatGPT交付的状态一致且不掩盖失败",
+      "test_result": "本次record后运行check核验；历史任务日志保持原样"
+    },
+    {
+      "file": "docs/evidence/information-system/ordering-regression.json",
+      "change": "保存真实缺陷、修复及回归证据",
+      "reason": "让记录自动化本身也可审计",
+      "test_result": "仅文档临时目录读写，不运行像塑或图像算法"
+    }
+  ],
+  "verification": [
+    {
+      "status": "已实际验证",
+      "kind": "只读工程状态",
+      "claim": "当前工程确为Visible-Test；C1参数为色彩1、颗粒.6，四模块开、时钟冻结，场景存在未保存修改。",
+      "evidence": [
+        "docs/evidence/information-system/current-mcp.json"
+      ]
+    },
+    {
+      "status": "已实际验证",
+      "kind": "历史编译证据核对",
+      "claim": "当前两份AUSL文件MD5与既存精确编译成功记录相同；本轮未重编译，也不代表画质通过。",
+      "evidence": [
+        "docs/evidence/information-system/current-source-hashes.json",
+        "docs/evidence/information-system/historical-compile-evidence.json"
+      ]
+    },
+    {
+      "status": "已实际验证",
+      "kind": "既有媒体完整性",
+      "claim": "人物/室内/夜景旧版及C1共6张独立PNG和对应6段MP4已存在，本轮只读取与哈希，没有生成图片。",
+      "evidence": [
+        "docs/evidence/information-system/existing-media-hashes.json",
+        "../Outputs/capture-observations.json"
+      ]
+    },
+    {
+      "status": "已实际验证",
+      "kind": "版本保护",
+      "claim": "信息任务开始前的Visible 57文件及原V02/V011各55受检文件未变化；新增文档/Git不属于旧清单。",
+      "evidence": [
+        "docs/evidence/information-system/source-preservation-check.json"
+      ]
+    },
+    {
+      "status": "已实际验证",
+      "kind": "本地Git",
+      "claim": "此前无Git，现已本地初始化codex/project-records，未创建远程。",
+      "evidence": [
+        "docs/evidence/information-system/git-initialization.json"
+      ]
+    },
+    {
+      "status": "已实际验证",
+      "kind": "记录自动化",
+      "claim": "记录脚本已实际运行。初始同步及防覆盖检查通过；最终追加时发现CHANGELOG排序缺陷，现已修复并通过跨持久化回归。审计ZIP-001已校验；最终修订包在本地提交后导出，收据见docs/audits。工具不替代画质判断或跨聊天读取。",
+      "evidence": [
+        "tools/project_sync.py",
+        "docs/evidence/information-system/records-validation.json",
+        "docs/evidence/information-system/ordering-regression.json",
+        "docs/evidence/information-system/final-integrity.json",
+        "docs/audits/1998-Summer-InfoSystem-20261105-001.json"
+      ]
+    },
+    {
+      "status": "尚未验证",
+      "kind": "画质验收",
+      "claim": "用户尚未验收Visible C1；计划的第二轮颗粒收敛与后续场景回归未做。",
+      "evidence": []
+    },
+    {
+      "status": "尚未验证",
+      "kind": "相机与真机",
+      "claim": "Portra同景标定、真实GPU/FPS/手机功耗温升、RAW/HDR/端到端颜色域、完整无损GPU输出均未验证。",
+      "evidence": []
+    },
+    {
+      "status": "存在问题",
+      "kind": "保存状态不一致",
+      "claim": "磁盘main.scene为色彩.8/颗粒.45/freezeTime=false，而编辑器为1/.6/true；重新打开不能保证直接复现当前C1渲染。",
+      "evidence": [
+        "docs/evidence/information-system/saved-scene-excerpt.json",
+        "docs/evidence/information-system/current-mcp.json"
+      ]
+    },
+    {
+      "status": "存在问题",
+      "kind": "画质与证据限制",
+      "claim": "人物颗粒在第一轮观察中过强，尚未收敛；PNG经过有损录制，夜景1298×2048输入仅有1152×2048录制输出。Bloom静态clamp=65513而脚本请求3，未作实时getter核实。",
+      "evidence": [
+        "../Outputs/capture-observations.json",
+        "docs/evidence/information-system/current-mcp.json",
+        "Assets/Scripts/FilmProbe.ts"
+      ]
+    }
+  ],
+  "parameters": [
+    "编辑器当前：总强度1，色彩1，曝光+.05档，颗粒.6/尺寸1，Bloom .22，Halation .35/尺度1，四模块启用，diagnosticMode=0，freezeTime=true，profile=false。这是静态回读，不是GPU实时getter。",
+    "脚本默认：色彩1、颗粒.6、freezeTime=false；磁盘场景仍保存旧值.8/.45/false。当前仍使用夜景固定图。",
+    "C1明暗：shadowLift=1.40、尺度.05，中灰.18，幂1.10，三次肩部，RGB limit=1.04/1.02/.98；肤色耦合/参考保护=.65/.55。均为工程参数，非Kodak拟合数据。",
+    "C1颗粒：三hash求和细噪声权重.72，低频value noise权重.28、尺度.52，30Hz虚拟颗粒时钟，彩噪.025，幅度系数.095；末端编码RGB叠加。",
+    "Bloom：脚本请求intensity=.242、threshold=.88、softKnee=.15、diffuse=2.5、clamp=3、白色；静态编辑器clamp=65513，未确认GPU实际值。",
+    "Halation：线性高亮smoothstep(.72,.96)，5×5权重，默认采样步长1像素/支持半径2，增益.50×.35，暖色比例[1,.16,.02]。",
+    "采集口径：同一固定输入、颗粒时钟0，reset→1400ms稳定→录1秒→倒数第3帧解码。没有无损读回；近黑/近白及像素差不是胶片评分。"
+  ],
+  "pipeline": [
+    "模板Filter关闭、旧前景Image隐藏；启用链路没有原创LUT。",
+    "原输入→近似sRGB解码→Halation→曝光→C1明暗/色彩与色域压缩→sRGB编码/钳位。",
+    "像塑原生Bloom→C1动态颗粒→输出；当前颗粒冻结只是对照采集状态。"
+  ],
+  "issues": [
+    "C1未验收、未收敛，人物颗粒偏强；不能把当前候选写成已完成版本。",
+    "场景未保存、冻结颗粒、夜景源未恢复；本轮信息整理不擅自修改。",
+    "原生Bloom实际运行clamp与输入输出颜色域未核实；没有可靠同景胶片标定。",
+    "有损预览PNG和夜景宽度变化限制严格原帧对照；原输入缺失细节不可恢复。",
+    "历史早期V0.1原目录曾有与旧清单不符的记录；本轮只复核明确列出的Visible/V02/V011，不扩展成所有早期版本均已证明一致。"
+  ],
+  "next_actions": [
+    "P0：用户/ChatGPT阅读三份核心记录或本次审计ZIP，确认对当前C1现场和未验证项理解一致；本轮信息机制任务已完成，不继续画质开发。",
+    "P0（后续开发任务）：先记录/解决未保存场景与冻结预览状态，避免覆盖当前现场；再依据用户与ChatGPT方向决定C1是否继续。",
+    "P1（待后续范围确认）：人物颗粒收敛及肤色层次、三场景复核；计划的第二轮尚未实施。",
+    "P2：补齐颜色域/Bloom实值、无损读回与多肤色/真机证据；完整任务A已取消，不自动恢复。"
+  ],
+  "audit_sources": [
+    {
+      "path": "../Outputs",
+      "archive_prefix": "ExistingVisibleOutputs"
+    },
+    {
+      "path": "E:\\XiangsuProjects\\1998-Summer-QA-20261104\\Outputs\\Inputs\\1.png",
+      "archive_prefix": "OriginalInputs/portrait"
+    },
+    {
+      "path": "E:\\XiangsuProjects\\1998-Summer-QA-20261104\\Outputs\\Inputs\\4.png",
+      "archive_prefix": "OriginalInputs/interior"
+    },
+    {
+      "path": "C:\\Users\\32440\\AppData\\Local\\DouyinAR\\Shared\\Resources\\CustomMedias\\b7a41ce6-a4b3-182f-132e-cdf0951d2a55.jpg",
+      "archive_prefix": "OriginalInputs/night"
+    },
+    {
+      "path": "E:\\XiangsuProjects\\1998-Summer-V02-20261104\\Outputs\\1998胶片成像_V02_AUSL源码.txt",
+      "archive_prefix": "HistoricalSources/V02"
+    },
+    {
+      "path": "E:\\XiangsuProjects\\1998-Summer-V02-20261104\\Outputs\\quality-report.md",
+      "archive_prefix": "HistoricalReports/V02"
+    },
+    {
+      "path": "E:\\XiangsuProjects\\1998-Summer-V011-20261104\\Outputs\\quality-report.md",
+      "archive_prefix": "HistoricalReports/V011"
+    }
+  ]
+}
