@@ -61,25 +61,27 @@ Kodak Portra 400研究保留为明暗、色彩、肤色与胶片成像的技术�
 
 本轮只做现有算法实际渲染诊断、临时输入强化及参考归档，不构成新产品版本或新画质候选。详见`docs/RENDER_CHAIN_DIAGNOSTIC_REPORT.md`。各模块最终贡献已证明；逐级GPU纹理依赖、颜色域、手机性能与新标准画质仍未确认。后续任务按docs/SYNC_WORKFLOW.md同步，不自动合并main、不开发V0.3、不发布。
 
+
+## 最新候选开发中断（2026-11-05）
+
+当前权威工作根为`E:/XiangsuProjects/1998-Summer-ReleaseCandidate-20261105/Summer-Test`，分支`codex/warm-dark-release-candidate`。用户新授权三个阶段连续开发，覆盖此前诊断后停止限制；保留C1和9252fac诊断快照。当前因桌面Esc中止而保留中断状态，非最终交付。
+
+当前最新源码在Assets/Materials文本omtl，Source/C1-AUSL仅为原C1存档。暗部/颜色/局部Halation/颗粒和Bloom已修改；最新toe精确编译但未重渲染。首轮五项包含额外日光，不含真正夕阳；候选动态和手机性能待完成。编辑器有未保存场景参数，必须读取PROJECT_STATUS及docs/evidence/release-candidate-20261105/README.md，不得将磁盘或首轮结果当最终状态。
+
 ## 当前实现快照
 
-同步任务：2026-11-05-render-chain-diagnostic · 2026-11-05（Asia/Singapore）
+同步任务：2026-11-05-warm-dark-candidate-interrupted · 2026-11-05（Asia/Singapore）
 
-实现版本：C1 / 渲染链路诊断快照（无画质升级）。活动诊断根E:/XiangsuProjects/1998-Summer-RenderDiag-20261105/RenderDiag-Test，codex/render-chain-diagnostic；保存干净，正常参数、freezeTime=true、探针boost/report=false。原C1 200文件不变。此快照保留；最新用户授权将在新的独立候选副本继续开发。
+实现版本：暖暗胶片候选开发中（非最终版，未验收）。当前根E:/XiangsuProjects/1998-Summer-ReleaseCandidate-20261105/Summer-Test，codex/warm-dark-release-candidate；基于9252fac诊断快照独立另存。当前is_saved=true/is_changed=true/scene_dirty=true，内存候选参数未原生保存；桌面Esc后停止输入。GitHub候选同步尚未执行。
 
 执行顺序：
 
-- 模板Filter关闭、旧前景隐藏；启用链路没有原创LUT。
-- 原输入→近似sRGB解码→Halation→曝光→C1明暗/颜色和色域压缩→sRGB编码/钳位。
-- 像塑原生Bloom→C1颗粒→输出；本保存基线freezeTime=true、公开_Clock=0，是静态对照状态。
+- 复用成像10001→原生Bloom10002→颗粒10003；成像含sRGB解码、局部Halation、曝光、明暗/颜色/肤色/色域、编码。
+- 不生成场景内容、不加装饰；各模块开关独立保留。
 
 参数事实：
 
-- 2026-11-05当前独立C1副本已实际重启回读：effectOn/colorOn/grainOn/bloomOn/halationOn均true；strength=1、colorStrength=1、exposure=.05档、grainStrength=.6、grainSize=1、bloomStrength=.22、halationStrength=.35、glowScale=1、diagnosticMode=0、freezeTime=true、profile=false。公开编辑态值，不是GPU getter。
-- 原磁盘.scene为色彩.8、颗粒.45、freezeTime=false；新副本保存1/.6/true。前两项为C1控制值；冻结为历史静态采集状态，脚本默认仍false，本轮未解除。
-- C1明暗：shadowLift=1.40、尺度.05，中灰.18，幂1.10，三次肩部，RGB limit=1.04/1.02/.98；肤色耦合/参考保护=.65/.55。均为工程参数，非Kodak拟合数据。
-- C1颗粒：三hash求和细噪声权重.72，低频value noise权重.28、尺度.52，30Hz虚拟颗粒时钟，彩噪.025，幅度系数.095；末端编码RGB叠加。
-- Halation：线性高亮smoothstep(.72,.96)，5×5权重，默认采样步长1像素/支持半径2，增益.50×.35，暖色比例[1,.16,.02]。
-- 两份原始C1可读文本材质位于Source/C1-AUSL，SHA-256与基线53d14da相同；Assets对应omtl经像塑原生保存变为TTEH二进制，不沿用原文本哈希宣称封装后精确编译已验证。FilmProbe.ts原字节未变。
-- 本诊断实际运行Bloom getter：enabled=true/intensity=.242/threshold=.88/softKnee=.15/diffuse=2.5/clamp=3/fastMode=true；GPU域未知。
-- 临时强化_ColorStrength=3、_Exposure=-.65，其余C1正常。静态每组重置+1400ms稳定，原生录制2秒，第25帧PNG；动态录3秒、时域跳过首10帧。保存时boost/report=false，freezeTime=true。
+- 候选代码默认strength1/color1/exposure-.32/grain.42/size.9/bloom.14/halo.45/glowScale1、freezeTime=false；当前内存静态测试freezeTime=true、探针report=true/boost=false，未保存。
+- Bloom请求intensity .154/threshold .72/softKnee .10/diffuse2.2/clamp3；GPU内部域未验证。
+- 颗粒24Hz、fine/低频.86/.14、chroma .018、系数.075；候选动态未录制。
+- 最新tone：t=.18*(x/.18)^1.08；t=mix(x*1.23,t,smoothstep(0,.045,x))；输出t/(1+.32*t)。首轮toe是t*(.88+.12*(1-exp(-t/.020)))，图仅对应首轮。

@@ -1,0 +1,8 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\n  \"executed\": 1,\n  \"failed\": 0,\n  \"skipped\": 0,\n  \"success\": true,\n  \"status\": \"success\",\n  \"results\": [\n    {\n      \"command_type\": \"get_material_compile_status\",\n      \"status\": \"success\",\n      \"result\": {\n        \"found\": true,\n        \"guid\": \"r6\",\n        \"state\": \"succeeded\",\n        \"error_message\": \"\",\n        \"source_hash\": \"9d0f897cdc271f274b17b9294d2496b3\",\n        \"attempt_id\": 3,\n        \"has_working_version\": true,\n        \"timed_out\": false\n      }\n    }\n  ],\n  \"_handoff\": {\n    \"revision\": 2,\n    \"mutation_revision\": 67\n  }\n}"
+    }
+  ]
+}

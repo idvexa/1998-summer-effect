@@ -1,6 +1,6 @@
 @component()
 export class FilmProbe extends APJS.BasicScriptComponent {
-  @header("V0.1 模块开关")
+  @header("暖暗胶片模块开关")
   @serializeProperty @tooltip("总开关；关闭后用于原画对照。")
   effectOn: boolean = true;
   @serializeProperty colorOn: boolean = true;
@@ -14,15 +14,15 @@ export class FilmProbe extends APJS.BasicScriptComponent {
   @serializeProperty @slider(0,1,0.05) @tooltip("负片启发式色彩响应强度；保护中性灰与肤色。")
   colorStrength: number = 1;
   @serializeProperty @slider(-1,1,0.05) @tooltip("曝光补偿，单位为档。")
-  exposure: number = 0.05;
+  exposure: number = -0.32;
   @serializeProperty @slider(0,1,0.05) @tooltip("末端动态颗粒强度。")
-  grainStrength: number = 0.6;
+  grainStrength: number = 0.42;
   @serializeProperty @slider(0.6,1.8,0.1) @tooltip("颗粒尺度，按当前输出像素计算。")
-  grainSize: number = 1;
+  grainSize: number = 0.9;
   @serializeProperty @slider(0,1,0.05) @tooltip("中性光学泛光；仅扩散明亮区域。")
-  bloomStrength: number = 0.22;
+  bloomStrength: number = 0.14;
   @serializeProperty @slider(0,1,0.05) @tooltip("高光外缘的暖色晕染强度。")
-  halationStrength: number = 0.35;
+  halationStrength: number = 0.45;
   @serializeProperty @slider(0.5,2,0.1) @tooltip("光晕尺度；同时调节窄晕染与宽泛光。")
   glowScale: number = 1;
 
@@ -70,9 +70,9 @@ export class FilmProbe extends APJS.BasicScriptComponent {
         const b = pp.bloom;
         b.enabled = this.bloomOn && master>0;
         b.intensity = 1.1*bloom*master;
-        b.threshold = 0.88;
-        b.softKnee = 0.15;
-        b.diffuse = this.clamp(2.5*scale,1,7);
+        b.threshold = 0.72;
+        b.softKnee = 0.10;
+        b.diffuse = this.clamp(2.2*scale,1,7);
         b.clamp = 3;
         b.color = new APJS.Color(1,1,1,1);
       }
@@ -80,7 +80,7 @@ export class FilmProbe extends APJS.BasicScriptComponent {
       p[4]=grain; p[5]=size; p[6]=bloom; p[7]=halo; p[8]=scale;
     }
     if (!this.freezeTime) this.elapsed += Math.max(0,dt);
-    if (master>0 && this.grainOn) this.grainMaterial.setFloat("_Clock",this.elapsed);
+    if (master>0 && this.grainOn) this.grainMaterial.setFloat("_Clock",this.freezeTime ? 0 : this.elapsed);
     if (this.profile) {
       this.perfSeconds += dt;
       this.perfFrames += 1;
@@ -93,4 +93,5 @@ export class FilmProbe extends APJS.BasicScriptComponent {
     }
   }
 }
+
 

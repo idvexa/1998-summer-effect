@@ -60,3 +60,10 @@ Kodak Portra 400研究保留为明暗、色彩、肤色与胶片成像的技术�
 本轮唯一活动诊断工程/记录根：`E:/XiangsuProjects/1998-Summer-RenderDiag-20261105/RenderDiag-Test`，分支`codex/render-chain-diagnostic`。它从`d7bea3572ae5c1572de8b3f1736d5387dd842383`的C1-Saved-Test建立独立副本，没有复制Library。产品基线仍为只读保留的`E:/XiangsuProjects/1998-Summer-C1-State-20261105/C1-Saved-Test`，原C1及Visible-Test、V011/V02均不回写。
 
 本轮只做现有算法实际渲染诊断、临时输入强化及参考归档，不构成新产品版本或新画质候选。详见`docs/RENDER_CHAIN_DIAGNOSTIC_REPORT.md`。各模块最终贡献已证明；逐级GPU纹理依赖、颜色域、手机性能与新标准画质仍未确认。后续任务按docs/SYNC_WORKFLOW.md同步，不自动合并main、不开发V0.3、不发布。
+
+
+## 最新候选开发中断（2026-11-05）
+
+当前权威工作根为`E:/XiangsuProjects/1998-Summer-ReleaseCandidate-20261105/Summer-Test`，分支`codex/warm-dark-release-candidate`。用户新授权三个阶段连续开发，覆盖此前诊断后停止限制；保留C1和9252fac诊断快照。当前因桌面Esc中止而保留中断状态，非最终交付。
+
+当前最新源码在Assets/Materials文本omtl，Source/C1-AUSL仅为原C1存档。暗部/颜色/局部Halation/颗粒和Bloom已修改；最新toe精确编译但未重渲染。首轮五项包含额外日光，不含真正夕阳；候选动态和手机性能待完成。编辑器有未保存场景参数，必须读取PROJECT_STATUS及docs/evidence/release-candidate-20261105/README.md，不得将磁盘或首轮结果当最终状态。

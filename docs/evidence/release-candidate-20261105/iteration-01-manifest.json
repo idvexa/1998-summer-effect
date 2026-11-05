@@ -1,0 +1,165 @@
+{
+  "scope": "First iteration only; later toe revision compiled but NOT rendered. Not final acceptance.",
+  "colorStrength": 1,
+  "exposure": -0.32,
+  "grainStrength": 0.42,
+  "grainSize": 0.9,
+  "bloomStrength": 0.14,
+  "halo": 0.45,
+  "freezeTime": true,
+  "clock": 0,
+  "lossy_native_video": true,
+  "no_resize_crop_recolor_after_recording": true,
+  "files": [
+    {
+      "scene": "portrait",
+      "mode": "bypass",
+      "video": "docs/evidence/release-candidate-20261105/renders/portrait_bypass.mp4",
+      "png": "docs/evidence/release-candidate-20261105/renders/portrait_bypass.png",
+      "sha256": "1f8da6fb7e2df4e9a7236eb7883520e7b80994e85b1d6a240791aff3e81b40bb",
+      "video_sha256": "39183780dae87463b15402a7d36fca1441a1481fc94b770072d6769d09e834f3",
+      "size": [
+        720,
+        1280
+      ],
+      "decoded_frame_zero_based": 25,
+      "stream_fps_not_gpu": 30.0,
+      "encoded_frames": 58
+    },
+    {
+      "scene": "portrait",
+      "mode": "candidate",
+      "video": "docs/evidence/release-candidate-20261105/renders/portrait_candidate.mp4",
+      "png": "docs/evidence/release-candidate-20261105/renders/portrait_candidate.png",
+      "sha256": "5c047b3b8540783f650532e057abcb24d98c14d2cb7016a186078e72a3abb4f7",
+      "video_sha256": "7e4362e21a6ba92a5dfcacc7e1d1d7ee509147819e1796b63faa01edd73ea11a",
+      "size": [
+        720,
+        1280
+      ],
+      "decoded_frame_zero_based": 25,
+      "stream_fps_not_gpu": 30.0,
+      "encoded_frames": 58
+    },
+    {
+      "scene": "interior",
+      "mode": "bypass",
+      "video": "docs/evidence/release-candidate-20261105/renders/interior_bypass.mp4",
+      "png": "docs/evidence/release-candidate-20261105/renders/interior_bypass.png",
+      "sha256": "fe326a3b6cae98bae441348d5673b914add3195e99865b01b66b4a0f5cebaf7c",
+      "video_sha256": "15ea9309911cbf36baa8cb268381c10cf11117218a68a82a732ec983fbcb3cde",
+      "size": [
+        1080,
+        1920
+      ],
+      "decoded_frame_zero_based": 25,
+      "stream_fps_not_gpu": 30.0,
+      "encoded_frames": 58
+    },
+    {
+      "scene": "interior",
+      "mode": "candidate",
+      "video": "docs/evidence/release-candidate-20261105/renders/interior_candidate.mp4",
+      "png": "docs/evidence/release-candidate-20261105/renders/interior_candidate.png",
+      "sha256": "c63f9a73bd5685543bb86aa8930aeaac842a01eb8534fe9574d42a84b598a862",
+      "video_sha256": "31f6702613d4084c38a2b58a196803aa9ce64475136583ed039b6cf475b1a7a1",
+      "size": [
+        1080,
+        1920
+      ],
+      "decoded_frame_zero_based": 25,
+      "stream_fps_not_gpu": 30.0,
+      "encoded_frames": 58
+    },
+    {
+      "scene": "street",
+      "mode": "bypass",
+      "video": "docs/evidence/release-candidate-20261105/renders/street_bypass.mp4",
+      "png": "docs/evidence/release-candidate-20261105/renders/street_bypass.png",
+      "sha256": "5bd80a74fa5b971d2ae457dba41bff5a724195f80ab8730b2c821523f0755f58",
+      "video_sha256": "07a33cc06a3cce0dffc64bc0de94b012d094972b1f6cc5e6d53411355f4c1a86",
+      "size": [
+        720,
+        1280
+      ],
+      "decoded_frame_zero_based": 25,
+      "stream_fps_not_gpu": 30.0,
+      "encoded_frames": 59
+    },
+    {
+      "scene": "street",
+      "mode": "candidate",
+      "video": "docs/evidence/release-candidate-20261105/renders/street_candidate.mp4",
+      "png": "docs/evidence/release-candidate-20261105/renders/street_candidate.png",
+      "sha256": "953345eed576c57a5ab598d587d9283e6c87e4199a6781a502a258f1a9c81c98",
+      "video_sha256": "d58a6622eece51976f5d0001293eaf08781ae811803b474b9aa75937530b21b4",
+      "size": [
+        720,
+        1280
+      ],
+      "decoded_frame_zero_based": 25,
+      "stream_fps_not_gpu": 30.0,
+      "encoded_frames": 58
+    },
+    {
+      "scene": "night",
+      "mode": "bypass",
+      "video": "docs/evidence/release-candidate-20261105/renders/night_bypass.mp4",
+      "png": "docs/evidence/release-candidate-20261105/renders/night_bypass.png",
+      "sha256": "54e7b835c5e703e39de84f77c2c756bf76e0d394e7a0bf61c3f13fedf632fd50",
+      "video_sha256": "d6784c802c9b5f5f331ea7af0b3634dbd12566a9d4932bf1cd2c05184fd7b683",
+      "size": [
+        1152,
+        2048
+      ],
+      "decoded_frame_zero_based": 25,
+      "stream_fps_not_gpu": 30.0,
+      "encoded_frames": 58
+    },
+    {
+      "scene": "night",
+      "mode": "candidate",
+      "video": "docs/evidence/release-candidate-20261105/renders/night_candidate.mp4",
+      "png": "docs/evidence/release-candidate-20261105/renders/night_candidate.png",
+      "sha256": "7006042b5c0a04f322669a1858384a5060f01c7a1defc78e51ac7fa9a5c044c5",
+      "video_sha256": "1ded3e23b1a382d6238ba654db95eb1ed0725b346e44d4376b74fbdbd24d29c8",
+      "size": [
+        1152,
+        2048
+      ],
+      "decoded_frame_zero_based": 25,
+      "stream_fps_not_gpu": 30.0,
+      "encoded_frames": 58
+    },
+    {
+      "scene": "sunlight",
+      "mode": "bypass",
+      "video": "docs/evidence/release-candidate-20261105/renders/sunlight_bypass.mp4",
+      "png": "docs/evidence/release-candidate-20261105/renders/sunlight_bypass.png",
+      "sha256": "e2ab7e08b58b2fe5605d06efd81ef056fc29ece13a675ee9df9f80c32357da5e",
+      "video_sha256": "66e4722c591a6bcce6f6be3b3d9d2e61f35421b1af73be0cc272ca279661c612",
+      "size": [
+        1080,
+        1920
+      ],
+      "decoded_frame_zero_based": 25,
+      "stream_fps_not_gpu": 30.0,
+      "encoded_frames": 58
+    },
+    {
+      "scene": "sunlight",
+      "mode": "candidate",
+      "video": "docs/evidence/release-candidate-20261105/renders/sunlight_candidate.mp4",
+      "png": "docs/evidence/release-candidate-20261105/renders/sunlight_candidate.png",
+      "sha256": "6703762ba60676b0812e9912b6c8c1a368b86adca508131dae84bd9b4314211f",
+      "video_sha256": "f1dbff35d64d39ede792340c74f09c4d766c8b2471ccee089357fb455a1099d0",
+      "size": [
+        1080,
+        1920
+      ],
+      "decoded_frame_zero_based": 25,
+      "stream_fps_not_gpu": 30.0,
+      "encoded_frames": 58
+    }
+  ]
+}

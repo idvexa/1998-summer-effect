@@ -1,8 +1,18 @@
 # 《1998年的夏天》变更记录
 
-同步任务：2026-11-05-render-chain-diagnostic · 2026-11-05（Asia/Singapore）
+同步任务：2026-11-05-warm-dark-candidate-interrupted · 2026-11-05（Asia/Singapore）
 
 编译、运行、视觉观察和用户验收分开记录；历史回填不视为本轮重测。
+
+## 2026-11-05 · 2026-11-05-warm-dark-candidate-interrupted
+
+建立独立候选并复用C1链路，首轮人物/室内/路面/夜景/额外日光实际对照已输出；最后toe修订仅精确编译未重渲染。桌面Esc中止，未完成第三阶段和最终保存。
+
+版本：暖暗胶片候选开发中（非最终版，未验收）；未升级正式产品版本；未完成最终画质验收。
+
+- `Assets/Materials/1998胶片成像.omtl`：复用壳实现单调印相明暗曲线、亮度依赖色彩、肤色保护、13采样局部Halation；最后改善toe深阴影斜率；原因：按用户最终视觉目标连续优化；测试：首轮MD5 45d4d7cfaa937f171592c29313ef6fd1已实际渲染；当前9d0f897cdc271f274b17b9294d2496b3精确编译succeeded但未重测画面。
+- `Assets/Materials/1998胶片颗粒.omtl / Assets/Scripts/FilmProbe.ts`：细颗粒减幅/24Hz；更新默认值和Bloom参数；冻结时显式Clock0；原因：细腻动态颗粒与局部高光，复用现有控制；测试：颗粒编译succeeded；脚本compile_state=succeeded、OTSC exit0；候选动态视频待测。
+- `docs/evidence/release-candidate-20261105/ / 三核心记录`：保留真实首轮媒体、源码、精确编译和未保存状态；记录中断而非最终完成；原因：保护证据对应关系及原版本；测试：原C1 200文件哈希不变；首轮相同源旁路/效果输出保留，无AI生成成果。
 
 ## 2026-11-05 · 2026-11-05-render-chain-diagnostic
 

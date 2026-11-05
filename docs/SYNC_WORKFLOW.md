@@ -62,3 +62,10 @@
 6. 对比本地/远端分支SHA，必要时从远端读回关键文档、Shader和PNG核对哈希，提供仓库链接、分支和完整commit。ChatGPT读取能力由ChatGPT单独验收，不从本机API成功推断。
 
 新克隆的当前记录check和证据检查只依赖仓库内资料；不要求历史E盘路径存在。不配置云端CI或后台定时上传。完整审计ZIP保留E盘，仓库中保存收据。
+
+
+## 最新候选开发中断（2026-11-05）
+
+当前权威工作根为`E:/XiangsuProjects/1998-Summer-ReleaseCandidate-20261105/Summer-Test`，分支`codex/warm-dark-release-candidate`。用户新授权三个阶段连续开发，覆盖此前诊断后停止限制；保留C1和9252fac诊断快照。当前因桌面Esc中止而保留中断状态，非最终交付。
+
+当前最新源码在Assets/Materials文本omtl，Source/C1-AUSL仅为原C1存档。暗部/颜色/局部Halation/颗粒和Bloom已修改；最新toe精确编译但未重渲染。首轮五项包含额外日光，不含真正夕阳；候选动态和手机性能待完成。编辑器有未保存场景参数，必须读取PROJECT_STATUS及docs/evidence/release-candidate-20261105/README.md，不得将磁盘或首轮结果当最终状态。

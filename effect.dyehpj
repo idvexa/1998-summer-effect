@@ -1,6 +1,6 @@
 {
   "name": "未命名",
-  "lastModified": "Thu, 05 Nov 2026 06:23:01 GMT",
+  "lastModified": "Thu, 05 Nov 2026 06:39:40 GMT",
   "version": "9.7.6",
   "toolName": "Douyin AR",
   "renderNames": {
@@ -69,9 +69,9 @@
     "62": "Layer 62",
     "63": "Layer 63"
   },
-  "durationToCreate": 151352422,
-  "durationCreation": 71589592,
-  "durationBackground": 66352861,
+  "durationToCreate": 152351038,
+  "durationCreation": 72588208,
+  "durationBackground": 66819014,
   "effectHint": "",
   "templateID": "",
   "overwriteBuiltinGAN": 1,
@@ -88,7 +88,7 @@
   "projectID": "7e638477-ac9d-d77c-0fb0-f121e606ee11",
   "isNewCreatedProject": true,
   "preUpgradeVersion": "9.7.6",
-  "previewProjID": "efa76649-c4c7-b01f-3f56-32f0b6572f85",
+  "previewProjID": "40887304-6f5b-862a-1a0e-ccb7c3364f67",
   "templateName": "",
   "soundStartTime": 0,
   "soundEndTime": 0,

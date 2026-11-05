@@ -1,0 +1,272 @@
+[
+  {
+    "scene": "interior",
+    "select": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"video_name\": \"E:\\\\XiangsuProjects\\\\1998-Summer-QA-20261104\\\\Outputs\\\\Inputs\\\\4.png\",\n  \"tracking_type\": null,\n  \"source_type\": \"local_media\",\n  \"internal_type\": \"preview_localmedia\",\n  \"resource_url\": \"E:\\\\XiangsuProjects\\\\1998-Summer-QA-20261104\\\\Outputs\\\\Inputs\\\\4.png\",\n  \"has_local_file\": true,\n  \"selection_index\": 89,\n  \"is_current\": true,\n  \"input_stream\": \"Video\",\n  \"matched_by\": \"resource_url\",\n  \"unchanged\": true,\n  \"preview_reloaded\": false\n}"
+        }
+      ]
+    }
+  },
+  {
+    "scene": "interior",
+    "mode": "bypass",
+    "params": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"executed\": 5,\n  \"failed\": 0,\n  \"skipped\": 0,\n  \"success\": true,\n  \"status\": \"success\",\n  \"results\": [\n    {\n      \"command_type\": \"set_component\",\n      \"status\": \"success\",\n      \"result\": {\n        \"componentType\": \"PostProcess\",\n        \"guid\": \"c11\",\n        \"changes\": [\n          {\n            \"property\": \"enabled\",\n            \"oldValue\": true,\n            \"newValue\": false\n          }\n        ]\n      }\n    },\n    {\n      \"command_type\": \"set_component\",\n      \"status\": \"success\",\n      \"result\": {\n        \"componentType\": \"PostProcess\",\n        \"guid\": \"c15\",\n        \"changes\": [\n          {\n            \"property\": \"enabled\",\n            \"oldValue\": true,\n            \"newValue\": false\n          }\n        ]\n      }\n    },\n    {\n      \"command_type\": \"set_component\",\n      \"status\": \"success\",\n      \"result\": {\n        \"componentType\": \"PostProcess\",\n        \"guid\": \"c18\",\n        \"changes\": [\n          {\n            \"property\": \"enabled\",\n            \"oldValue\": true,\n            \"newValue\": false\n          }\n        ]\n      }\n    },\n    {\n      \"command_type\": \"set_component\",\n      \"status\": \"success\",\n      \"result\": {\n        \"componentType\": \"UserComponentEditor\",\n        \"guid\": \"c12\",\n        \"changes\": [\n          {\n            \"property\": \"freezeTime\",\n            \"oldValue\": false,\n            \"newValue\": true\n          }\n        ]\n      }\n    },\n    {\n      \"command_type\": \"set_component\",\n      \"status\": \"success\",\n      \"result\": {\n        \"componentType\": \"UserComponentEditor\",\n        \"guid\": \"c19\",\n        \"changes\": [\n          {\n            \"property\": \"report\",\n            \"oldValue\": false,\n            \"newValue\": true\n          },\n          {\n            \"property\": \"boost\",\n            \"oldValue\": false,\n            \"newValue\": false\n          }\n        ]\n      }\n    }\n  ],\n  \"_handoff\": {\n    \"revision\": 2,\n    \"mutation_revision\": 47\n  }\n}"
+        }
+      ]
+    },
+    "record": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"executed\": 3,\n  \"failed\": 0,\n  \"skipped\": 0,\n  \"success\": true,\n  \"status\": \"success\",\n  \"results\": [\n    {\n      \"command_type\": \"reset_preview\",\n      \"status\": \"success\",\n      \"result\": {\n        \"success\": true\n      }\n    },\n    {\n      \"command_type\": \"wait\",\n      \"status\": \"success\",\n      \"result\": {\n        \"success\": true,\n        \"waited_ms\": 1400\n      }\n    },\n    {\n      \"command_type\": \"record_preview_video_mp4\",\n      \"status\": \"success\",\n      \"result\": {\n        \"success\": true,\n        \"path\": \"E:/XiangsuProjects/1998-Summer-ReleaseCandidate-20261105/Summer-Test/docs/evidence/release-candidate-20261105/renders/interior_bypass.mp4\",\n        \"duration_ms\": 2000,\n        \"total_elapsed_ms\": 2054,\n        \"mime_type\": \"video/mp4\"\n      }\n    }\n  ],\n  \"_handoff\": {\n    \"revision\": 2,\n    \"mutation_revision\": 48\n  }\n}"
+        }
+      ]
+    }
+  },
+  {
+    "scene": "interior",
+    "mode": "candidate",
+    "params": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"executed\": 5,\n  \"failed\": 0,\n  \"skipped\": 0,\n  \"success\": true,\n  \"status\": \"success\",\n  \"results\": [\n    {\n      \"command_type\": \"set_component\",\n      \"status\": \"success\",\n      \"result\": {\n        \"componentType\": \"PostProcess\",\n        \"guid\": \"c11\",\n        \"changes\": [\n          {\n            \"property\": \"enabled\",\n            \"oldValue\": false,\n            \"newValue\": true\n          }\n        ]\n      }\n    },\n    {\n      \"command_type\": \"set_component\",\n      \"status\": \"success\",\n      \"result\": {\n        \"componentType\": \"PostProcess\",\n        \"guid\": \"c15\",\n        \"changes\": [\n          {\n            \"property\": \"enabled\",\n            \"oldValue\": false,\n            \"newValue\": true\n          }\n        ]\n      }\n    },\n    {\n      \"command_type\": \"set_component\",\n      \"status\": \"success\",\n      \"result\": {\n        \"componentType\": \"PostProcess\",\n        \"guid\": \"c18\",\n        \"changes\": [\n          {\n            \"property\": \"enabled\",\n            \"oldValue\": false,\n            \"newValue\": true\n          }\n        ]\n      }\n    },\n    {\n      \"command_type\": \"set_component\",\n      \"status\": \"success\",\n      \"result\": {\n        \"componentType\": \"UserComponentEditor\",\n        \"guid\": \"c12\",\n        \"changes\": [\n          {\n            \"property\": \"freezeTime\",\n            \"oldValue\": true,\n            \"newValue\": true\n          }\n        ]\n      }\n    },\n    {\n      \"command_type\": \"set_component\",\n      \"status\": \"success\",\n      \"result\": {\n        \"componentType\": \"UserComponentEditor\",\n        \"guid\": \"c19\",\n        \"changes\": [\n          {\n            \"property\": \"report\",\n            \"oldValue\": true,\n            \"newValue\": true\n          },\n          {\n            \"property\": \"boost\",\n            \"oldValue\": false,\n            \"newValue\": false\n          }\n        ]\n      }\n    }\n  ],\n  \"_handoff\": {\n    \"revision\": 2,\n    \"mutation_revision\": 49\n  }\n}"
+        }
+      ]
+    },
+    "record": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"executed\": 3,\n  \"failed\": 0,\n  \"skipped\": 0,\n  \"success\": true,\n  \"status\": \"success\",\n  \"results\": [\n    {\n      \"command_type\": \"reset_preview\",\n      \"status\": \"success\",\n      \"result\": {\n        \"success\": true\n      }\n    },\n    {\n      \"command_type\": \"wait\",\n      \"status\": \"success\",\n      \"result\": {\n        \"success\": true,\n        \"waited_ms\": 1400\n      }\n    },\n    {\n      \"command_type\": \"record_preview_video_mp4\",\n      \"status\": \"success\",\n      \"result\": {\n        \"success\": true,\n        \"path\": \"E:/XiangsuProjects/1998-Summer-ReleaseCandidate-20261105/Summer-Test/docs/evidence/release-candidate-20261105/renders/interior_candidate.mp4\",\n        \"duration_ms\": 2000,\n        \"total_elapsed_ms\": 2035,\n        \"mime_type\": \"video/mp4\"\n      }\n    }\n  ],\n  \"_handoff\": {\n    \"revision\": 2,\n    \"mutation_revision\": 50\n  }\n}"
+        }
+      ]
+    }
+  },
+  {
+    "scene": "portrait",
+    "select": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"video_name\": \"E:\\\\XiangsuProjects\\\\1998-Summer-QA-20261104\\\\Outputs\\\\Inputs\\\\1.png\",\n  \"tracking_type\": null,\n  \"source_type\": \"local_media\",\n  \"internal_type\": \"preview_localmedia\",\n  \"resource_url\": \"E:\\\\XiangsuProjects\\\\1998-Summer-QA-20261104\\\\Outputs\\\\Inputs\\\\1.png\",\n  \"has_local_file\": true,\n  \"selection_index\": 86,\n  \"is_current\": true,\n  \"input_stream\": \"Video\",\n  \"matched_by\": \"resource_url\",\n  \"unchanged\": false,\n  \"preview_reloaded\": true\n}"
+        }
+      ]
+    }
+  },
+  {
+    "scene": "portrait",
+    "mode": "bypass",
+    "params": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"executed\": 5,\n  \"failed\": 0,\n  \"skipped\": 0,\n  \"success\": true,\n  \"status\": \"success\",\n  \"results\": [\n    {\n      \"command_type\": \"set_component\",\n      \"status\": \"success\",\n      \"result\": {\n        \"componentType\": \"PostProcess\",\n        \"guid\": \"c11\",\n        \"changes\": [\n          {\n            \"property\": \"enabled\",\n            \"oldValue\": true,\n            \"newValue\": false\n          }\n        ]\n      }\n    },\n    {\n      \"command_type\": \"set_component\",\n      \"status\": \"success\",\n      \"result\": {\n        \"componentType\": \"PostProcess\",\n        \"guid\": \"c15\",\n        \"changes\": [\n          {\n            \"property\": \"enabled\",\n            \"oldValue\": true,\n            \"newValue\": false\n          }\n        ]\n      }\n    },\n    {\n      \"command_type\": \"set_component\",\n      \"status\": \"success\",\n      \"result\": {\n        \"componentType\": \"PostProcess\",\n        \"guid\": \"c18\",\n        \"changes\": [\n          {\n            \"property\": \"enabled\",\n            \"oldValue\": true,\n            \"newValue\": false\n          }\n        ]\n      }\n    },\n    {\n      \"command_type\": \"set_component\",\n      \"status\": \"success\",\n      \"result\": {\n        \"componentType\": \"UserComponentEditor\",\n        \"guid\": \"c12\",\n        \"changes\": [\n          {\n            \"property\": \"freezeTime\",\n            \"oldValue\": true,\n            \"newValue\": true\n          }\n        ]\n      }\n    },\n    {\n      \"command_type\": \"set_component\",\n      \"status\": \"success\",\n      \"result\": {\n        \"componentType\": \"UserComponentEditor\",\n        \"guid\": \"c19\",\n        \"changes\": [\n          {\n            \"property\": \"report\",\n            \"oldValue\": true,\n            \"newValue\": true\n          },\n          {\n            \"property\": \"boost\",\n            \"oldValue\": false,\n            \"newValue\": false\n          }\n        ]\n      }\n    }\n  ],\n  \"_handoff\": {\n    \"revision\": 2,\n    \"mutation_revision\": 51\n  }\n}"
+        }
+      ]
+    },
+    "record": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"executed\": 3,\n  \"failed\": 0,\n  \"skipped\": 0,\n  \"success\": true,\n  \"status\": \"success\",\n  \"results\": [\n    {\n      \"command_type\": \"reset_preview\",\n      \"status\": \"success\",\n      \"result\": {\n        \"success\": true\n      }\n    },\n    {\n      \"command_type\": \"wait\",\n      \"status\": \"success\",\n      \"result\": {\n        \"success\": true,\n        \"waited_ms\": 1400\n      }\n    },\n    {\n      \"command_type\": \"record_preview_video_mp4\",\n      \"status\": \"success\",\n      \"result\": {\n        \"success\": true,\n        \"path\": \"E:/XiangsuProjects/1998-Summer-ReleaseCandidate-20261105/Summer-Test/docs/evidence/release-candidate-20261105/renders/portrait_bypass.mp4\",\n        \"duration_ms\": 2000,\n        \"total_elapsed_ms\": 2034,\n        \"mime_type\": \"video/mp4\"\n      }\n    }\n  ],\n  \"_handoff\": {\n    \"revision\": 2,\n    \"mutation_revision\": 52\n  }\n}"
+        }
+      ]
+    }
+  },
+  {
+    "scene": "portrait",
+    "mode": "candidate",
+    "params": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"executed\": 5,\n  \"failed\": 0,\n  \"skipped\": 0,\n  \"success\": true,\n  \"status\": \"success\",\n  \"results\": [\n    {\n      \"command_type\": \"set_component\",\n      \"status\": \"success\",\n      \"result\": {\n        \"componentType\": \"PostProcess\",\n        \"guid\": \"c11\",\n        \"changes\": [\n          {\n            \"property\": \"enabled\",\n            \"oldValue\": false,\n            \"newValue\": true\n          }\n        ]\n      }\n    },\n    {\n      \"command_type\": \"set_component\",\n      \"status\": \"success\",\n      \"result\": {\n        \"componentType\": \"PostProcess\",\n        \"guid\": \"c15\",\n        \"changes\": [\n          {\n            \"property\": \"enabled\",\n            \"oldValue\": false,\n            \"newValue\": true\n          }\n        ]\n      }\n    },\n    {\n      \"command_type\": \"set_component\",\n      \"status\": \"success\",\n      \"result\": {\n        \"componentType\": \"PostProcess\",\n        \"guid\": \"c18\",\n        \"changes\": [\n          {\n            \"property\": \"enabled\",\n            \"oldValue\": false,\n            \"newValue\": true\n          }\n        ]\n      }\n    },\n    {\n      \"command_type\": \"set_component\",\n      \"status\": \"success\",\n      \"result\": {\n        \"componentType\": \"UserComponentEditor\",\n        \"guid\": \"c12\",\n        \"changes\": [\n          {\n            \"property\": \"freezeTime\",\n            \"oldValue\": true,\n            \"newValue\": true\n          }\n        ]\n      }\n    },\n    {\n      \"command_type\": \"set_component\",\n      \"status\": \"success\",\n      \"result\": {\n        \"componentType\": \"UserComponentEditor\",\n        \"guid\": \"c19\",\n        \"changes\": [\n          {\n            \"property\": \"report\",\n            \"oldValue\": true,\n            \"newValue\": true\n          },\n          {\n            \"property\": \"boost\",\n            \"oldValue\": false,\n            \"newValue\": false\n          }\n        ]\n      }\n    }\n  ],\n  \"_handoff\": {\n    \"revision\": 2,\n    \"mutation_revision\": 53\n  }\n}"
+        }
+      ]
+    },
+    "record": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"executed\": 3,\n  \"failed\": 0,\n  \"skipped\": 0,\n  \"success\": true,\n  \"status\": \"success\",\n  \"results\": [\n    {\n      \"command_type\": \"reset_preview\",\n      \"status\": \"success\",\n      \"result\": {\n        \"success\": true\n      }\n    },\n    {\n      \"command_type\": \"wait\",\n      \"status\": \"success\",\n      \"result\": {\n        \"success\": true,\n        \"waited_ms\": 1400\n      }\n    },\n    {\n      \"command_type\": \"record_preview_video_mp4\",\n      \"status\": \"success\",\n      \"result\": {\n        \"success\": true,\n        \"path\": \"E:/XiangsuProjects/1998-Summer-ReleaseCandidate-20261105/Summer-Test/docs/evidence/release-candidate-20261105/renders/portrait_candidate.mp4\",\n        \"duration_ms\": 2000,\n        \"total_elapsed_ms\": 2031,\n        \"mime_type\": \"video/mp4\"\n      }\n    }\n  ],\n  \"_handoff\": {\n    \"revision\": 2,\n    \"mutation_revision\": 54\n  }\n}"
+        }
+      ]
+    }
+  },
+  {
+    "scene": "street",
+    "mode": "bypass",
+    "select": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"video_name\": \"E:\\\\XiangsuProjects\\\\1998-Summer-QA-20261104\\\\Outputs\\\\Inputs\\\\3.png\",\n  \"tracking_type\": null,\n  \"source_type\": \"local_media\",\n  \"internal_type\": \"preview_localmedia\",\n  \"resource_url\": \"E:\\\\XiangsuProjects\\\\1998-Summer-QA-20261104\\\\Outputs\\\\Inputs\\\\3.png\",\n  \"has_local_file\": true,\n  \"selection_index\": 88,\n  \"is_current\": true,\n  \"input_stream\": \"Video\",\n  \"matched_by\": \"resource_url\",\n  \"unchanged\": false,\n  \"preview_reloaded\": true\n}"
+        }
+      ]
+    },
+    "params": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"executed\": 3,\n  \"failed\": 0,\n  \"skipped\": 0,\n  \"success\": true,\n  \"status\": \"success\",\n  \"results\": [\n    {\n      \"command_type\": \"set_component\",\n      \"status\": \"success\",\n      \"result\": {\n        \"componentType\": \"PostProcess\",\n        \"guid\": \"c11\",\n        \"changes\": [\n          {\n            \"property\": \"enabled\",\n            \"oldValue\": true,\n            \"newValue\": false\n          }\n        ]\n      }\n    },\n    {\n      \"command_type\": \"set_component\",\n      \"status\": \"success\",\n      \"result\": {\n        \"componentType\": \"PostProcess\",\n        \"guid\": \"c15\",\n        \"changes\": [\n          {\n            \"property\": \"enabled\",\n            \"oldValue\": true,\n            \"newValue\": false\n          }\n        ]\n      }\n    },\n    {\n      \"command_type\": \"set_component\",\n      \"status\": \"success\",\n      \"result\": {\n        \"componentType\": \"PostProcess\",\n        \"guid\": \"c18\",\n        \"changes\": [\n          {\n            \"property\": \"enabled\",\n            \"oldValue\": true,\n            \"newValue\": false\n          }\n        ]\n      }\n    }\n  ],\n  \"_handoff\": {\n    \"revision\": 2,\n    \"mutation_revision\": 55\n  }\n}"
+        }
+      ]
+    },
+    "record": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"executed\": 3,\n  \"failed\": 0,\n  \"skipped\": 0,\n  \"success\": true,\n  \"status\": \"success\",\n  \"results\": [\n    {\n      \"command_type\": \"reset_preview\",\n      \"status\": \"success\",\n      \"result\": {\n        \"success\": true\n      }\n    },\n    {\n      \"command_type\": \"wait\",\n      \"status\": \"success\",\n      \"result\": {\n        \"success\": true,\n        \"waited_ms\": 1400\n      }\n    },\n    {\n      \"command_type\": \"record_preview_video_mp4\",\n      \"status\": \"success\",\n      \"result\": {\n        \"success\": true,\n        \"path\": \"E:/XiangsuProjects/1998-Summer-ReleaseCandidate-20261105/Summer-Test/docs/evidence/release-candidate-20261105/renders/street_bypass.mp4\",\n        \"duration_ms\": 2000,\n        \"total_elapsed_ms\": 2047,\n        \"mime_type\": \"video/mp4\"\n      }\n    }\n  ],\n  \"_handoff\": {\n    \"revision\": 2,\n    \"mutation_revision\": 56\n  }\n}"
+        }
+      ]
+    }
+  },
+  {
+    "scene": "street",
+    "mode": "candidate",
+    "select": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"video_name\": \"E:\\\\XiangsuProjects\\\\1998-Summer-QA-20261104\\\\Outputs\\\\Inputs\\\\3.png\",\n  \"tracking_type\": null,\n  \"source_type\": \"local_media\",\n  \"internal_type\": \"preview_localmedia\",\n  \"resource_url\": \"E:\\\\XiangsuProjects\\\\1998-Summer-QA-20261104\\\\Outputs\\\\Inputs\\\\3.png\",\n  \"has_local_file\": true,\n  \"selection_index\": 88,\n  \"is_current\": true,\n  \"input_stream\": \"Video\",\n  \"matched_by\": \"resource_url\",\n  \"unchanged\": false,\n  \"preview_reloaded\": true\n}"
+        }
+      ]
+    },
+    "params": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"executed\": 3,\n  \"failed\": 0,\n  \"skipped\": 0,\n  \"success\": true,\n  \"status\": \"success\",\n  \"results\": [\n    {\n      \"command_type\": \"set_component\",\n      \"status\": \"success\",\n      \"result\": {\n        \"componentType\": \"PostProcess\",\n        \"guid\": \"c11\",\n        \"changes\": [\n          {\n            \"property\": \"enabled\",\n            \"oldValue\": false,\n            \"newValue\": true\n          }\n        ]\n      }\n    },\n    {\n      \"command_type\": \"set_component\",\n      \"status\": \"success\",\n      \"result\": {\n        \"componentType\": \"PostProcess\",\n        \"guid\": \"c15\",\n        \"changes\": [\n          {\n            \"property\": \"enabled\",\n            \"oldValue\": false,\n            \"newValue\": true\n          }\n        ]\n      }\n    },\n    {\n      \"command_type\": \"set_component\",\n      \"status\": \"success\",\n      \"result\": {\n        \"componentType\": \"PostProcess\",\n        \"guid\": \"c18\",\n        \"changes\": [\n          {\n            \"property\": \"enabled\",\n            \"oldValue\": false,\n            \"newValue\": true\n          }\n        ]\n      }\n    }\n  ],\n  \"_handoff\": {\n    \"revision\": 2,\n    \"mutation_revision\": 57\n  }\n}"
+        }
+      ]
+    },
+    "record": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"executed\": 3,\n  \"failed\": 0,\n  \"skipped\": 0,\n  \"success\": true,\n  \"status\": \"success\",\n  \"results\": [\n    {\n      \"command_type\": \"reset_preview\",\n      \"status\": \"success\",\n      \"result\": {\n        \"success\": true\n      }\n    },\n    {\n      \"command_type\": \"wait\",\n      \"status\": \"success\",\n      \"result\": {\n        \"success\": true,\n        \"waited_ms\": 1400\n      }\n    },\n    {\n      \"command_type\": \"record_preview_video_mp4\",\n      \"status\": \"success\",\n      \"result\": {\n        \"success\": true,\n        \"path\": \"E:/XiangsuProjects/1998-Summer-ReleaseCandidate-20261105/Summer-Test/docs/evidence/release-candidate-20261105/renders/street_candidate.mp4\",\n        \"duration_ms\": 2000,\n        \"total_elapsed_ms\": 2034,\n        \"mime_type\": \"video/mp4\"\n      }\n    }\n  ],\n  \"_handoff\": {\n    \"revision\": 2,\n    \"mutation_revision\": 58\n  }\n}"
+        }
+      ]
+    }
+  },
+  {
+    "scene": "night",
+    "mode": "bypass",
+    "select": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"video_name\": \"E:\\\\XiangsuProjects\\\\1998-Summer-QA-20261104\\\\Outputs\\\\Inputs\\\\night-original.jpg\",\n  \"tracking_type\": null,\n  \"source_type\": \"local_media\",\n  \"internal_type\": \"preview_localmedia\",\n  \"resource_url\": \"C:\\\\Users\\\\32440\\\\AppData\\\\Local\\\\DouyinAR\\\\Shared\\\\Resources\\\\CustomMedias\\\\b7a41ce6-a4b3-182f-132e-cdf0951d2a55.jpg\",\n  \"has_local_file\": true,\n  \"selection_index\": 90,\n  \"is_current\": true,\n  \"input_stream\": \"Video\",\n  \"matched_by\": \"resource_url\",\n  \"unchanged\": false,\n  \"preview_reloaded\": true\n}"
+        }
+      ]
+    },
+    "params": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"executed\": 3,\n  \"failed\": 0,\n  \"skipped\": 0,\n  \"success\": true,\n  \"status\": \"success\",\n  \"results\": [\n    {\n      \"command_type\": \"set_component\",\n      \"status\": \"success\",\n      \"result\": {\n        \"componentType\": \"PostProcess\",\n        \"guid\": \"c11\",\n        \"changes\": [\n          {\n            \"property\": \"enabled\",\n            \"oldValue\": true,\n            \"newValue\": false\n          }\n        ]\n      }\n    },\n    {\n      \"command_type\": \"set_component\",\n      \"status\": \"success\",\n      \"result\": {\n        \"componentType\": \"PostProcess\",\n        \"guid\": \"c15\",\n        \"changes\": [\n          {\n            \"property\": \"enabled\",\n            \"oldValue\": true,\n            \"newValue\": false\n          }\n        ]\n      }\n    },\n    {\n      \"command_type\": \"set_component\",\n      \"status\": \"success\",\n      \"result\": {\n        \"componentType\": \"PostProcess\",\n        \"guid\": \"c18\",\n        \"changes\": [\n          {\n            \"property\": \"enabled\",\n            \"oldValue\": true,\n            \"newValue\": false\n          }\n        ]\n      }\n    }\n  ],\n  \"_handoff\": {\n    \"revision\": 2,\n    \"mutation_revision\": 59\n  }\n}"
+        }
+      ]
+    },
+    "record": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"executed\": 3,\n  \"failed\": 0,\n  \"skipped\": 0,\n  \"success\": true,\n  \"status\": \"success\",\n  \"results\": [\n    {\n      \"command_type\": \"reset_preview\",\n      \"status\": \"success\",\n      \"result\": {\n        \"success\": true\n      }\n    },\n    {\n      \"command_type\": \"wait\",\n      \"status\": \"success\",\n      \"result\": {\n        \"success\": true,\n        \"waited_ms\": 1400\n      }\n    },\n    {\n      \"command_type\": \"record_preview_video_mp4\",\n      \"status\": \"success\",\n      \"result\": {\n        \"success\": true,\n        \"path\": \"E:/XiangsuProjects/1998-Summer-ReleaseCandidate-20261105/Summer-Test/docs/evidence/release-candidate-20261105/renders/night_bypass.mp4\",\n        \"duration_ms\": 2000,\n        \"total_elapsed_ms\": 2034,\n        \"mime_type\": \"video/mp4\"\n      }\n    }\n  ],\n  \"_handoff\": {\n    \"revision\": 2,\n    \"mutation_revision\": 60\n  }\n}"
+        }
+      ]
+    }
+  },
+  {
+    "scene": "night",
+    "mode": "candidate",
+    "select": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"video_name\": \"E:\\\\XiangsuProjects\\\\1998-Summer-QA-20261104\\\\Outputs\\\\Inputs\\\\night-original.jpg\",\n  \"tracking_type\": null,\n  \"source_type\": \"local_media\",\n  \"internal_type\": \"preview_localmedia\",\n  \"resource_url\": \"C:\\\\Users\\\\32440\\\\AppData\\\\Local\\\\DouyinAR\\\\Shared\\\\Resources\\\\CustomMedias\\\\b7a41ce6-a4b3-182f-132e-cdf0951d2a55.jpg\",\n  \"has_local_file\": true,\n  \"selection_index\": 90,\n  \"is_current\": true,\n  \"input_stream\": \"Video\",\n  \"matched_by\": \"resource_url\",\n  \"unchanged\": false,\n  \"preview_reloaded\": true\n}"
+        }
+      ]
+    },
+    "params": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"executed\": 3,\n  \"failed\": 0,\n  \"skipped\": 0,\n  \"success\": true,\n  \"status\": \"success\",\n  \"results\": [\n    {\n      \"command_type\": \"set_component\",\n      \"status\": \"success\",\n      \"result\": {\n        \"componentType\": \"PostProcess\",\n        \"guid\": \"c11\",\n        \"changes\": [\n          {\n            \"property\": \"enabled\",\n            \"oldValue\": false,\n            \"newValue\": true\n          }\n        ]\n      }\n    },\n    {\n      \"command_type\": \"set_component\",\n      \"status\": \"success\",\n      \"result\": {\n        \"componentType\": \"PostProcess\",\n        \"guid\": \"c15\",\n        \"changes\": [\n          {\n            \"property\": \"enabled\",\n            \"oldValue\": false,\n            \"newValue\": true\n          }\n        ]\n      }\n    },\n    {\n      \"command_type\": \"set_component\",\n      \"status\": \"success\",\n      \"result\": {\n        \"componentType\": \"PostProcess\",\n        \"guid\": \"c18\",\n        \"changes\": [\n          {\n            \"property\": \"enabled\",\n            \"oldValue\": false,\n            \"newValue\": true\n          }\n        ]\n      }\n    }\n  ],\n  \"_handoff\": {\n    \"revision\": 2,\n    \"mutation_revision\": 61\n  }\n}"
+        }
+      ]
+    },
+    "record": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"executed\": 3,\n  \"failed\": 0,\n  \"skipped\": 0,\n  \"success\": true,\n  \"status\": \"success\",\n  \"results\": [\n    {\n      \"command_type\": \"reset_preview\",\n      \"status\": \"success\",\n      \"result\": {\n        \"success\": true\n      }\n    },\n    {\n      \"command_type\": \"wait\",\n      \"status\": \"success\",\n      \"result\": {\n        \"success\": true,\n        \"waited_ms\": 1400\n      }\n    },\n    {\n      \"command_type\": \"record_preview_video_mp4\",\n      \"status\": \"success\",\n      \"result\": {\n        \"success\": true,\n        \"path\": \"E:/XiangsuProjects/1998-Summer-ReleaseCandidate-20261105/Summer-Test/docs/evidence/release-candidate-20261105/renders/night_candidate.mp4\",\n        \"duration_ms\": 2000,\n        \"total_elapsed_ms\": 2043,\n        \"mime_type\": \"video/mp4\"\n      }\n    }\n  ],\n  \"_handoff\": {\n    \"revision\": 2,\n    \"mutation_revision\": 62\n  }\n}"
+        }
+      ]
+    }
+  },
+  {
+    "scene": "sunlight",
+    "mode": "bypass",
+    "select": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"video_name\": \"E:\\\\XiangsuProjects\\\\1998-Summer-QA-20261104\\\\Outputs\\\\Inputs\\\\2.png\",\n  \"tracking_type\": null,\n  \"source_type\": \"local_media\",\n  \"internal_type\": \"preview_localmedia\",\n  \"resource_url\": \"E:\\\\XiangsuProjects\\\\1998-Summer-QA-20261104\\\\Outputs\\\\Inputs\\\\2.png\",\n  \"has_local_file\": true,\n  \"selection_index\": 87,\n  \"is_current\": true,\n  \"input_stream\": \"Video\",\n  \"matched_by\": \"resource_url\",\n  \"unchanged\": false,\n  \"preview_reloaded\": true\n}"
+        }
+      ]
+    },
+    "params": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"executed\": 3,\n  \"failed\": 0,\n  \"skipped\": 0,\n  \"success\": true,\n  \"status\": \"success\",\n  \"results\": [\n    {\n      \"command_type\": \"set_component\",\n      \"status\": \"success\",\n      \"result\": {\n        \"componentType\": \"PostProcess\",\n        \"guid\": \"c11\",\n        \"changes\": [\n          {\n            \"property\": \"enabled\",\n            \"oldValue\": true,\n            \"newValue\": false\n          }\n        ]\n      }\n    },\n    {\n      \"command_type\": \"set_component\",\n      \"status\": \"success\",\n      \"result\": {\n        \"componentType\": \"PostProcess\",\n        \"guid\": \"c15\",\n        \"changes\": [\n          {\n            \"property\": \"enabled\",\n            \"oldValue\": true,\n            \"newValue\": false\n          }\n        ]\n      }\n    },\n    {\n      \"command_type\": \"set_component\",\n      \"status\": \"success\",\n      \"result\": {\n        \"componentType\": \"PostProcess\",\n        \"guid\": \"c18\",\n        \"changes\": [\n          {\n            \"property\": \"enabled\",\n            \"oldValue\": true,\n            \"newValue\": false\n          }\n        ]\n      }\n    }\n  ],\n  \"_handoff\": {\n    \"revision\": 2,\n    \"mutation_revision\": 63\n  }\n}"
+        }
+      ]
+    },
+    "record": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"executed\": 3,\n  \"failed\": 0,\n  \"skipped\": 0,\n  \"success\": true,\n  \"status\": \"success\",\n  \"results\": [\n    {\n      \"command_type\": \"reset_preview\",\n      \"status\": \"success\",\n      \"result\": {\n        \"success\": true\n      }\n    },\n    {\n      \"command_type\": \"wait\",\n      \"status\": \"success\",\n      \"result\": {\n        \"success\": true,\n        \"waited_ms\": 1400\n      }\n    },\n    {\n      \"command_type\": \"record_preview_video_mp4\",\n      \"status\": \"success\",\n      \"result\": {\n        \"success\": true,\n        \"path\": \"E:/XiangsuProjects/1998-Summer-ReleaseCandidate-20261105/Summer-Test/docs/evidence/release-candidate-20261105/renders/sunlight_bypass.mp4\",\n        \"duration_ms\": 2000,\n        \"total_elapsed_ms\": 2037,\n        \"mime_type\": \"video/mp4\"\n      }\n    }\n  ],\n  \"_handoff\": {\n    \"revision\": 2,\n    \"mutation_revision\": 64\n  }\n}"
+        }
+      ]
+    }
+  },
+  {
+    "scene": "sunlight",
+    "mode": "candidate",
+    "select": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"video_name\": \"E:\\\\XiangsuProjects\\\\1998-Summer-QA-20261104\\\\Outputs\\\\Inputs\\\\2.png\",\n  \"tracking_type\": null,\n  \"source_type\": \"local_media\",\n  \"internal_type\": \"preview_localmedia\",\n  \"resource_url\": \"E:\\\\XiangsuProjects\\\\1998-Summer-QA-20261104\\\\Outputs\\\\Inputs\\\\2.png\",\n  \"has_local_file\": true,\n  \"selection_index\": 87,\n  \"is_current\": true,\n  \"input_stream\": \"Video\",\n  \"matched_by\": \"resource_url\",\n  \"unchanged\": false,\n  \"preview_reloaded\": true\n}"
+        }
+      ]
+    },
+    "params": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"executed\": 3,\n  \"failed\": 0,\n  \"skipped\": 0,\n  \"success\": true,\n  \"status\": \"success\",\n  \"results\": [\n    {\n      \"command_type\": \"set_component\",\n      \"status\": \"success\",\n      \"result\": {\n        \"componentType\": \"PostProcess\",\n        \"guid\": \"c11\",\n        \"changes\": [\n          {\n            \"property\": \"enabled\",\n            \"oldValue\": false,\n            \"newValue\": true\n          }\n        ]\n      }\n    },\n    {\n      \"command_type\": \"set_component\",\n      \"status\": \"success\",\n      \"result\": {\n        \"componentType\": \"PostProcess\",\n        \"guid\": \"c15\",\n        \"changes\": [\n          {\n            \"property\": \"enabled\",\n            \"oldValue\": false,\n            \"newValue\": true\n          }\n        ]\n      }\n    },\n    {\n      \"command_type\": \"set_component\",\n      \"status\": \"success\",\n      \"result\": {\n        \"componentType\": \"PostProcess\",\n        \"guid\": \"c18\",\n        \"changes\": [\n          {\n            \"property\": \"enabled\",\n            \"oldValue\": false,\n            \"newValue\": true\n          }\n        ]\n      }\n    }\n  ],\n  \"_handoff\": {\n    \"revision\": 2,\n    \"mutation_revision\": 65\n  }\n}"
+        }
+      ]
+    },
+    "record": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"executed\": 3,\n  \"failed\": 0,\n  \"skipped\": 0,\n  \"success\": true,\n  \"status\": \"success\",\n  \"results\": [\n    {\n      \"command_type\": \"reset_preview\",\n      \"status\": \"success\",\n      \"result\": {\n        \"success\": true\n      }\n    },\n    {\n      \"command_type\": \"wait\",\n      \"status\": \"success\",\n      \"result\": {\n        \"success\": true,\n        \"waited_ms\": 1400\n      }\n    },\n    {\n      \"command_type\": \"record_preview_video_mp4\",\n      \"status\": \"success\",\n      \"result\": {\n        \"success\": true,\n        \"path\": \"E:/XiangsuProjects/1998-Summer-ReleaseCandidate-20261105/Summer-Test/docs/evidence/release-candidate-20261105/renders/sunlight_candidate.mp4\",\n        \"duration_ms\": 2000,\n        \"total_elapsed_ms\": 2034,\n        \"mime_type\": \"video/mp4\"\n      }\n    }\n  ],\n  \"_handoff\": {\n    \"revision\": 2,\n    \"mutation_revision\": 66\n  }\n}"
+        }
+      ]
+    }
+  }
+]

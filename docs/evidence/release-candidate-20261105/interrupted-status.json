@@ -1,0 +1,8 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\n  \"has_active_project\": true,\n  \"path\": \"E:/XiangsuProjects/1998-Summer-ReleaseCandidate-20261105/Summer-Test\",\n  \"name\": \"未命名\",\n  \"project_id\": \"7e638477-ac9d-d77c-0fb0-f121e606ee11\",\n  \"project_status\": \"Ready\",\n  \"is_saved\": true,\n  \"is_changed\": true,\n  \"scene_dirty\": true,\n  \"edit_mode\": \"ShootingEffect\"\n}"
+    }
+  ]
+}

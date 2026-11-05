@@ -1,42 +1,44 @@
 # 《1998年的夏天》项目状态
 
-同步任务：2026-11-05-render-chain-diagnostic · 2026-11-05（Asia/Singapore）
+同步任务：2026-11-05-warm-dark-candidate-interrupted · 2026-11-05（Asia/Singapore）
 
-当前版本：C1 / 渲染链路诊断快照（无画质升级）
+当前版本：暖暗胶片候选开发中（非最终版，未验收）
 
-当前状态：活动诊断根E:/XiangsuProjects/1998-Summer-RenderDiag-20261105/RenderDiag-Test，codex/render-chain-diagnostic；保存干净，正常参数、freezeTime=true、探针boost/report=false。原C1 200文件不变。此快照保留；最新用户授权将在新的独立候选副本继续开发。
+当前状态：当前根E:/XiangsuProjects/1998-Summer-ReleaseCandidate-20261105/Summer-Test，codex/warm-dark-release-candidate；基于9252fac诊断快照独立另存。当前is_saved=true/is_changed=true/scene_dirty=true，内存候选参数未原生保存；桌面Esc后停止输入。GitHub候选同步尚未执行。
 
-本次范围：独立副本现有算法诊断、临时参数强化、概念参考归档；本快照不改原Shader或FilmProbe，不发布。
+本次范围：用户新授权三阶段连续制作；此条仅中断交接，不宣称最终完成，不发布或覆盖原版本。
 
 ## 已实际验证
 
-- [当前原生材质实际运行] 未复制Library冷打开；添加探针前正常C1已实际录制，正常/旁路/强化存在明确差异。；证据：docs/evidence/render-chain-diagnostic-20261105/baseline.json, docs/evidence/render-chain-diagnostic-20261105/image-metrics-and-manifest.json, docs/evidence/render-chain-diagnostic-20261105/renders/01_full_native.png
-- [模块贡献和动态] 明暗/颜色7.27381、颗粒1.35794、Bloom.68175、Halation.45539 DN边际MAE；动态时钟递增及连续帧变化高于控制。；证据：docs/evidence/render-chain-diagnostic-20261105/runtime-values-by-case.json, docs/evidence/render-chain-diagnostic-20261105/temporal-metrics.json, docs/evidence/render-chain-diagnostic-20261105/tool-and-runtime-evidence.json
-- [正常恢复与原版本保护] 正常C1参数恢复、原生保存标志干净；原C1 200文件未变，Shader/FilmProbe未改。；证据：docs/evidence/render-chain-diagnostic-20261105/final-saved-status.json, docs/evidence/render-chain-diagnostic-20261105/final-source-preservation.json, docs/evidence/render-chain-diagnostic-20261105/delivery-source-check.json
-- [SDK Bloom读取] 运行getter clamp=3，intensity=.242/threshold=.88/diffuse2.5；静态编辑器值65513不代表运行getter。；证据：docs/evidence/render-chain-diagnostic-20261105/runtime-values-by-case.json
+- [当前编译] 最新toe成像精确编译succeeded，FilmProbe脚本编译及OTSC exit0；编译不等于画质通过。；证据：docs/evidence/release-candidate-20261105/imaging-latest-compile.json, docs/evidence/release-candidate-20261105/script-compile.json, docs/evidence/release-candidate-20261105/otsc.json
+- [首轮实际渲染] 人物、室内、路面、夜景、日光首轮旁路/效果录制存在；最新toe晚于这些图。；证据：docs/evidence/release-candidate-20261105/iteration-01-manifest.json, docs/evidence/release-candidate-20261105/capture-tool-results.json
+- [原版本保护] 原C1 200文件保持哈希，独立诊断快照已本地提交9252fac。；证据：docs/evidence/release-candidate-20261105/original-protection.json
 
 ## 仅代码实现
 
-- 无新增记录。
+- [最新暗部修订] toe修订已编译，未重渲染及回归。
 
 ## 尚未验证
 
-- [GPU中间依赖/颜色域/性能] 序列化排序已查；GPU中间纹理身份、Bloom内部颜色域和真实GPU/手机性能没有直接测量，视频30fps不是性能。
+- [第三阶段] 真正夕阳、当前代码五场景、候选动态、物理摄像头、手机预览/性能、真实GPU资源和最终保存重读均待完成。
 
 ## 存在问题
 
-- [采集限制与画质] PNG来自有损MP4；此轮仅室内固定实拍帧，非物理摄像头和五场景回归，未按新标准画质验收。；证据：docs/evidence/render-chain-diagnostic-20261105/image-metrics-and-manifest.json
+- [中断与未保存状态] 桌面Esc中止；当前内存参数未保存，不能作为最终交付工程。；证据：docs/evidence/release-candidate-20261105/interrupted-status.json, docs/evidence/release-candidate-20261105/interrupted-scene.json
 
 ## 未解决问题
 
-- 各模块生效不等于胶片质感验收；需按最新授权继续完整候选开发。
-- 逐级GPU纹理身份及端到端颜色域未捕获；getTexture存储属性null不能推出输入丢失。
-- PNG保留1080x1920但上游录制有损。
-- 手机、真实GPU帧率/资源、夜景映射仍未测。
+- 最新toe未重渲染，首轮图不是最新代码证据。
+- 当前场景参数未原生保存，磁盘和内存尚未统一。
+- 夕阳与候选动态/手机/GPU验收未完成；额外日光不能替代夕阳。
+- PNG源自有损原生MP4；夜景尺寸映射限制保留。
+- GitHub候选同步与最终审计待完成。
 
 ## 下一步与优先级
 
-- 依据用户最新三阶段任务，保留诊断与原C1，创建独立候选副本连续开发及五场景验收；不自动发布。
+- 继续同一三阶段任务：确认独立根和未保存状态，重渲染toe修订，完成五类实际素材及动态回归。
+- 尝试手机实际预览/性能；没有设备明确未完成。
+- 保存并重开验证工程，更新记录、审计和GitHub，停止等待最终画质确认；不发布。
 
 ## 同步与审计
 

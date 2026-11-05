@@ -1,0 +1,8 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\n  \"executed\": 1,\n  \"failed\": 0,\n  \"skipped\": 0,\n  \"success\": true,\n  \"status\": \"success\",\n  \"results\": [\n    {\n      \"command_type\": \"edit_script\",\n      \"status\": \"success\",\n      \"result\": {\n        \"success\": true,\n        \"compiled\": true,\n        \"class_name\": \"FilmProbe\",\n        \"asset_path\": \"Assets/Scripts/FilmProbe.ts\",\n        \"guid\": \"r7\",\n        \"compile_duration_ms\": 2352,\n        \"compile_timed_out\": false,\n        \"compile_state\": \"succeeded\",\n        \"compile_warnings\": []\n      }\n    }\n  ],\n  \"_compile_check\": {\n    \"has_errors\": false\n  },\n  \"_handoff\": {\n    \"revision\": 2,\n    \"mutation_revision\": 44\n  }\n}"
+    }
+  ]
+}

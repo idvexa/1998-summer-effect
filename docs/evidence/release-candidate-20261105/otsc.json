@@ -1,0 +1,8 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\n  \"project_path\": \"E:/XiangsuProjects/1998-Summer-ReleaseCandidate-20261105/Summer-Test\",\n  \"tsconfig_path\": \"tsconfig.json\",\n  \"tsconfig_abs\": \"E:\\\\XiangsuProjects\\\\1998-Summer-ReleaseCandidate-20261105\\\\Summer-Test\\\\tsconfig.json\",\n  \"command\": \"D:\\\\32440\\\\Douyin AR\\\\otsc.exe\",\n  \"args\": [\n    \"-b\",\n    \"C:\\\\Users\\\\32440\\\\AppData\\\\Local\\\\Temp\\\\dyeh-otsc-a6lco7\\\\tsconfig.noemit.json\",\n    \"--incremental\",\n    \"false\",\n    \"--pretty\",\n    \"false\"\n  ],\n  \"exit_code\": 0,\n  \"duration_ms\": 725,\n  \"stdout\": \"\",\n  \"stderr\": \"\",\n  \"timed_out\": false,\n  \"truncated\": false,\n  \"success\": true,\n  \"_handoff\": {\n    \"revision\": 2,\n    \"mutation_revision\": 68\n  }\n}"
+    }
+  ]
+}

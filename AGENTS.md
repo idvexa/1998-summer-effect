@@ -16,3 +16,10 @@
 记录脚本不能替执行 AI 证明画质，也不能自行读取其他聊天。任务交付前同步是执行流程，不是后台监视服务。
 
 当前唯一活动诊断工程/记录根：E:/XiangsuProjects/1998-Summer-RenderDiag-20261105/RenderDiag-Test，分支codex/render-chain-diagnostic。原C1-Saved-Test（d7bea357）及旧Visible-Test冻结保留，不回写其工程或核心文档。Source/C1-AUSL为可读C1源档，Assets原生封装材质未改；新增RenderChainProbe只用于本副本参数输入诊断，保存时boost/report均false。用户四宫格位于docs/visual-standards，标签「AI 概念参考，非像塑实际渲染成果」，不可冒充渲染输出。
+
+
+## 最新候选开发中断（2026-11-05）
+
+当前权威工作根为`E:/XiangsuProjects/1998-Summer-ReleaseCandidate-20261105/Summer-Test`，分支`codex/warm-dark-release-candidate`。用户新授权三个阶段连续开发，覆盖此前诊断后停止限制；保留C1和9252fac诊断快照。当前因桌面Esc中止而保留中断状态，非最终交付。
+
+当前最新源码在Assets/Materials文本omtl，Source/C1-AUSL仅为原C1存档。暗部/颜色/局部Halation/颗粒和Bloom已修改；最新toe精确编译但未重渲染。首轮五项包含额外日光，不含真正夕阳；候选动态和手机性能待完成。编辑器有未保存场景参数，必须读取PROJECT_STATUS及docs/evidence/release-candidate-20261105/README.md，不得将磁盘或首轮结果当最终状态。
