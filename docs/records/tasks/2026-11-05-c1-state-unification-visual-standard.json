@@ -1,0 +1,161 @@
+{
+  "pipeline": [
+    "模板Filter关闭、旧前景隐藏；启用链路没有原创LUT。",
+    "原输入→近似sRGB解码→Halation→曝光→C1明暗/颜色和色域压缩→sRGB编码/钳位。",
+    "像塑原生Bloom→C1颗粒→输出；本保存基线freezeTime=true、公开_Clock=0，是静态对照状态。"
+  ],
+  "parameters": [
+    "2026-11-05当前独立C1副本已实际重启回读：effectOn/colorOn/grainOn/bloomOn/halationOn均true；strength=1、colorStrength=1、exposure=.05档、grainStrength=.6、grainSize=1、bloomStrength=.22、halationStrength=.35、glowScale=1、diagnosticMode=0、freezeTime=true、profile=false。公开编辑态值，不是GPU getter。",
+    "原磁盘.scene为色彩.8、颗粒.45、freezeTime=false；新副本保存1/.6/true。前两项为C1控制值；冻结为历史静态采集状态，脚本默认仍false，本轮未解除。",
+    "C1明暗：shadowLift=1.40、尺度.05，中灰.18，幂1.10，三次肩部，RGB limit=1.04/1.02/.98；肤色耦合/参考保护=.65/.55。均为工程参数，非Kodak拟合数据。",
+    "C1颗粒：三hash求和细噪声权重.72，低频value noise权重.28、尺度.52，30Hz虚拟颗粒时钟，彩噪.025，幅度系数.095；末端编码RGB叠加。",
+    "Halation：线性高亮smoothstep(.72,.96)，5×5权重，默认采样步长1像素/支持半径2，增益.50×.35，暖色比例[1,.16,.02]。",
+    "采集口径：同一固定输入、颗粒时钟0，reset→1400ms稳定→录1秒→倒数第3帧解码。没有无损读回；近黑/近白及像素差不是胶片评分。",
+    "Bloom公开编辑态及重启回读：intensity=.242、threshold=.88、softKnee=.15、diffuse=2.5、fastMode=true、clamp=65513、白色；脚本请求clamp=3的旧差异保留，实际GPU参数和颜色域未确认。",
+    "两份原始C1可读文本材质位于Source/C1-AUSL，SHA-256与基线53d14da相同；Assets对应omtl经像塑原生保存变为TTEH二进制，不沿用原文本哈希宣称封装后精确编译已验证。FilmProbe.ts原字节未变。"
+  ],
+  "task_id": "2026-11-05-c1-state-unification-visual-standard",
+  "date": "2026-11-05",
+  "summary": "分别备份原磁盘和C1内存状态；原生另存到独立C1-Saved-Test并实际关闭重启读取，公开场景/材质属性一致。登记「千禧年暖暗油画胶片」视觉标准，保留原工程与历史，未改算法或开发V0.3。",
+  "scope": "用户授权状态统一、独立副本保存与重读、最终视觉标准和GitHub文档/状态同步；禁止算法优化、V0.3、发布。",
+  "product_version": "Visible Candidate 1 / C1（状态已保存统一，仍未画质验收）",
+  "product_state": "唯一活动根为E:/XiangsuProjects/1998-Summer-C1-State-20261105/C1-Saved-Test，分支codex/c1-state-unification。C1参数1/.6/true已落盘且实际重启读回；最终is_saved=true、is_changed=false、scene_dirty=false。重启曾再触发dirty但全部公开属性无差异，根因未确认。原Visible-Test冻结保留。",
+  "version_change": "无新画质版本、无V0.3；仅现有C1状态固化和用户确认视觉目标的记录变更",
+  "changes": [
+    {
+      "file": "Assets/main.scene / effect.dyehpj / Graph/graph.json / Assets原生资源",
+      "change": "通过像塑原生另存保存当前C1内存状态到新副本；场景仅色彩.8→1、颗粒.45→.6、冻结false→true；保存当前夜景和编辑器元数据/资源封装",
+      "reason": "消除旧磁盘与最新内存参数不一致，保留原工程",
+      "test_result": "新实例generation确认实际重启；完整公开场景、两材质参数与原内存相同；第二次仅保存后标志干净；最终7个工程文件的原生序列化差异全部登记"
+    },
+    {
+      "file": "Source/C1-AUSL/ / docs/evidence/state-unification-20261105/",
+      "change": "原字节保留两份可读C1文本材质；收录磁盘/内存双备份清单、前后回读、原生文件diff、参数归属、保存标志及保护证据",
+      "reason": "编辑器另存自动将活动omtl封装为TTEH二进制，仍需可审查源码和真实格式变更边界",
+      "test_result": "两可读源档与基线原字节一致，FilmProbe.ts不变；旧196文件最终哈希不变；没有反解二进制或宣称其独立源码等价已证明"
+    },
+    {
+      "file": "docs/MASTER_BASE.md / PROJECT_MASTER.md",
+      "change": "正式登记千禧年暖暗油画胶片的九项要求和用户授权，Portra 400保留为技术参考，不再唯一目标；更新新活动根与源码位置",
+      "reason": "用户已明确最终视觉方向，下一阶段需同一标准",
+      "test_result": "逐条覆盖用户要求；仅文档标准确认，未按标准优化或验收当前C1"
+    },
+    {
+      "file": "PROJECT_STATUS.md / CHANGELOG.md / README.md / AGENTS.md / docs/SYNC_WORKFLOW.md / docs/STATE_UNIFICATION_REPORT.md / docs/records/",
+      "change": "同步状态、差异报告、活动根/分支、重启dirty限制和用户报告的ChatGPT读取成功，保持历史任务记录原件",
+      "reason": "让ChatGPT依据新副本和同一commit独立核查",
+      "test_result": "本轮记录统一生成后执行check、凭据/证据检查及审计；私仓普通推送后另行回读SHA，不将当前记录生成等同push已完成"
+    }
+  ],
+  "verification": [
+    {
+      "status": "已实际验证",
+      "kind": "独立副本持久化与实际重启",
+      "claim": "C1原生另存到新路径，关闭后实例数0，再打开取得新generation；公开场景7对象全部数据、两材质公开属性及输入与保存前内存一致。",
+      "evidence": [
+        "docs/evidence/state-unification-20261105/reopened-identity.json",
+        "docs/evidence/state-unification-20261105/persistence-comparison.json",
+        "docs/evidence/state-unification-20261105/reopened-scene.json",
+        "docs/evidence/state-unification-20261105/reopened-preview.json"
+      ]
+    },
+    {
+      "status": "已实际验证",
+      "kind": "最终保存标志与重复保存内容",
+      "claim": "重启dirty再次出现时无公开参数差异；仅保存新副本后is_saved=true、is_changed=false、scene_dirty=false。所列5个场景/材质/脚本/Graph文件与首次原生保存逐字节相同；effect跟踪时间单列。",
+      "evidence": [
+        "docs/evidence/state-unification-20261105/final-saved-status.json",
+        "docs/evidence/state-unification-20261105/second-save-comparison.json"
+      ]
+    },
+    {
+      "status": "已实际验证",
+      "kind": "双备份与原工程保护",
+      "claim": "原磁盘完整文件副本、C1内存的完整原生保存副本和结构化回读分别保留，Git bundle已验证；旧工程196文件最终哈希一致，2个被原生另存清理的忽略临时标记已恢复。",
+      "evidence": [
+        "docs/evidence/state-unification-20261105/backup-manifest.json",
+        "docs/evidence/state-unification-20261105/memory-saved-manifest.json",
+        "docs/evidence/state-unification-20261105/source-and-original-preservation.json"
+      ]
+    },
+    {
+      "status": "已实际验证",
+      "kind": "可读源档与控制脚本完整性",
+      "claim": "两份可读C1源档与基线文本字节相同，FilmProbe.ts原字节不变；活动omtl的二进制字节变化由编辑器原生保存产生，未人工改写算法。",
+      "evidence": [
+        "docs/evidence/state-unification-20261105/source-and-original-preservation.json",
+        "docs/evidence/state-unification-20261105/all-save-differences.json"
+      ]
+    },
+    {
+      "status": "已实际验证",
+      "kind": "视觉标准确认（用户要求）",
+      "claim": "用户正式确认千禧年暖暗油画胶片及九项细则，Portra 400调整为技术参考；只确认设计要求，不宣称C1已达到该要求。",
+      "evidence": [
+        "docs/evidence/state-unification-20261105/user-confirmations.json"
+      ]
+    },
+    {
+      "status": "已实际验证",
+      "kind": "ChatGPT读取验收（用户提供）",
+      "claim": "用户明确报告ChatGPT已读取私仓文档、Shader、脚本和渲染证据；接受外部验收结果，执行AI本轮未独立重测该连接器。",
+      "evidence": [
+        "docs/evidence/state-unification-20261105/user-confirmations.json"
+      ]
+    },
+    {
+      "status": "尚未验证",
+      "kind": "新标准画质与本轮编译/性能",
+      "claim": "没有对应新标准的算法优化、重新渲染、逐像素回归、新的精确Shader编译结果或真机测试；二进制封装未独立反解验证源码等价。",
+      "evidence": []
+    },
+    {
+      "status": "存在问题",
+      "kind": "启动dirty标志与冻结颗粒",
+      "claim": "重启曾再次触发dirty，公开属性无差异；根因尚未确认。当前保存freezeTime=true用于静态对照，不是动态颗粒播放状态。",
+      "evidence": [
+        "docs/evidence/state-unification-20261105/reopened-status.json",
+        "docs/evidence/state-unification-20261105/persistence-comparison.json"
+      ]
+    },
+    {
+      "status": "存在问题",
+      "kind": "既存成像与证据限制",
+      "claim": "C1人物颗粒偏强尚未验收；Bloom脚本clamp3与公开值65513、端到端颜色域、夜景尺寸映射和有损采集限制仍保留。",
+      "evidence": [
+        "docs/evidence/shared/c1/capture-observations.json",
+        "docs/evidence/state-unification-20261105/reopened-scene.json"
+      ]
+    }
+  ],
+  "issues": [
+    "C1尚未按千禧年暖暗油画胶片标准画质验收；本轮无算法优化或V0.3。",
+    "重启dirty标志根因未知，最后保存标志干净；不能保证以后启动不再标记修改。",
+    "freezeTime=true为保留的静态对照状态；后续动态验收应在授权副本中明确解除并记录。",
+    "原生omtl自动封装后不可直接文本审查；Source/C1-AUSL保留原C1文本，未独立反解证明封装源码等价。",
+    "Bloom实际GPUclamp、颜色域、手机性能、Portra同景标定及既存夜景尺寸/有损录制限制仍未验证。",
+    "保存的预览引用本机QA路径/媒体缓存，换机器需选择同一仓库内原输入文件；未擅自更换当前输入。"
+  ],
+  "next_actions": [
+    "P0：将本轮状态/文档及原生保存差异普通推送codex/c1-state-unification，提供commit；main不自动合并。",
+    "P0：完成后停止，等待ChatGPT核查独立保存状态、源码源档、差异及最终视觉标准。",
+    "后续开发范围、参数变化和视觉优化以用户/ChatGPT新指令为准，不自动开发V0.3。"
+  ],
+  "audit_sources": [],
+  "evidence_sha256": {
+    "docs/evidence/shared/c1/capture-observations.json": "2d12e620cb874121c14cd8922ee4ba663a7a6019f771716ff8c32301817a2e64",
+    "docs/evidence/state-unification-20261105/all-save-differences.json": "2800eed8e47b8b511e78d95c114cd6c5b570272cb983609b9f2d183091c9491e",
+    "docs/evidence/state-unification-20261105/backup-manifest.json": "36c879ad923580ac61eff01ed09bbea1e30f0547ad731eb1b86bfe9abef61750",
+    "docs/evidence/state-unification-20261105/final-saved-status.json": "ebf79ec3ea4b70988f73c252aa6d1bd63f7f48a1f754b62a47eb4edab1a640bd",
+    "docs/evidence/state-unification-20261105/memory-saved-manifest.json": "4ca0f6a24ac62a47ed0b69c797bc3ee8b343fa89d9bad439879e424b50b307ad",
+    "docs/evidence/state-unification-20261105/persistence-comparison.json": "a9ece27f788d56daadee511294e34e4c094d15f6af3864a22c7cd1a23a56656a",
+    "docs/evidence/state-unification-20261105/reopened-identity.json": "335a08f1b2b68dc5ecfb63cd6961714f8442f06900c8a895bc7206643139f423",
+    "docs/evidence/state-unification-20261105/reopened-preview.json": "a5df116e0ec5f2e0e333f2002f02ba48db173b85a08ffd4b0d5f099d9b892703",
+    "docs/evidence/state-unification-20261105/reopened-scene.json": "38512cd6a85be1d64601fd4b7548b6b708230af59243f9795adb5f6992a48794",
+    "docs/evidence/state-unification-20261105/reopened-status.json": "774333c7c0e0ccbd439d1efcd0accaa985b583e4837374658096817ac55bceac",
+    "docs/evidence/state-unification-20261105/second-save-comparison.json": "255bc4ae240230e08b1b7a911cb0374b7b49ed5313ede8eefc76c0680d45856b",
+    "docs/evidence/state-unification-20261105/source-and-original-preservation.json": "947c446e0793433d5c5a87a6c56f67a4ecc223a9d2d6300b71613d48af42f049",
+    "docs/evidence/state-unification-20261105/user-confirmations.json": "46de114202bce10a3b6708d0efe8b9094739c0095c5cdfe30fddb2fc350cabce"
+  },
+  "recorded_at": "2026-11-05T01:57:51+08:00"
+}

@@ -4,9 +4,21 @@
 
 ## 定位与视觉目标
 
-抖音像塑实时摄像头特效，目标是逐步接近真实35mm彩色负片摄影的明暗、颜色、纹理和光学观感；以现代 Kodak Portra 400 为主要研究参考。作品名称不代表已复刻1998年某一乳剂。
+正式视觉方向：**「千禧年暖暗油画胶片」**。目标是模拟2000年前后老式彩色胶卷冲印照片的温润质感，保留真实摄影成像。此标准由用户于2026-11-05明确确认，授权原文摘录见docs/evidence/state-unification-20261105/user-confirmations.json。
 
-已确认要求：原创图像处理；自然肤色、中间调与高光过渡；暗部有层次但不泛灰；颗粒自然且随时间变化；强光扩散克制；保留面部和纹理。避免整体黄偏、统一降饱和、全局柔焦、固定噪点。不添加胶卷边框、日期、文字或装饰。
+- 整体偏暗，但不阴沉。
+- 暖光自然柔和，主要集中在真实受光区域。
+- 色彩厚实、沉稳，具有类似油画的柔和层次。
+- 阴影浓郁，但保留真实细节。
+- 人物肤色自然，不泛黄、不假白。
+- 具有自然、细腻的动态胶片颗粒。
+- 高光柔和，避免大面积泛白。
+- 保留真实摄影质感，不将照片转换为油画。
+- 不添加日期、胶卷边框、水印等装饰。
+
+原创图像处理、35mm彩色负片成像研究和真实纹理保留原则继续适用。“油画”描述色彩厚度及柔和层次，不授权绘画化、全局柔焦或丢失人脸细节。禁止用整体黄偏、统一降饱和、固定噪点或预设滤镜冒充胶片。
+
+Kodak Portra 400研究保留为明暗、色彩、肤色与胶片成像的技术参考，**不再作为唯一视觉目标或唯一验收依据**。作品名称不表示复刻某年乳剂；冲印、扫描和后期造成的视觉变化要与乳剂特性区分。本轮只登记标准，当前C1尚未按新标准验收，未实施任何对应画质优化。
 
 真实胶片与扫描输出必须区分。Kodak密度/曝光曲线不是屏幕RGB曲线；当前没有同景数字输入与标准Portra135扫描配对。参数属于工程假设，禁止宣称还原百分比或未经标定的胶片匹配成功。
 
@@ -20,7 +32,7 @@
 - Halation：原始输入高亮提取及5×5暖色邻域扩散；Bloom为引擎内置实现，不能冒充已导出其原创源码。
 - 颗粒：时钟驱动的程序噪声及亮度调制。Candidate 1的具体噪声与曲线参数见当前事实，不把其名称视作物理染料云模型。
 - 细节：现有输入已受ISP、磨皮、降噪或锐化影响，不能声称恢复原本不存在的信息。
-- 当前可读源码以`Assets/Materials/1998胶片成像.omtl`、`1998胶片颗粒.omtl`及`Assets/Scripts/FilmProbe.ts`为准；两份材质与相邻Outputs中的Candidate源码副本字节相同。`开发资料/1998胶片成像_AUSL源码.txt`是历史早期稿，不得用它覆盖候选。
+- 当前可读AUSL源档为`Source/C1-AUSL/1998胶片成像.omtl.txt`和`1998胶片颗粒.omtl.txt`，均为另存前C1文本材质的原字节副本；控制脚本仍为`Assets/Scripts/FilmProbe.ts`。像塑另存时自动将Assets下两份活动omtl改为原生TTEH二进制封装；没有人工改写算法。封装后的独立源码等价性未反解证明，不能沿用原文本哈希宣称新文件精确编译已通过。`开发资料`为早期稿，不得覆盖C1。
 
 ## 协作与开发原则
 
@@ -32,26 +44,29 @@
 
 ## 文档权威位置
 
-当前唯一活动记录根：`E:/XiangsuProjects/1998-Summer-Visible-20261104/Visible-Test`。历史工程文档不自动变成当前状态。同步本身不保存像塑场景、不调整参数、不重新渲染、不上传资料。
+当前唯一活动工程及记录根：`E:/XiangsuProjects/1998-Summer-C1-State-20261105/C1-Saved-Test`。它通过原生另存继承C1内存状态及既有Git历史。旧`Visible-Test`保留为冻结历史，不能把旧目录的三份记录当作新的实时状态。原V011/V02及既有证据保留。
+
+本轮用户明确授权在独立副本保存状态；已保存并实际关闭/重新打开读取验证。新副本Git分支`codex/c1-state-unification`用于本轮核查，不自动合并main。后续任务仍按docs/SYNC_WORKFLOW.md同步。源码、参数落盘和视觉目标确认是不同结论，不代表新标准画质验收通过。
 
 ## 当前实现快照
 
-同步任务：2026-11-05-private-github-delivered · 2026-11-05（Asia/Singapore）
+同步任务：2026-11-05-c1-state-unification-visual-standard · 2026-11-05（Asia/Singapore）
 
-实现版本：Visible Candidate 1 / C1（实验，未验收）。Visible C1仍未验收。本轮MCP只读核对Visible-Test身份与结构；最后完整保存状态观测为2026-11-04T16:03:08Z的scene_dirty=true，本轮未重查保存标志。磁盘场景与该次编辑器控制值不一致；未保存、重置或调整预览。
+实现版本：Visible Candidate 1 / C1（状态已保存统一，仍未画质验收）。唯一活动根为E:/XiangsuProjects/1998-Summer-C1-State-20261105/C1-Saved-Test，分支codex/c1-state-unification。C1参数1/.6/true已落盘且实际重启读回；最终is_saved=true、is_changed=false、scene_dirty=false。重启曾再触发dirty但全部公开属性无差异，根因未确认。原Visible-Test冻结保留。
 
 执行顺序：
 
-- 模板Filter关闭、旧前景Image隐藏；启用链路没有原创LUT。
-- 原输入→近似sRGB解码→Halation→曝光→C1明暗/色彩与色域压缩→sRGB编码/钳位。
-- 像塑原生Bloom→C1动态颗粒→输出；当前颗粒冻结只是对照采集状态。
+- 模板Filter关闭、旧前景隐藏；启用链路没有原创LUT。
+- 原输入→近似sRGB解码→Halation→曝光→C1明暗/颜色和色域压缩→sRGB编码/钳位。
+- 像塑原生Bloom→C1颗粒→输出；本保存基线freezeTime=true、公开_Clock=0，是静态对照状态。
 
 参数事实：
 
-- 2026-11-04T16:03:08Z编辑器最后完整回读（本轮未复测）：总强度1，色彩1，曝光+.05档，颗粒.6/尺寸1，Bloom .22，Halation .35/尺度1，四模块启用，diagnosticMode=0，freezeTime=true，profile=false。这是静态回读，不是GPU实时getter。
-- 脚本默认：色彩1、颗粒.6、freezeTime=false；磁盘场景仍保存旧值.8/.45/false。当前仍使用夜景固定图。
+- 2026-11-05当前独立C1副本已实际重启回读：effectOn/colorOn/grainOn/bloomOn/halationOn均true；strength=1、colorStrength=1、exposure=.05档、grainStrength=.6、grainSize=1、bloomStrength=.22、halationStrength=.35、glowScale=1、diagnosticMode=0、freezeTime=true、profile=false。公开编辑态值，不是GPU getter。
+- 原磁盘.scene为色彩.8、颗粒.45、freezeTime=false；新副本保存1/.6/true。前两项为C1控制值；冻结为历史静态采集状态，脚本默认仍false，本轮未解除。
 - C1明暗：shadowLift=1.40、尺度.05，中灰.18，幂1.10，三次肩部，RGB limit=1.04/1.02/.98；肤色耦合/参考保护=.65/.55。均为工程参数，非Kodak拟合数据。
 - C1颗粒：三hash求和细噪声权重.72，低频value noise权重.28、尺度.52，30Hz虚拟颗粒时钟，彩噪.025，幅度系数.095；末端编码RGB叠加。
-- Bloom：脚本请求intensity=.242、threshold=.88、softKnee=.15、diffuse=2.5、clamp=3、白色；上次静态编辑器回读clamp=65513，未确认GPU实际值。
 - Halation：线性高亮smoothstep(.72,.96)，5×5权重，默认采样步长1像素/支持半径2，增益.50×.35，暖色比例[1,.16,.02]。
 - 采集口径：同一固定输入、颗粒时钟0，reset→1400ms稳定→录1秒→倒数第3帧解码。没有无损读回；近黑/近白及像素差不是胶片评分。
+- Bloom公开编辑态及重启回读：intensity=.242、threshold=.88、softKnee=.15、diffuse=2.5、fastMode=true、clamp=65513、白色；脚本请求clamp=3的旧差异保留，实际GPU参数和颜色域未确认。
+- 两份原始C1可读文本材质位于Source/C1-AUSL，SHA-256与基线53d14da相同；Assets对应omtl经像塑原生保存变为TTEH二进制，不沿用原文本哈希宣称封装后精确编译已验证。FilmProbe.ts原字节未变。

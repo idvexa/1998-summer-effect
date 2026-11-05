@@ -1,0 +1,18 @@
+--- Disk-Before/Assets/Materials/1998胶片颗粒.omtl.extra
++++ C1-Saved/Assets/Materials/1998胶片颗粒.omtl.extra
+@@ -7,6 +7,7 @@
+     "extraType": "ResItemMaterialOmtl",
+     "name": "1998胶片颗粒",
+     "version": "0.6.0",
++    "rttiType": "Material",
+     "authorizationInfo": "",
+     "extendedInfo": {
+       "isVisibleInInspector": true,
+@@ -15,6 +16,7 @@
+     },
+     "objGuid": "",
+     "references": [],
++    "skinObjGuid": "Guid(5057266403094303458, 12083858828003601824)",
+     "currAuslVersion": "1.0.0"
+   }
+ ]

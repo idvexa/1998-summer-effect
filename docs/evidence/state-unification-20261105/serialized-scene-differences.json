@@ -1,0 +1,19 @@
+{
+  "differences": [
+    {
+      "path": "/0/entities/7/components/3/serializedProperty/properties/colorStrength",
+      "before": "0.8",
+      "after": "1"
+    },
+    {
+      "path": "/0/entities/7/components/3/serializedProperty/properties/freezeTime",
+      "before": "false",
+      "after": "true"
+    },
+    {
+      "path": "/0/entities/7/components/3/serializedProperty/properties/grainStrength",
+      "before": "0.45",
+      "after": "0.6"
+    }
+  ]
+}

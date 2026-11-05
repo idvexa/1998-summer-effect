@@ -1,0 +1,39 @@
+{
+  "totalCount": 5,
+  "groupCount": 3,
+  "resources": {
+    "Material": [
+      {
+        "guid": "r6",
+        "name": "1998胶片成像",
+        "type": "Material"
+      },
+      {
+        "guid": "r8",
+        "name": "1998胶片颗粒",
+        "type": "Material"
+      },
+      {
+        "guid": "r10",
+        "name": "验证透传",
+        "type": "Material"
+      }
+    ],
+    "Script": [
+      {
+        "guid": "r7",
+        "name": "FilmProbe",
+        "type": "TSScript",
+        "provider": "TSScript"
+      }
+    ],
+    "Texture": [
+      {
+        "guid": "r5",
+        "name": "画面特效",
+        "type": "Texture2D",
+        "provider": "Texture2D"
+      }
+    ]
+  }
+}

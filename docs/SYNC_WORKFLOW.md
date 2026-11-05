@@ -44,7 +44,7 @@
 
 ## 本地Git范围
 
-只在Visible-Test中管理，保留分支`codex/project-records`及全部历史。首次提交是已有Candidate 1工作中状态的记录起点，不是候选画质验收或产品版本升级。以commit+源码哈希+证据定位修改，保持V0.1.1、V0.2及原测试数据原样。
+当前只在独立C1-Saved-Test中管理，保留从Visible-Test原生另存继承的全部Git历史和`codex/project-records`分支。旧Visible-Test冻结保留，不回写。首次提交是已有Candidate 1工作中状态的记录起点，不是候选画质验收或产品版本升级。以commit+源码哈希+证据定位修改，保持V0.1.1、V0.2及原测试数据原样。
 
 ## 已授权的私仓同步（2026-11-05）
 

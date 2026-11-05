@@ -1,20 +1,21 @@
 # 《1998年的夏天》项目状态
 
-同步任务：2026-11-05-private-github-delivered · 2026-11-05（Asia/Singapore）
+同步任务：2026-11-05-c1-state-unification-visual-standard · 2026-11-05（Asia/Singapore）
 
-当前版本：Visible Candidate 1 / C1（实验，未验收）
+当前版本：Visible Candidate 1 / C1（状态已保存统一，仍未画质验收）
 
-当前状态：Visible C1仍未验收。本轮MCP只读核对Visible-Test身份与结构；最后完整保存状态观测为2026-11-04T16:03:08Z的scene_dirty=true，本轮未重查保存标志。磁盘场景与该次编辑器控制值不一致；未保存、重置或调整预览。
+当前状态：唯一活动根为E:/XiangsuProjects/1998-Summer-C1-State-20261105/C1-Saved-Test，分支codex/c1-state-unification。C1参数1/.6/true已落盘且实际重启读回；最终is_saved=true、is_changed=false、scene_dirty=false。重启曾再触发dirty但全部公开属性无差异，根因未确认。原Visible-Test冻结保留。
 
-本次范围：完成用户已批准的私仓信息同步，保存审计和交付记录；不修改胶片算法、参数、场景，不生成图片、不发布。
+本次范围：用户授权状态统一、独立副本保存与重读、最终视觉标准和GitHub文档/状态同步；禁止算法优化、V0.3、发布。
 
 ## 已实际验证
 
-- [Private与完整历史同步] GitHub元数据确认private=true、visibility=private、默认main；原5提交均为已上传提交的祖先；普通推送无强推，原记录分支保留。；证据：docs/evidence/github-sync-20261105/repository-created.json, docs/evidence/github-sync-20261105/remote-roundtrip.json, docs/evidence/github-sync-20261105/baseline.json
-- [远端内容与源码图片回读] 首推后重新克隆，149个跟踪文件逐项SHA-256一致；GitHub Contents API读回PROJECT_STATUS、成像omtl和人物C1 PNG，哈希一致。此为本机账号API，不是ChatGPT连接器。；证据：docs/evidence/github-sync-20261105/remote-roundtrip.json
-- [可移植记录与证据检查] 全新远端克隆中三份文档check与上传检查通过，46项共享证据通过，不依赖原工程外E盘资料。；证据：docs/evidence/github-sync-20261105/remote-roundtrip.json, docs/evidence/shared/manifest.json
-- [源码和历史版本保护] Visible57、V02与V011各55个受保护文件合计167个最终哈希仍相同；未保存工程或调整算法/参数，Git初始完整bundle保留E盘。；证据：docs/evidence/github-sync-20261105/source-preservation-final.json, docs/evidence/github-sync-20261105/baseline.json
-- [有限凭据与媒体元数据检查] 已知凭据/个人邮箱规则、敏感文件名、38图片GPS/身份元数据及文件体积检查通过；无凭据写入URL/文件。历史机器缓存路径经审查保留。初版压缩媒体误报已修正且保留真实失败报告。；证据：docs/evidence/github-sync-20261105/pre-upload-check-v2.json, docs/evidence/github-sync-20261105/guard-validation.json, docs/evidence/github-sync-20261105/remote-roundtrip.json
+- [独立副本持久化与实际重启] C1原生另存到新路径，关闭后实例数0，再打开取得新generation；公开场景7对象全部数据、两材质公开属性及输入与保存前内存一致。；证据：docs/evidence/state-unification-20261105/reopened-identity.json, docs/evidence/state-unification-20261105/persistence-comparison.json, docs/evidence/state-unification-20261105/reopened-scene.json, docs/evidence/state-unification-20261105/reopened-preview.json
+- [最终保存标志与重复保存内容] 重启dirty再次出现时无公开参数差异；仅保存新副本后is_saved=true、is_changed=false、scene_dirty=false。所列5个场景/材质/脚本/Graph文件与首次原生保存逐字节相同；effect跟踪时间单列。；证据：docs/evidence/state-unification-20261105/final-saved-status.json, docs/evidence/state-unification-20261105/second-save-comparison.json
+- [双备份与原工程保护] 原磁盘完整文件副本、C1内存的完整原生保存副本和结构化回读分别保留，Git bundle已验证；旧工程196文件最终哈希一致，2个被原生另存清理的忽略临时标记已恢复。；证据：docs/evidence/state-unification-20261105/backup-manifest.json, docs/evidence/state-unification-20261105/memory-saved-manifest.json, docs/evidence/state-unification-20261105/source-and-original-preservation.json
+- [可读源档与控制脚本完整性] 两份可读C1源档与基线文本字节相同，FilmProbe.ts原字节不变；活动omtl的二进制字节变化由编辑器原生保存产生，未人工改写算法。；证据：docs/evidence/state-unification-20261105/source-and-original-preservation.json, docs/evidence/state-unification-20261105/all-save-differences.json
+- [视觉标准确认（用户要求）] 用户正式确认千禧年暖暗油画胶片及九项细则，Portra 400调整为技术参考；只确认设计要求，不宣称C1已达到该要求。；证据：docs/evidence/state-unification-20261105/user-confirmations.json
+- [ChatGPT读取验收（用户提供）] 用户明确报告ChatGPT已读取私仓文档、Shader、脚本和渲染证据；接受外部验收结果，执行AI本轮未独立重测该连接器。；证据：docs/evidence/state-unification-20261105/user-confirmations.json
 
 ## 仅代码实现
 
@@ -22,26 +23,27 @@
 
 ## 尚未验证
 
-- [ChatGPT独立读取] 本轮连接器身份调用返回Unknown tool；用户仍在配置ChatGPT的GitHub连接。等待ChatGPT对指定commit的状态、源码和PNG独立验证。
-- [本轮胶片编译运行与验收] 本次没有重编译、运行测试、重新渲染或画质优化；现有C1未验收，手机性能/Portra同景标定仍未验证。
+- [新标准画质与本轮编译/性能] 没有对应新标准的算法优化、重新渲染、逐像素回归、新的精确Shader编译结果或真机测试；二进制封装未独立反解验证源码等价。
 
 ## 存在问题
 
-- [历史C1可复现性与画质证据] 最后完整编辑器回读与磁盘场景参数不同；未重新查询保存标志或处理此问题。人物颗粒偏强、PNG有既存视频压缩、夜景尺寸映射及Bloom实际clamp/端到端颜色域仍未核实。；证据：docs/evidence/information-system/current-mcp.json, docs/evidence/information-system/saved-scene-excerpt.json, docs/evidence/shared/c1/capture-observations.json
+- [启动dirty标志与冻结颗粒] 重启曾再次触发dirty，公开属性无差异；根因尚未确认。当前保存freezeTime=true用于静态对照，不是动态颗粒播放状态。；证据：docs/evidence/state-unification-20261105/reopened-status.json, docs/evidence/state-unification-20261105/persistence-comparison.json
+- [既存成像与证据限制] C1人物颗粒偏强尚未验收；Bloom脚本clamp3与公开值65513、端到端颜色域、夜景尺寸映射和有损采集限制仍保留。；证据：docs/evidence/shared/c1/capture-observations.json, docs/evidence/state-unification-20261105/reopened-scene.json
 
 ## 未解决问题
 
-- ChatGPT连接器读取未验证；需ChatGPT侧对同一commit独立检查。
-- C1未验收，磁盘场景与最后完整编辑器回读不一致；本轮不保存、不修改算法。
-- PNG含原有视频压缩；夜景尺寸映射尚未确认；未进行Portra同景标定或手机性能测试。
-- 原生Bloom实际clamp与端到端颜色域未核实。
-- 历史任务日志保留原本机路径；当前共享证据可由相对路径读取，不等于历史完整媒体库已上传。
+- C1尚未按千禧年暖暗油画胶片标准画质验收；本轮无算法优化或V0.3。
+- 重启dirty标志根因未知，最后保存标志干净；不能保证以后启动不再标记修改。
+- freezeTime=true为保留的静态对照状态；后续动态验收应在授权副本中明确解除并记录。
+- 原生omtl自动封装后不可直接文本审查；Source/C1-AUSL保留原C1文本，未独立反解证明封装源码等价。
+- Bloom实际GPUclamp、颜色域、手机性能、Portra同景标定及既存夜景尺寸/有损录制限制仍未验证。
+- 保存的预览引用本机QA路径/媒体缓存，换机器需选择同一仓库内原输入文件；未擅自更换当前输入。
 
 ## 下一步与优先级
 
-- P0：等待ChatGPT验证本仓库同一commit的PROJECT_STATUS、两份原创omtl、FilmProbe.ts和至少一组原素材/渲染PNG。
-- P1：后续经用户分派的任务按docs/SYNC_WORKFLOW.md更新记录、检查、提交和普通推送。
-- P2：保存状态一致性及画质问题仅按后续用户指令处理；不自动恢复算法开发。
+- P0：将本轮状态/文档及原生保存差异普通推送codex/c1-state-unification，提供commit；main不自动合并。
+- P0：完成后停止，等待ChatGPT核查独立保存状态、源码源档、差异及最终视觉标准。
+- 后续开发范围、参数变化和视觉优化以用户/ChatGPT新指令为准，不自动开发V0.3。
 
 ## 同步与审计
 

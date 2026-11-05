@@ -7,7 +7,6 @@
     "extraType": "ResItemMaterialOmtl",
     "name": "1998胶片成像",
     "version": "0.6.0",
-    "rttiType": "Material",
     "authorizationInfo": "",
     "extendedInfo": {
       "isVisibleInInspector": true,
@@ -16,7 +15,6 @@
     },
     "objGuid": "",
     "references": [],
-    "skinObjGuid": "Guid(5199884555038200462, 3899503930890968974)",
     "currAuslVersion": "1.0.0"
   }
 ]

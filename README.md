@@ -1,17 +1,19 @@
 # 《1998年的夏天》
 
-像塑实时35mm彩色负片实验特效。当前为 **Visible Candidate 1 / C1，未验收**。本仓库为私有开发与审查资料库，未发布特效。
+像塑实时彩色负片实验特效。正式视觉方向为 **「千禧年暖暗油画胶片」**，模拟2000年前后老式彩色胶卷冲印照片的温润质感，保留摄影细节。Portra 400保留为技术参考，不再是唯一目标。当前实现仍为 **C1，已统一保存状态、未按新视觉标准验收**；本次没有画质优化或V0.3开发。
 
 先读[当前状态](PROJECT_STATUS.md)，再读[设计与架构](PROJECT_MASTER.md)、[变更历史](CHANGELOG.md)和[交付同步流程](docs/SYNC_WORKFLOW.md)。请以同一个commit查看全部资料。
 
 ## 源码与实际参数
 
-- 当前原创成像、Halation与颗粒：`Assets/Materials/1998胶片成像.omtl`、`Assets/Materials/1998胶片颗粒.omtl`。
+- 当前可读原创成像、Halation与颗粒源码：[Source/C1-AUSL](Source/C1-AUSL/)。像塑另存将Assets中的对应omtl自动打包成原生二进制；可读源档与另存前C1文本原字节一致，本轮未改算法。
 - 控制脚本：`Assets/Scripts/FilmProbe.ts`。Bloom使用像塑内置实现，未宣称导出其内部源码。
 - 保存的场景：`Assets/main.scene`。最新任务的pipeline/parameters在PROJECT_MASTER及`docs/records/current.json`。
 - V0.1.1/V0.2源文件的只读证据副本：[历史源码](docs/evidence/shared/baselines/)。它们不构成可直接重新打开的完整历史工程。
 
-**重要限制：** 最后完整编辑器回读显示C1控制值为色彩1/颗粒.6/时钟冻结，磁盘场景保存的是.8/.45/未冻结。同步任务不会擅自保存场景，当前Git快照不能保证重开后直接复现那次C1画面。编译、运行、画质验收和真机性能分开记录。
+当前唯一活动工程/记录根：`E:/XiangsuProjects/1998-Summer-C1-State-20261105/C1-Saved-Test`，分支`codex/c1-state-unification`。旧Visible-Test及其Git历史冻结保留。新副本已实际关闭并重新打开验证，色彩1、颗粒.6、freezeTime=true与落盘一致；最后保存标志干净。freezeTime=true是保留的静态对照状态，动态颗粒当前冻结。
+
+重启曾再次触发dirty标志，但完整公开参数无差异；新副本再次保存后scene_dirty=false，其根因尚未确认。详细差异、双版本备份、源码格式变化及验证限制见[状态统一报告](docs/STATE_UNIFICATION_REPORT.md)。这不等于画质、精确Shader编译或手机性能通过。
 
 ## 原素材与测试证据
 

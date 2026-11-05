@@ -1,0 +1,12 @@
+{
+  "second_save_only": "No property or source edits; save_project on verified new project only.",
+  "byte_identical_to_first_native_save": [
+    "Assets/main.scene",
+    "Assets/Materials/1998胶片成像.omtl",
+    "Assets/Materials/1998胶片颗粒.omtl",
+    "Assets/Scripts/FilmProbe.ts",
+    "Graph/graph.json"
+  ],
+  "changed_after_second_save": [],
+  "scope": "Only the five listed scene/material/script/graph paths were byte-compared. effect.dyehpj tracking timestamps/durations change on save and are inventoried in all-save-differences.json."
+}

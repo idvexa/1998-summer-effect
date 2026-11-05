@@ -1,0 +1,32 @@
+{
+  "status": "passed",
+  "head": "53d14da06830740607bf7e8cfc1013db203249d0",
+  "commits": 7,
+  "unique_blobs_in_history_and_index": 208,
+  "tracked_files": 193,
+  "largest_blob_bytes": 4679957,
+  "blob_size_limit_bytes": 26214400,
+  "image_metadata_checked_files": 38,
+  "shared_evidence_verified_files": 46,
+  "findings": [],
+  "machine_path_warning_files": [
+    "Assets/画面特效.oVideoEffectJSA.extra",
+    "docs/evidence/information-system/current-mcp.json",
+    "docs/evidence/shared/v02/mcp-verification-evidence.json",
+    "docs/evidence/state-unification-20261105/before-preview.json",
+    "docs/evidence/state-unification-20261105/file-diffs/effect.dyehpj.diff",
+    "docs/records/pending/2026-11-05-information-system-delivery.json",
+    "docs/records/pending/2026-11-05-information-system-ordering-fix.json",
+    "docs/records/pending/2026-11-05-information-system-setup.json",
+    "docs/records/pending/2026-11-05-information-system-verified.json",
+    "docs/records/pending/2026-11-05-private-github-sync-plan.json",
+    "docs/records/tasks/2026-11-05-information-system-delivery.json",
+    "docs/records/tasks/2026-11-05-information-system-ordering-fix.json",
+    "docs/records/tasks/2026-11-05-information-system-setup.json",
+    "docs/records/tasks/2026-11-05-information-system-verified.json",
+    "docs/records/tasks/2026-11-05-private-github-sync-plan.json",
+    "effect.dyehpj"
+  ],
+  "machine_path_review": "Historical local cache/tool paths retained to preserve project bytes and Git history. Numeric Windows profile directory only; no real name/contact found in the reviewed occurrences.",
+  "limitations": "Known-format checks and metadata review, not a proof that all sensitive content is absent. Matched values never printed. Official preview samples and attributed CC0 night scene are test media, not user private camera captures."
+}

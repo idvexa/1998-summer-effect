@@ -1,0 +1,16 @@
+{
+  "all_exposed_scene_properties_equal_to_original_memory": true,
+  "exposed_scene_differences": [],
+  "materials": [
+    {
+      "material": "1998胶片成像",
+      "all_exposed_properties_equal": true
+    },
+    {
+      "material": "1998胶片颗粒",
+      "all_exposed_properties_equal": true
+    }
+  ],
+  "reopened_scene_dirty": true,
+  "warning": "Exposed static properties are equal. Dirty flag reappeared on restart. No conclusion about hidden runtime or GPU properties."
+}

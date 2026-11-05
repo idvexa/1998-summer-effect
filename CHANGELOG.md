@@ -1,8 +1,19 @@
 # 《1998年的夏天》变更记录
 
-同步任务：2026-11-05-private-github-delivered · 2026-11-05（Asia/Singapore）
+同步任务：2026-11-05-c1-state-unification-visual-standard · 2026-11-05（Asia/Singapore）
 
 编译、运行、视觉观察和用户验收分开记录；历史回填不视为本轮重测。
+
+## 2026-11-05 · 2026-11-05-c1-state-unification-visual-standard
+
+分别备份原磁盘和C1内存状态；原生另存到独立C1-Saved-Test并实际关闭重启读取，公开场景/材质属性一致。登记「千禧年暖暗油画胶片」视觉标准，保留原工程与历史，未改算法或开发V0.3。
+
+版本：Visible Candidate 1 / C1（状态已保存统一，仍未画质验收）；无新画质版本、无V0.3；仅现有C1状态固化和用户确认视觉目标的记录变更。
+
+- `Assets/main.scene / effect.dyehpj / Graph/graph.json / Assets原生资源`：通过像塑原生另存保存当前C1内存状态到新副本；场景仅色彩.8→1、颗粒.45→.6、冻结false→true；保存当前夜景和编辑器元数据/资源封装；原因：消除旧磁盘与最新内存参数不一致，保留原工程；测试：新实例generation确认实际重启；完整公开场景、两材质参数与原内存相同；第二次仅保存后标志干净；最终7个工程文件的原生序列化差异全部登记。
+- `Source/C1-AUSL/ / docs/evidence/state-unification-20261105/`：原字节保留两份可读C1文本材质；收录磁盘/内存双备份清单、前后回读、原生文件diff、参数归属、保存标志及保护证据；原因：编辑器另存自动将活动omtl封装为TTEH二进制，仍需可审查源码和真实格式变更边界；测试：两可读源档与基线原字节一致，FilmProbe.ts不变；旧196文件最终哈希不变；没有反解二进制或宣称其独立源码等价已证明。
+- `docs/MASTER_BASE.md / PROJECT_MASTER.md`：正式登记千禧年暖暗油画胶片的九项要求和用户授权，Portra 400保留为技术参考，不再唯一目标；更新新活动根与源码位置；原因：用户已明确最终视觉方向，下一阶段需同一标准；测试：逐条覆盖用户要求；仅文档标准确认，未按标准优化或验收当前C1。
+- `PROJECT_STATUS.md / CHANGELOG.md / README.md / AGENTS.md / docs/SYNC_WORKFLOW.md / docs/STATE_UNIFICATION_REPORT.md / docs/records/`：同步状态、差异报告、活动根/分支、重启dirty限制和用户报告的ChatGPT读取成功，保持历史任务记录原件；原因：让ChatGPT依据新副本和同一commit独立核查；测试：本轮记录统一生成后执行check、凭据/证据检查及审计；私仓普通推送后另行回读SHA，不将当前记录生成等同push已完成。
 
 ## 2026-11-05 · 2026-11-05-private-github-delivered
 

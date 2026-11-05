@@ -1,0 +1,21 @@
+{
+  "date": "2026-11-05",
+  "source": "User-authored request in current conversation",
+  "github_read_acceptance": "ChatGPT 已成功连接并读取 GitHub 私有仓库 idvexa/1998-summer-effect，包括项目记录、Shader、控制脚本和渲染证据。",
+  "verification_boundary": "Accepted external validation reported by the user; executor did not independently repeat the ChatGPT connector test this task.",
+  "visual_direction": "千禧年暖暗油画胶片",
+  "visual_goal": "模拟2000年前后老式彩色胶卷冲印照片的温润质感",
+  "requirements": [
+    "整体偏暗，但不阴沉。",
+    "暖光自然柔和，主要集中在真实受光区域。",
+    "色彩厚实、沉稳，具有类似油画的柔和层次。",
+    "阴影浓郁，但保留真实细节。",
+    "人物肤色自然，不泛黄、不假白。",
+    "具有自然、细腻的动态胶片颗粒。",
+    "高光柔和，避免大面积泛白。",
+    "保留真实摄影质感，不将照片转换为油画。",
+    "不添加日期、胶卷边框、水印等装饰。"
+  ],
+  "portra_role": "此前 Kodak Portra 400 的研究保留为技术参考，但不再作为唯一视觉目标。",
+  "scope": "仅状态统一、独立副本保存与重新读取、文档及GitHub同步；不开发V0.3、不修改现有胶片算法、不发布特效。"
+}

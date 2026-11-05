@@ -313,16 +313,16 @@ entities:
             bloomOn: true
             bloomStrength: 0.22
             colorOn: true
-            colorStrength: 0.8
+            colorStrength: 1
             diagnosticMode: 0
             effectOn: true
             exposure: 0.05
-            freezeTime: false
+            freezeTime: true
             glowScale: 1
             grainMaterial: {localId: 1, path: 1f54fcf7-1512-2b2c-2e87-8513a89bc270--1f54fcf7-1512-2b2c-2e87-8513a89bc270.material}
             grainOn: true
             grainSize: 1
-            grainStrength: 0.45
+            grainStrength: 0.6
             halationOn: true
             halationStrength: 0.35
             material: {localId: 1, path: 6142ca8a-3ca0-65a6-e047-59897a5b55f3--6142ca8a-3ca0-65a6-e047-59897a5b55f3.material}

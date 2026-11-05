@@ -1,0 +1,180 @@
+{
+  "Shader": "Summer1998_1998胶片成像",
+  "RenderQueue": 2000,
+  "Pass": [
+    {
+      "Ausl": "a1",
+      "Cull": "Back",
+      "DepthTestEnable": "False",
+      "DepthWriteEnable": "False",
+      "ZTest": "Always",
+      "BlendMode": "DISABLED"
+    }
+  ]
+}
+---ENDJSON
+
+---BEGIN UIPROPERTY
+    _ColorStrength (omtl_strength, Range(0,1)) = 1
+    _Exposure (omtl_intensity, Range(-1,1)) = 0.05
+    _Halo (omtl_intensity, Range(0,1)) = 0.35
+    _Radius (omtl_scale, Range(0.5,2)) = 1
+    _Diagnostic (omtl_strength, Float) = 0
+---END UIPROPERTY
+
+---BEGIN a1
+
+    #version 300 es
+    #pragma only_renderers glsl30 metal
+
+    #pragma input attributes
+        in vec3 attPosition;
+        in vec2 attTexcoord0;
+    #pragma end
+
+    #pragma varying varyings
+        highp vec2 v_uv;
+    #pragma end
+
+    #pragma output targets
+        out highp vec4 o_fragColor;
+    #pragma end
+
+    #pragma vs attributes varyings
+        uniform vec4 u_ScreenParams;
+    #pragma end
+
+    #pragma fs varyings targets
+        precision highp float;
+        uniform vec4 u_ScreenParams;
+        precision highp float;
+        uniform sampler2D _MainTex;
+
+        uniform float _ColorStrength;
+        uniform float _Exposure;
+        uniform float _Halo;
+        uniform float _Radius;
+        uniform float _Diagnostic;
+        vec3 linearFromSRGB(vec3 c) {
+            return mix(c/12.92,pow((c+0.055)/1.055,vec3(2.4)),step(vec3(0.04045),c));
+        }
+        vec3 sRGBFromLinear(vec3 c) {
+            c=max(c,vec3(0.0));
+            return mix(c*12.92,1.055*pow(c,vec3(1.0/2.4))-0.055,step(vec3(0.0031308),c));
+        }
+        vec4 sourceAt(vec2 uv) {
+            vec4 s=texture(_MainTex,clamp(uv,vec2(0.0),vec2(1.0)));
+            if (_Diagnostic>0.5 && _Diagnostic<1.5) {
+                float x=floor(uv.x*12.0)/11.0;
+                float highlightMask=step(0.39,uv.x)*step(uv.x,0.61)*step(0.43,uv.y)*step(uv.y,0.57);
+                s=vec4(vec3(mix(0.035,0.99,highlightMask)),1.0);
+                if (uv.y<0.28) s=vec4(vec3(clamp(x,0.0,1.0)),1.0);
+            }
+            if (_Diagnostic>1.5) {
+                vec3 ramp=vec3(uv.x);
+                if(uv.y>0.50 && uv.y<0.70) ramp=mix(vec3(0.13,0.065,0.035),vec3(0.91,0.69,0.53),uv.x);
+                s=vec4(ramp,1.0);
+            }
+            return s;
+        }
+        float highlight(vec2 uv) {
+            vec3 c=linearFromSRGB(sourceAt(uv).rgb);
+            float y=dot(c,vec3(0.2126,0.7152,0.0722));
+            float peak=max(c.r,max(c.g,c.b));
+            return y*smoothstep(0.72,0.96,peak);
+        }
+        float smoothHalation(vec2 uv,float center) {
+            vec2 d=(1.0*_Radius)/u_ScreenParams.xy;
+            float z=0.140625*center;
+            z+=0.09375*(highlight(uv+vec2(d.x,0))+highlight(uv-vec2(d.x,0))+highlight(uv+vec2(0,d.y))+highlight(uv-vec2(0,d.y)));
+            z+=0.0625*(highlight(uv+d)+highlight(uv-d)+highlight(uv+vec2(d.x,-d.y))+highlight(uv+vec2(-d.x,d.y)));
+            z+=0.0234375*(highlight(uv+vec2(2.0*d.x,0))+highlight(uv-vec2(2.0*d.x,0))+highlight(uv+vec2(0,2.0*d.y))+highlight(uv-vec2(0,2.0*d.y)));
+            z+=0.015625*(highlight(uv+vec2(2.0*d.x,d.y))+highlight(uv+vec2(2.0*d.x,-d.y))+highlight(uv+vec2(-2.0*d.x,d.y))+highlight(uv+vec2(-2.0*d.x,-d.y)));
+            z+=0.015625*(highlight(uv+vec2(d.x,2.0*d.y))+highlight(uv+vec2(d.x,-2.0*d.y))+highlight(uv+vec2(-d.x,2.0*d.y))+highlight(uv+vec2(-d.x,-2.0*d.y)));
+            z+=0.00390625*(highlight(uv+2.0*d)+highlight(uv-2.0*d)+highlight(uv+vec2(2.0*d.x,-2.0*d.y))+highlight(uv+vec2(-2.0*d.x,2.0*d.y)));
+            return max(z-center,0.0);
+        }
+        // Print-response candidate, an engineering model rather than a measured Portra fit.
+        // Keep zero black and 18% middle gray; separate low tones before a cubic shoulder.
+        float layerResponse(float x,float limit) {
+            x=max(x,0.0);
+            float lifted=x*(1.0+1.40*exp(-x/0.05));
+            float gray=0.18*(1.0+1.40*exp(-0.18/0.05));
+            float normalized=lifted*(0.18/gray);
+            float t=0.18*pow(max(normalized/0.18,0.0),1.10);
+            float z=t/limit;
+            float g=0.18/limit;
+            return t*pow((1.0+g*g*g)/(1.0+z*z*z),1.0/3.0);
+        }
+        float skinSelection(vec3 encoded) {
+            float ys=dot(encoded,vec3(0.299,0.587,0.114));
+            float cb=0.5+(encoded.b-ys)*0.564;
+            float cr=0.5+(encoded.r-ys)*0.713;
+            float skin=smoothstep(0.52,0.58,cr)*(1.0-smoothstep(0.70,0.77,cr));
+            return skin*smoothstep(0.27,0.34,cb)*(1.0-smoothstep(0.53,0.59,cb))*smoothstep(0.035,0.16,ys);
+        }
+        // Compress only chroma approaching display-gamut boundaries.
+        // A single positive scale preserves the luminance and chroma direction.
+        vec3 gamutShoulder(float y,vec3 chroma,float amount) {
+            y=clamp(y,0.0,1.0);
+            float top=max(chroma.r,max(chroma.g,chroma.b));
+            float bottom=min(chroma.r,min(chroma.g,chroma.b));
+            float edge=max(top/max(1.0-y,0.000001),-bottom/max(y,0.000001));
+            float knee=1.0-0.18*amount;
+            float scale=1.0;
+            if(edge>knee) {
+                float width=max(1.0-knee,0.000001);
+                float compressed=knee+width*(1.0-exp(-(edge-knee)/width));
+                scale=compressed/max(edge,0.000001);
+            }
+            return vec3(y)+chroma*scale;
+        }
+        vec3 negativeColor(vec3 c,vec3 encoded,float amount) {
+            const vec3 luma=vec3(0.2126,0.7152,0.0722);
+            float y=dot(c,luma);
+            float skin=skinSelection(encoded);
+            // Retain the existing neutral-preserving dye-layer coupling.
+            vec3 dye=vec3(dot(c,vec3(0.94,0.055,0.005)),dot(c,vec3(0.02,0.96,0.02)),dot(c,vec3(0.025,0.095,0.88)));
+            dye*=y/max(dot(dye,luma),0.000001);
+            dye=mix(dye,c,skin*0.65);
+            // Different layer curves produce brightness-dependent color response.
+            vec3 layer=vec3(layerResponse(dye.r,1.04),layerResponse(dye.g,1.02),layerResponse(dye.b,0.98));
+            vec3 neutral=vec3(layerResponse(y,1.04),layerResponse(y,1.02),layerResponse(y,0.98));
+            float mappedY=neutral.g;
+            vec3 chroma=layer-neutral;
+            chroma-=vec3(dot(chroma,luma));
+            vec3 reference=(c/max(y,0.000001)-vec3(1.0))*mappedY;
+            chroma=mix(chroma,reference,skin*0.55);
+            float finalY=mix(y,mappedY,amount);
+            vec3 finalChroma=mix(c-vec3(y),chroma,amount);
+            return gamutShoulder(finalY,finalChroma,amount);
+        }
+        vec4 ApplyPostFX(vec2 uv) {
+            vec4 s=sourceAt(uv);
+            vec3 c=linearFromSRGB(s.rgb);
+            if (_Halo>0.0001) {
+                float y=dot(c,vec3(0.2126,0.7152,0.0722));
+                float peak=max(c.r,max(c.g,c.b));
+                float center=y*smoothstep(0.72,0.96,peak);
+                c+=smoothHalation(uv,center)*_Halo*0.50*vec3(1.0,0.16,0.02);
+            }
+            c*=exp2(_Exposure);
+            if(_ColorStrength>0.0001) c=negativeColor(c,s.rgb,_ColorStrength);
+            return vec4(clamp(sRGBFromLinear(c),0.0,1.0),s.a);
+        }
+
+    #pragma end
+
+    void vertex()
+    {
+        gl_Position = vec4(attPosition.xy, 0.0, 1.0);
+        v_uv = attTexcoord0;
+    }
+
+    void fragment()
+    {
+        vec4 color = ApplyPostFX(v_uv);
+        o_fragColor = color;
+    }
+
+---END a1
