@@ -50,7 +50,7 @@ Kodak Portra 400研究保留为明暗、色彩、肤色与胶片成像的技术�
 
 ## 当前实现快照
 
-同步任务：2026-11-05-c1-state-unification-visual-standard · 2026-11-05（Asia/Singapore）
+同步任务：2026-11-05-c1-unification-delivery · 2026-11-05（Asia/Singapore）
 
 实现版本：Visible Candidate 1 / C1（状态已保存统一，仍未画质验收）。唯一活动根为E:/XiangsuProjects/1998-Summer-C1-State-20261105/C1-Saved-Test，分支codex/c1-state-unification。C1参数1/.6/true已落盘且实际重启读回；最终is_saved=true、is_changed=false、scene_dirty=false。重启曾再触发dirty但全部公开属性无差异，根因未确认。原Visible-Test冻结保留。
 

@@ -1,8 +1,17 @@
 # 《1998年的夏天》变更记录
 
-同步任务：2026-11-05-c1-state-unification-visual-standard · 2026-11-05（Asia/Singapore）
+同步任务：2026-11-05-c1-unification-delivery · 2026-11-05（Asia/Singapore）
 
 编译、运行、视觉观察和用户验收分开记录；历史回填不视为本轮重测。
+
+## 2026-11-05 · 2026-11-05-c1-unification-delivery
+
+C1独立副本状态固化与千禧年暖暗油画胶片标准已交付核查分支；195项远端克隆文件哈希一致、可移植检查通过，完整历史与原196文件保留。当前副本保存标志干净，停止等待ChatGPT核查。
+
+版本：Visible Candidate 1 / C1（状态已保存统一，仍未画质验收）；无新画质版本、无V0.3；仅现有C1状态固化和用户确认视觉目标的记录变更。
+
+- `docs/evidence/state-unification-20261105/remote-roundtrip.json / delivery-live-status.json / original-final-hashes.json`：登记源状态提交37e2e7228f737715f8f0fb4d78f5fed8e688bc05的远端SHA/全新克隆195文件哈希、最终活动副本保存标志及旧工程196文件核对；原因：用实际结果证明同步完成和原版本保护，避免只留准备推送的计划；测试：远端SHA一致、195文件一致、三核心文档及46证据检查通过；新副本is_changed=false/scene_dirty=false，旧196文件全部保持哈希。
+- `PROJECT_MASTER.md / PROJECT_STATUS.md / CHANGELOG.md / docs/records/`：把远端验证和已完成审计收据纳入统一最终记录，保留视觉未验收、重启dirty及材质二进制验证限制；原因：用户要求提交真实可核查的状态，完成后停止；测试：随后record/check，普通推送本条交付记录；无场景或源码变更。
 
 ## 2026-11-05 · 2026-11-05-c1-state-unification-visual-standard
 
