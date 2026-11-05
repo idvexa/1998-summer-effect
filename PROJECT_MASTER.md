@@ -70,19 +70,21 @@ Kodak Portra 400研究保留为明暗、色彩、肤色与胶片成像的技术�
 
 ## 当前实现快照
 
-同步任务：2026-11-05-lut-import-preview · 2026-11-05（Asia/Singapore）
+同步任务：2026-11-05-lut-optics-runtime-test · 2026-11-05（Asia/Singapore）
 
-实现版本：LUT 独立测试副本（不构成V0.3或最终画质验收）。活动工程E:/XiangsuProjects/1998-Summer-LUT-Test-20261105/LUT-Test；像塑原生保存干净。用户 LUT 100%启用，旧自定义成像/Bloom/颗粒/诊断链关闭。
+实现版本：LUT + 光学模块独立运行测试（不构成V0.3或最终画质版本）。活动测试工程E:/XiangsuProjects/1998-Summer-LUT-Optics-Test-20261105/LUT-Optics-Test，分支codex/lut-optics-test-run；像塑原生保存并关闭重开后is_saved=true、is_changed=false、scene_dirty=false。LUT、颗粒、Bloom启用，旧自定义成像与Halation关闭。
 
 执行顺序：
 
-- 真实静态街景输入→像塑预览。
-- 处理前：原生Filter关闭，旧五组件关闭。
-- 处理后：真实输入→原生Filter(用户LUT 100%，无额外校色)→像塑预览；旧五组件保持关闭。
+- 三态共用同一张真实静态街景输入和同一预览取景；原图状态关闭Filter、Bloom和颗粒。
+- 仅LUT：真实输入→原生Filter(暖暗LUT 100%，无额外色彩校正)→像塑预览。
+- 完整：真实输入→原生Filter暖暗LUT→原生Bloom→自定义动态颗粒→像塑预览；旧自定义成像、Halation和RenderChainProbe关闭。
+- 静态图取各自像塑原生MP4第15帧；动态完整预览为3.033秒/91帧/720x1280/30fps。
 
 参数事实：
 
-- 原生Filter：enabled=true、lutEnabled=true、intensity=1、externalIntensity=1、colorCorrEnabled=false。
-- LUT纹理：512x512、compression=None、mipmap=false、min/mag=Linear、wrap S/T/R=Clamp。
-- 旧链最终状态：自定义成像PostProcess、FilmProbe、Bloom、颗粒PostProcess、RenderChainProbe均enabled=false。
-- 处理前后每组reset后等待500ms，像塑原生录制2秒，提取第25帧；输出720x1280。
+- 原生Filter保存值：enabled=true、lutEnabled=true、LUT=1998_summer_warmdark_512、intensity=1、externalIntensity=1、colorCorrEnabled=false。
+- FilmProbe保存值：enabled/effectOn/grainOn/bloomOn=true，colorOn/halationOn=false；grainStrength=.20、grainSize=.90、bloomStrength=.10、freezeTime=false。
+- 运行时颗粒：strength=.200000003、size=.899999976，Clock .825→1.389。
+- 运行时Bloom：enabled=true、intensity=.11、threshold=.72、softKnee=.10、diffuse=2.2、clamp=3、fastMode=true。
+- 成像材质MD5 deb3d1fa2200383b71eba748349acf4a；颗粒材质MD5 bfb2f3756ce7fb9f45e83deb56624b40；两者compile_state=succeeded，OTSC exit0。

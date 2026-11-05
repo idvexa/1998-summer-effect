@@ -1,8 +1,18 @@
 # 《1998年的夏天》变更记录
 
-同步任务：2026-11-05-lut-import-preview · 2026-11-05（Asia/Singapore）
+同步任务：2026-11-05-lut-optics-runtime-test · 2026-11-05（Asia/Singapore）
 
 编译、运行、视觉观察和用户验收分开记录；历史回填不视为本轮重测。
+
+## 2026-11-05 · 2026-11-05-lut-optics-runtime-test
+
+从chatgpt/lut-optics-test建立独立像塑工程，完成LUT、动态颗粒和Bloom的原生保存、关闭重开、三态同源渲染及3秒动态预览测试。三模块均有实际运行证据；未改算法。
+
+版本：LUT + 光学模块独立运行测试（不构成V0.3或最终画质版本）；未升级产品版本；新增独立运行测试工程状态、实际渲染证据和记录。
+
+- `Assets/main.scene / Assets/main.scene.extra / effect.dyehpj / Assets/*.extra`：在独立副本中由像塑原生保存并关闭重开；保留分支既定LUT+颗粒+Bloom配置，序列化运行时资源元数据。；原因：验证Git分支配置在新路径中经原生保存后仍能真实运行，不依赖历史编译记录。；测试：重开后保存标志干净；材质编译succeeded、OTSC退出码0；运行时颗粒时钟递增，Bloom getter与LUT画面差异均存在。。
+- `docs/evidence/lut-optics-test-20261105/`：保存同源原图、仅LUT、LUT+颗粒+Bloom的720x1280原生录制解码帧、三联图、3秒完整预览和颗粒/Bloom隔离证据。；原因：提供可复核的实际像塑输出，证明三个模块参与最终渲染。；测试：原图vs LUT RGB MAD 17.355；LUT vs完整2.596；Bloom隔离2.321；完整时域MAD0.1241，颗粒隔离0.0859，均高于仅LUT控制0.0452。。
+- `docs/LUT_OPTICS_TEST_RESULT_20261105.md / 三份核心记录 / docs/records/tasks/2026-11-05-lut-optics-runtime-test.json`：登记实际参数、执行顺序、编译与运行结果、证据格式限制和未验证项。；原因：让GitHub状态与独立像塑工程实测一致，区分运行通过和最终画质验收。；测试：由project_sync统一生成核心记录并执行check；最终结果以本轮检查输出为准。。
 
 ## 2026-11-05 · 2026-11-05-lut-import-preview
 

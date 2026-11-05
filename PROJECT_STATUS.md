@@ -1,18 +1,19 @@
 # 《1998年的夏天》项目状态
 
-同步任务：2026-11-05-lut-import-preview · 2026-11-05（Asia/Singapore）
+同步任务：2026-11-05-lut-optics-runtime-test · 2026-11-05（Asia/Singapore）
 
-当前版本：LUT 独立测试副本（不构成V0.3或最终画质验收）
+当前版本：LUT + 光学模块独立运行测试（不构成V0.3或最终画质版本）
 
-当前状态：活动工程E:/XiangsuProjects/1998-Summer-LUT-Test-20261105/LUT-Test；像塑原生保存干净。用户 LUT 100%启用，旧自定义成像/Bloom/颗粒/诊断链关闭。
+当前状态：活动测试工程E:/XiangsuProjects/1998-Summer-LUT-Optics-Test-20261105/LUT-Optics-Test，分支codex/lut-optics-test-run；像塑原生保存并关闭重开后is_saved=true、is_changed=false、scene_dirty=false。LUT、颗粒、Bloom启用，旧自定义成像与Halation关闭。
 
-本次范围：只导入并验证附件 LUT、生成实际处理前后对比、保存和同步；不重新开发算法、不继续暖暗候选调校、不发布。
+本次范围：仅验证提交f38ddbc0的LUT+颗粒+Bloom配置，保存独立副本并同步证据；不重新设计胶片算法、不增加功能、不覆盖原工程、不发布。
 
 ## 已实际验证
 
-- [LUT导入与原生绑定] 用户512x512 LUT已导入为Texture2D并由原生Filter以100%强度运行；无额外原生色彩校正。；证据：docs/evidence/lut-preview-20261105/report.json
-- [像塑实际预览差异] 处理前后由像塑实际渲染并录制；同源帧存在清晰且可测差异，未用AI生成或离线LUT脚本代替。；证据：docs/evidence/lut-preview-20261105/renders/00_before_bypass.png, docs/evidence/lut-preview-20261105/renders/01_after_lut.png, docs/evidence/lut-preview-20261105/renders/02_before_after_comparison.png
-- [工程保存] 独立副本原生保存成功；保存后Filter绑定回读正确，is_changed=false、scene_dirty=false。；证据：docs/evidence/lut-preview-20261105/report.json
+- [LUT实际渲染] 同一真实街景输入中，原图与仅LUT存在清晰且可测差异；没有使用AI图片或离线LUT脚本代替像塑输出。；证据：docs/evidence/lut-optics-test-20261105/renders/00-original-frame15.png, docs/evidence/lut-optics-test-20261105/renders/01-lut-only-frame15.png, docs/evidence/lut-optics-test-20261105/metrics.json
+- [动态颗粒实际运行] freezeTime=false；保存关闭重开后颗粒时钟递增，3秒完整预览和颗粒隔离录制的连续帧变化高于仅LUT控制。；证据：docs/evidence/lut-optics-test-20261105/video/02-lut-grain-bloom-3s.mp4, docs/evidence/lut-optics-test-20261105/analysis/grain-only.mp4, docs/evidence/lut-optics-test-20261105/metrics.json
+- [Bloom实际运行] 运行时Bloom getter回读启用和实际参数；Bloom隔离画面相对仅LUT存在非零可测差异。；证据：docs/evidence/lut-optics-test-20261105/analysis/bloom-only-frame15.png, docs/evidence/lut-optics-test-20261105/analysis/bloom-only.mp4, docs/evidence/lut-optics-test-20261105/metrics.json
+- [原生保存关闭重开和编译运行] 独立工程经像塑原生保存、关闭、最近项目重开后状态干净；两份材质编译succeeded，OTSC退出码0，并再次取得运行时值。；证据：docs/evidence/lut-optics-test-20261105/metrics.json, docs/LUT_OPTICS_TEST_RESULT_20261105.md
 
 ## 仅代码实现
 
@@ -20,21 +21,22 @@
 
 ## 尚未验证
 
-- [手机性能与最终画质] 本轮只验证桌面像塑预览和LUT链路；没有手机设备，不宣称手机性能或最终视觉目标验收通过。
+- [手机端性能与资源] 未连接测试手机；桌面720x1280、30fps录制信息不能证明手机实时性能、资源消耗或显示一致性。
 
 ## 存在问题
 
-- [采集格式限制] 原尺寸PNG来自像塑原生有损MP4的解码帧，不是无损GPU截图；像塑预览对横幅原图进行了9:16中心裁切。；证据：docs/evidence/lut-preview-20261105/report.json
+- [证据采集格式与验收范围] PNG来自像塑原生有损MP4的无损解码帧，不是无损GPU读回；本轮单街景运行测试不等于多场景或最终视觉验收。；证据：docs/evidence/lut-optics-test-20261105/metrics.json
 
 ## 未解决问题
 
-- 本轮没有人物肤色、动态颗粒、光学模块或多场景回归；它们不在用户当前LUT导入任务范围。
-- 未连接手机，移动端性能与显示一致性未测试。
-- LUT结果是否达到最终千禧年暖暗油画胶片标准仍需用户画质验收。
+- 没有手机设备，不能报告手机端性能通过。
+- PNG上游为有损录制，不是无损GPU读回。
+- 本轮只按当前指令测试一张真实街景；人物肤色、室内和其他场景画质未复测。
+- 模块实际生效不代表最终千禧年暖暗油画胶片画质已获用户验收。
 
 ## 下一步与优先级
 
-- 等待用户确认这张LUT实际前后对比；不自动恢复旧算法开发或发布。
+- 等待ChatGPT和用户核查GitHub分支中的实际图像、视频和参数；不自动合并主分支、不继续算法开发、不发布。
 
 ## 同步与审计
 

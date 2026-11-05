@@ -1,0 +1,136 @@
+{
+  "task": "LUT + dynamic grain + Bloom runtime test",
+  "date": "2026-11-05",
+  "project": "E:/XiangsuProjects/1998-Summer-LUT-Optics-Test-20261105/LUT-Optics-Test",
+  "git_start": "f38ddbc0ca519d6df3cdb32a74346d212cbf3ee3",
+  "xiangsu": {
+    "version": "9.7.6",
+    "mcp_instance": 2,
+    "generation": "11356-1793876400380",
+    "saved_after_reopen": true,
+    "scene_dirty_after_reopen": false
+  },
+  "input": {
+    "description": "同一张真实街景照片（新小岩街景）",
+    "source_path_at_test_time": "E:/XiangsuProjects/1998-Summer-ReleaseCandidate-20261105/Summer-Test/docs/evidence/visual-tuning-20261105/inputs/shinkoiwa-original.jpg",
+    "bytes": 726931,
+    "sha256": "6d618f94999b42de72aa90ad693ca9601598ee6e849da912302c0e7231dcf098",
+    "ai_generated": false
+  },
+  "saved_configuration": {
+    "native_filter": {
+      "enabled": true,
+      "lut_enabled": true,
+      "lut": "1998_summer_warmdark_512",
+      "intensity": 1.0,
+      "external_intensity": 1.0,
+      "color_correction_enabled": false
+    },
+    "legacy_custom_imaging_post_process_enabled": false,
+    "film_probe": {
+      "enabled": true,
+      "effect_on": true,
+      "color_on": false,
+      "grain_on": true,
+      "bloom_on": true,
+      "halation_on": false,
+      "grain_strength": 0.2,
+      "grain_size": 0.9,
+      "bloom_strength": 0.1,
+      "freeze_time": false
+    },
+    "native_bloom_post_process_enabled": true,
+    "custom_grain_post_process_enabled": true,
+    "render_chain_probe_enabled": false
+  },
+  "runtime_observation_after_native_save_close_reopen": {
+    "film_material": {
+      "color_strength": 0.0,
+      "exposure": 0.0,
+      "halation_strength": 0.0
+    },
+    "grain_material": {
+      "strength": 0.200000003,
+      "size": 0.899999976,
+      "clock_first": 0.825,
+      "clock_later": 1.389,
+      "clock_increased": true
+    },
+    "bloom": {
+      "enabled": true,
+      "intensity": 0.11,
+      "threshold": 0.72,
+      "soft_knee": 0.1,
+      "diffuse": 2.2,
+      "clamp": 3.0,
+      "fast_mode": true
+    }
+  },
+  "compile_and_runtime": {
+    "imaging_material_md5": "deb3d1fa2200383b71eba748349acf4a",
+    "imaging_material_sha256": "b16be16b2ac2a6030825d390e59080d93210cba2ea5d054444acc4d85f233558",
+    "imaging_compile_state": "succeeded",
+    "grain_material_md5": "bfb2f3756ce7fb9f45e83deb56624b40",
+    "grain_material_sha256": "173a76d532cc019c3439c0cf118cb78d80954ddf998d684594b5203e690a3729",
+    "grain_compile_state": "succeeded",
+    "otsc_exit_code": 0,
+    "otsc_stdout_errors": false,
+    "otsc_stderr_errors": false
+  },
+  "captures": {
+    "format_note": "PNG 是像塑原生 MP4 的无损解码帧；上游 MP4 为有损编码，不是无损 GPU 读回。所有画面均为 720x1280，未缩放、未裁剪、未离线套 LUT。",
+    "static_frame_index": 15,
+    "original": "renders/00-original-frame15.png",
+    "lut_only": "renders/01-lut-only-frame15.png",
+    "lut_grain_bloom": "renders/02-lut-grain-bloom-frame15.png",
+    "comparison": "renders/comparison-original-lut-full.png",
+    "dynamic_video": {
+      "path": "video/02-lut-grain-bloom-3s.mp4",
+      "width": 720,
+      "height": 1280,
+      "fps": 30.0,
+      "frames": 91,
+      "duration_seconds": 3.033333333333333
+    }
+  },
+  "static_metrics": {
+    "original_vs_lut_only": {
+      "rgb_mad": 17.355,
+      "psnr_db": 22.664,
+      "pixels_above_2_ratio": 0.9914,
+      "mean_bgr_delta": [-22.9, -15.64, -13.47]
+    },
+    "lut_only_vs_full": {
+      "rgb_mad": 2.596,
+      "psnr_db": 37.781,
+      "pixels_above_2_ratio": 0.5868
+    },
+    "lut_only_vs_bloom_only": {
+      "rgb_mad": 2.321,
+      "psnr_db": 38.133,
+      "pixels_above_2_ratio": 0.5027,
+      "mean_bgr_delta": [1.88, 1.99, 2.02]
+    }
+  },
+  "temporal_metrics": {
+    "lut_only": {
+      "consecutive_frame_luma_mad": 0.0452,
+      "mean_pixel_temporal_stddev": 0.4415
+    },
+    "lut_grain_bloom": {
+      "consecutive_frame_luma_mad": 0.1241,
+      "mean_pixel_temporal_stddev": 0.7873
+    },
+    "grain_only": {
+      "consecutive_frame_luma_mad": 0.0859
+    }
+  },
+  "conclusions": {
+    "lut_participates": true,
+    "dynamic_grain_participates": true,
+    "bloom_participates": true,
+    "native_save_close_reopen_runtime_verified": true,
+    "mobile_performance_verified": false,
+    "final_visual_acceptance_verified": false
+  }
+}

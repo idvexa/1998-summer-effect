@@ -570,6 +570,24 @@
   },
   {
     "guid": {
+      "a": "a65fba45-8a0e-316d-5e6e-74527ce4284c",
+      "b": ""
+    },
+    "objGuid": "Guid(4784792798163392666, 130278345441234055)",
+    "extraType": "UserComponentEditor",
+    "name": "RenderChainProbe",
+    "version": "0.1.0",
+    "rttiType": "RenderChainProbe",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.1.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "resGuid": "4e3675a9-37c6-f3c7-fec7-0a131c541b32"
+  },
+  {
+    "guid": {
       "a": "f44f2741-56c2-6b85-76c5-0a47cc92b93b",
       "b": ""
     },
@@ -865,23 +883,5 @@
     "postProcessList": [
       13
     ]
-  },
-  {
-    "guid": {
-      "a": "a65fba45-8a0e-316d-5e6e-74527ce4284c",
-      "b": ""
-    },
-    "objGuid": "Guid(4784792798163392666, 130278345441234055)",
-    "extraType": "UserComponentEditor",
-    "name": "RenderChainProbe",
-    "version": "0.1.0",
-    "rttiType": "RenderChainProbe",
-    "editable": true,
-    "_lazyUpgrateVersion": "0.1.0",
-    "extendedInfo": {
-      "isVisibleInInspector": true,
-      "expanded": true
-    },
-    "resGuid": "4e3675a9-37c6-f3c7-fec7-0a131c541b32"
   }
 ]

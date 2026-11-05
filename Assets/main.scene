@@ -322,7 +322,7 @@ entities:
             grainMaterial: {localId: 1, path: 1f54fcf7-1512-2b2c-2e87-8513a89bc270--1f54fcf7-1512-2b2c-2e87-8513a89bc270.material}
             grainOn: true
             grainSize: 0.9
-            grainStrength: 0.20
+            grainStrength: 0.2
             halationOn: false
             halationStrength: 0.2
             material: {localId: 1, path: 6142ca8a-3ca0-65a6-e047-59897a5b55f3--6142ca8a-3ca0-65a6-e047-59897a5b55f3.material}

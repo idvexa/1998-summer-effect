@@ -7,7 +7,6 @@
     "extraType": "ResItemMaterialOmtl",
     "name": "1998胶片颗粒",
     "version": "0.6.0",
-    "rttiType": "Material",
     "authorizationInfo": "",
     "extendedInfo": {
       "isVisibleInInspector": true,
@@ -16,7 +15,6 @@
     },
     "objGuid": "",
     "references": [],
-    "skinObjGuid": "Guid(5137711150883227346, 8531447814310327945)",
     "currAuslVersion": "1.0.0"
   }
 ]

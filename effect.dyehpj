@@ -1,6 +1,6 @@
 {
   "name": "未命名",
-  "lastModified": "Thu, 05 Nov 2026 10:17:34 GMT",
+  "lastModified": "Thu, 05 Nov 2026 11:01:33 GMT",
   "version": "9.7.6",
   "toolName": "Douyin AR",
   "renderNames": {
@@ -69,8 +69,8 @@
     "62": "Layer 62",
     "63": "Layer 63"
   },
-  "durationToCreate": 165425785,
-  "durationCreation": 85662955,
+  "durationToCreate": 168064464,
+  "durationCreation": 86254682,
   "durationBackground": 75195832,
   "effectHint": "",
   "templateID": "",
