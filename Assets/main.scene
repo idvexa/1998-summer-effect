@@ -156,7 +156,7 @@ entities:
           guid: {a: 5311201559467222925, b: 5527825836774371514}
           properties:
             __class: Map
-            _lutTexture: {localId: 1, path: 00000000-0000-0000-0000-000000000026--00000000-0000-0000-0000-000000000026.png}
+            _lutTexture: {localId: 1, path: c42d034b-127d-9021-aad3-50b382ea9df6--c42d034b-127d-9021-aad3-50b382ea9df6.png}
             brightness: 0
             colorCorrEnabled: false
             contrast: 0
@@ -167,7 +167,7 @@ entities:
             saturation: 0
             temperature: 0
             tint: 0
-        enabled: false
+        enabled: true
         className: !<str> Filter
     layer: 0
   - __class: Entity
@@ -298,7 +298,7 @@ entities:
                   _material: {localId: 1, path: 6142ca8a-3ca0-65a6-e047-59897a5b55f3--6142ca8a-3ca0-65a6-e047-59897a5b55f3.material}
                   enabled: true
                   pCustomMesh: {localId: 1, path: 00000000-0000-0000-0000-0000001234ff}
-        enabled: true
+        enabled: false
         className: !<str> PostProcess
       - __class: DynamicComponent
         name: !<str> ""
@@ -311,24 +311,24 @@ entities:
             __class: Map
             bloomHost: {localId: 10}
             bloomOn: true
-            bloomStrength: 0.22
+            bloomStrength: 0.1
             colorOn: true
             colorStrength: 1
             diagnosticMode: 0
             effectOn: true
-            exposure: 0.05
-            freezeTime: true
+            exposure: 0
+            freezeTime: false
             glowScale: 1
             grainMaterial: {localId: 1, path: 1f54fcf7-1512-2b2c-2e87-8513a89bc270--1f54fcf7-1512-2b2c-2e87-8513a89bc270.material}
             grainOn: true
-            grainSize: 1
-            grainStrength: 0.6
+            grainSize: 0.9
+            grainStrength: 0.38
             halationOn: true
-            halationStrength: 0.35
+            halationStrength: 0.2
             material: {localId: 1, path: 6142ca8a-3ca0-65a6-e047-59897a5b55f3--6142ca8a-3ca0-65a6-e047-59897a5b55f3.material}
             profile: false
             strength: 1
-        enabled: true
+        enabled: false
         className: !<str> f2aa49b7-d98e-3195-528b-626cae11c167
       - __class: DynamicComponent
         name: !<str> ""
@@ -345,8 +345,8 @@ entities:
             colorGain: 3
             grain: {localId: 1, path: 1f54fcf7-1512-2b2c-2e87-8513a89bc270--1f54fcf7-1512-2b2c-2e87-8513a89bc270.material}
             imaging: {localId: 1, path: 6142ca8a-3ca0-65a6-e047-59897a5b55f3--6142ca8a-3ca0-65a6-e047-59897a5b55f3.material}
-            report: false
-        enabled: true
+            report: true
+        enabled: false
         className: !<str> 4e3675a9-37c6-f3c7-fec7-0a131c541b32
     layer: 0
   - __class: Entity
@@ -443,7 +443,7 @@ entities:
                   pBloomIntensity: 0.242
                   pBloomSoftknee: 0.15
                   pBloomThreshold: 0.88
-        enabled: true
+        enabled: false
         className: !<str> PostProcess
     layer: 0
   - __class: Entity
@@ -533,7 +533,7 @@ entities:
                   _material: {localId: 1, path: 1f54fcf7-1512-2b2c-2e87-8513a89bc270--1f54fcf7-1512-2b2c-2e87-8513a89bc270.material}
                   enabled: true
                   pCustomMesh: {localId: 1, path: 00000000-0000-0000-0000-0000001234ff}
-        enabled: true
+        enabled: false
         className: !<str> PostProcess
     layer: 0
 visible: true

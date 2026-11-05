@@ -1,8 +1,18 @@
 # 《1998年的夏天》变更记录
 
-同步任务：2026-11-05-warm-dark-candidate-interrupted · 2026-11-05（Asia/Singapore）
+同步任务：2026-11-05-lut-import-preview · 2026-11-05（Asia/Singapore）
 
 编译、运行、视觉观察和用户验收分开记录；历史回填不视为本轮重测。
+
+## 2026-11-05 · 2026-11-05-lut-import-preview
+
+在独立像塑测试副本中导入用户提供的暖暗 LUT，关闭旧算法链避免叠加，完成同源真实预览前后对比并保存工程。
+
+版本：LUT 独立测试副本（不构成V0.3或最终画质验收）；未升级正式产品版本；新增独立 LUT 测试副本和实际预览证据。。
+
+- `Assets/1998_summer_warmdark_512.png / Assets/main.scene / effect.dyehpj`：导入512x512用户LUT，绑定现有原生Filter；设为无压缩、无mipmap、Linear、Clamp；强度1，关闭额外色彩校正和旧处理链。；原因：按用户要求仅验证附件 LUT，并防止旧算法叠加影响判断。；测试：官方MCP导入和绑定成功；保存后回读Filter仍绑定该LUT，工程is_changed=false、scene_dirty=false。。
+- `docs/evidence/lut-preview-20261105/`：保存处理前、LUT处理后原生720x1280解码帧、并排对比图、两段像塑原生预览录制和参数报告。；原因：提供可复核的实际处理前后画面。；测试：同一静态实拍输入、相同预览取景；RGB通道MAE为13.493/15.656/22.914，变化像素比例0.99928。。
+- `PROJECT_MASTER.md / PROJECT_STATUS.md / CHANGELOG.md / docs/records/tasks/2026-11-05-lut-import-preview.json`：把本轮独立LUT测试状态、参数、证据和限制同步到既有项目信息系统。；原因：保持GitHub与实际工程状态一致。；测试：由既有project_sync工具生成并执行一致性检查；结果以本轮check输出为准。。
 
 ## 2026-11-05 · 2026-11-05-warm-dark-candidate-interrupted
 

@@ -70,18 +70,19 @@ Kodak Portra 400研究保留为明暗、色彩、肤色与胶片成像的技术�
 
 ## 当前实现快照
 
-同步任务：2026-11-05-warm-dark-candidate-interrupted · 2026-11-05（Asia/Singapore）
+同步任务：2026-11-05-lut-import-preview · 2026-11-05（Asia/Singapore）
 
-实现版本：暖暗胶片候选开发中（非最终版，未验收）。当前根E:/XiangsuProjects/1998-Summer-ReleaseCandidate-20261105/Summer-Test，codex/warm-dark-release-candidate；基于9252fac诊断快照独立另存。当前is_saved=true/is_changed=true/scene_dirty=true，内存候选参数未原生保存；桌面Esc后停止输入。GitHub候选同步尚未执行。
+实现版本：LUT 独立测试副本（不构成V0.3或最终画质验收）。活动工程E:/XiangsuProjects/1998-Summer-LUT-Test-20261105/LUT-Test；像塑原生保存干净。用户 LUT 100%启用，旧自定义成像/Bloom/颗粒/诊断链关闭。
 
 执行顺序：
 
-- 复用成像10001→原生Bloom10002→颗粒10003；成像含sRGB解码、局部Halation、曝光、明暗/颜色/肤色/色域、编码。
-- 不生成场景内容、不加装饰；各模块开关独立保留。
+- 真实静态街景输入→像塑预览。
+- 处理前：原生Filter关闭，旧五组件关闭。
+- 处理后：真实输入→原生Filter(用户LUT 100%，无额外校色)→像塑预览；旧五组件保持关闭。
 
 参数事实：
 
-- 候选代码默认strength1/color1/exposure-.32/grain.42/size.9/bloom.14/halo.45/glowScale1、freezeTime=false；当前内存静态测试freezeTime=true、探针report=true/boost=false，未保存。
-- Bloom请求intensity .154/threshold .72/softKnee .10/diffuse2.2/clamp3；GPU内部域未验证。
-- 颗粒24Hz、fine/低频.86/.14、chroma .018、系数.075；候选动态未录制。
-- 最新tone：t=.18*(x/.18)^1.08；t=mix(x*1.23,t,smoothstep(0,.045,x))；输出t/(1+.32*t)。首轮toe是t*(.88+.12*(1-exp(-t/.020)))，图仅对应首轮。
+- 原生Filter：enabled=true、lutEnabled=true、intensity=1、externalIntensity=1、colorCorrEnabled=false。
+- LUT纹理：512x512、compression=None、mipmap=false、min/mag=Linear、wrap S/T/R=Clamp。
+- 旧链最终状态：自定义成像PostProcess、FilmProbe、Bloom、颗粒PostProcess、RenderChainProbe均enabled=false。
+- 处理前后每组reset后等待500ms，像塑原生录制2秒，提取第25帧；输出720x1280。

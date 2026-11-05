@@ -1,0 +1,32 @@
+[
+  {
+    "guid": {
+      "a": "c42d034b-127d-9021-aad3-50b382ea9df6",
+      "b": ""
+    },
+    "extraType": "ResItemPNGImage",
+    "name": "1998_summer_warmdark_512",
+    "version": "0.2.0",
+    "rttiType": "Texture",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "compressionType": 2,
+    "compressQuality": 0,
+    "compressMaxResolution": 1024,
+    "enableMipmap": false,
+    "filterMin": 1,
+    "filterMag": 1,
+    "filterMipmap": 0,
+    "wrapModeS": 1,
+    "wrapModeT": 1,
+    "wrapModeR": 1,
+    "premultiplyAlpha": false,
+    "objGuid": "",
+    "resourceFilePath": "E:/XiangsuProjects/1998-Summer-LUT-Test-20261105/LUT-Test/docs/evidence/lut-import-20261105/package/1998_summer_warmdark_512.png",
+    "references": []
+  }
+]

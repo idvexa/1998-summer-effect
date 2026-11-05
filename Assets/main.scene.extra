@@ -191,7 +191,7 @@
     "version": "0.5.0",
     "rttiType": "Filter",
     "editable": true,
-    "_lazyUpgrateVersion": "0.0.0",
+    "_lazyUpgrateVersion": "0.5.0",
     "extendedInfo": {
       "isVisibleInInspector": true,
       "expanded": true

@@ -14,15 +14,15 @@ export class FilmProbe extends APJS.BasicScriptComponent {
   @serializeProperty @slider(0,1,0.05) @tooltip("负片启发式色彩响应强度；保护中性灰与肤色。")
   colorStrength: number = 1;
   @serializeProperty @slider(-1,1,0.05) @tooltip("曝光补偿，单位为档。")
-  exposure: number = -0.32;
+  exposure: number = 0;
   @serializeProperty @slider(0,1,0.05) @tooltip("末端动态颗粒强度。")
-  grainStrength: number = 0.42;
+  grainStrength: number = 0.38;
   @serializeProperty @slider(0.6,1.8,0.1) @tooltip("颗粒尺度，按当前输出像素计算。")
   grainSize: number = 0.9;
   @serializeProperty @slider(0,1,0.05) @tooltip("中性光学泛光；仅扩散明亮区域。")
-  bloomStrength: number = 0.14;
+  bloomStrength: number = 0.10;
   @serializeProperty @slider(0,1,0.05) @tooltip("高光外缘的暖色晕染强度。")
-  halationStrength: number = 0.45;
+  halationStrength: number = 0.20;
   @serializeProperty @slider(0.5,2,0.1) @tooltip("光晕尺度；同时调节窄晕染与宽泛光。")
   glowScale: number = 1;
 
@@ -93,5 +93,6 @@ export class FilmProbe extends APJS.BasicScriptComponent {
     }
   }
 }
+
 
 

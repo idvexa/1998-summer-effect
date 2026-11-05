@@ -1,0 +1,64 @@
+{
+  "task_id": "2026-11-05-lut-import-preview",
+  "source_project": "E:/XiangsuProjects/1998-Summer-ReleaseCandidate-20261105/Summer-Test",
+  "test_project": "E:/XiangsuProjects/1998-Summer-LUT-Test-20261105/LUT-Test",
+  "source_project_overwritten": false,
+  "input": {
+    "kind": "real_still_photo",
+    "path": "E:/XiangsuProjects/1998-Summer-ReleaseCandidate-20261105/Summer-Test/docs/evidence/visual-tuning-20261105/inputs/shinkoiwa-original.jpg",
+    "preview_crop_note": "像塑将1920x1280横幅素材中心裁切到9:16预览；处理前后使用同一输入和同一取景。"
+  },
+  "lut": {
+    "package": "C:/Users/32440/Downloads/1998_summer_WarmDark_LUT_V1.zip",
+    "package_sha256": "b28a4a9dd53584fe5634af5f7d547d628acddade05d73b67a9f83b0e0b5861a",
+    "source_name": "1998_summer_warmdark_512.png",
+    "project_asset": "Assets/1998_summer_warmdark_512.png",
+    "format": "PNG Texture2D",
+    "dimensions": [512, 512],
+    "layout": "8x8 Hald CLUT",
+    "compression": "None",
+    "mipmap": false,
+    "filter": "Linear",
+    "wrap": "Clamp"
+  },
+  "pipeline": [
+    "真实静态输入",
+    "像塑原生 Filter：enabled=true，lutEnabled=true，intensity=1，externalIntensity=1，colorCorrEnabled=false",
+    "像塑预览输出"
+  ],
+  "disabled_in_final_test": [
+    "旧自定义成像 PostProcess",
+    "FilmProbe 控制脚本",
+    "旧原生 Bloom",
+    "旧自定义颗粒 PostProcess",
+    "RenderChainProbe 诊断脚本"
+  ],
+  "capture": {
+    "method": "像塑官方 MCP 调用 VESDK record_preview_video_mp4；每组 reset 后等待500ms，录制2秒，提取第25帧",
+    "frame_size": [720, 1280],
+    "comparison_size": [1440, 1332],
+    "post_capture_resize": false,
+    "post_capture_crop": false,
+    "extra_color_grading": false,
+    "limitation": "PNG来自像塑原生有损MP4的解码帧，不是无损GPU读回。"
+  },
+  "difference": {
+    "mean_absolute_difference_rgb_8bit": [13.493, 15.656, 22.914],
+    "mean_absolute_difference_all_channels_8bit": 17.355,
+    "changed_pixel_ratio": 0.99928
+  },
+  "artifacts": {
+    "before_png": "docs/evidence/lut-preview-20261105/renders/00_before_bypass.png",
+    "after_png": "docs/evidence/lut-preview-20261105/renders/01_after_lut.png",
+    "comparison_png": "docs/evidence/lut-preview-20261105/renders/02_before_after_comparison.png",
+    "before_mp4": "docs/evidence/lut-preview-20261105/renders/00_before_bypass.mp4",
+    "after_mp4": "docs/evidence/lut-preview-20261105/renders/01_after_lut.mp4"
+  },
+  "verification": {
+    "lut_import": "passed",
+    "native_filter_binding": "passed",
+    "actual_preview_render": "passed",
+    "saved_clean": true,
+    "mobile_performance": "not_tested"
+  }
+}

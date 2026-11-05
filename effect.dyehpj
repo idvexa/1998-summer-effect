@@ -1,6 +1,6 @@
 {
   "name": "未命名",
-  "lastModified": "Thu, 05 Nov 2026 06:39:40 GMT",
+  "lastModified": "Thu, 05 Nov 2026 10:17:34 GMT",
   "version": "9.7.6",
   "toolName": "Douyin AR",
   "renderNames": {
@@ -69,9 +69,9 @@
     "62": "Layer 62",
     "63": "Layer 63"
   },
-  "durationToCreate": 152351038,
-  "durationCreation": 72588208,
-  "durationBackground": 66819014,
+  "durationToCreate": 165425785,
+  "durationCreation": 85662955,
+  "durationBackground": 75195832,
   "effectHint": "",
   "templateID": "",
   "overwriteBuiltinGAN": 1,
@@ -88,15 +88,15 @@
   "projectID": "7e638477-ac9d-d77c-0fb0-f121e606ee11",
   "isNewCreatedProject": true,
   "preUpgradeVersion": "9.7.6",
-  "previewProjID": "40887304-6f5b-862a-1a0e-ccb7c3364f67",
+  "previewProjID": "cbdd1312-729d-0a2f-c298-e8d74a8f150e",
   "templateName": "",
   "soundStartTime": 0,
   "soundEndTime": 0,
   "LastVideoInput": {
     "type": "preview_localmedia",
-    "name": "E:\\XiangsuProjects\\1998-Summer-QA-20261104\\Outputs\\Inputs\\4.png",
-    "index": 89,
-    "resourceUrl": "E:\\XiangsuProjects\\1998-Summer-QA-20261104\\Outputs\\Inputs\\4.png"
+    "name": "E:\\XiangsuProjects\\1998-Summer-ReleaseCandidate-20261105\\Summer-Test\\docs\\evidence\\visual-tuning-20261105\\inputs\\shinkoiwa-original.jpg",
+    "index": 91,
+    "resourceUrl": "E:\\XiangsuProjects\\1998-Summer-ReleaseCandidate-20261105\\Summer-Test\\docs\\evidence\\visual-tuning-20261105\\inputs\\shinkoiwa-original.jpg"
   },
   "selectedIdList": [
     "amz:Guid(5235766738323728026, 17248936664971851656)"
