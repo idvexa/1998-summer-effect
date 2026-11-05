@@ -1,8 +1,18 @@
 # 《1998年的夏天》变更记录
 
-同步任务：2026-11-05-c1-unification-delivery · 2026-11-05（Asia/Singapore）
+同步任务：2026-11-05-render-chain-diagnostic · 2026-11-05（Asia/Singapore）
 
 编译、运行、视觉观察和用户验收分开记录；历史回填不视为本轮重测。
+
+## 2026-11-05 · 2026-11-05-render-chain-diagnostic
+
+原生C1冷打开后实际渲染通过；四模块最终贡献可测，动态颗粒递增并有连续帧控制。保留原尺寸视频/PNG及参考原件。用户随后授权连续三阶段开发，诊断快照保留作为新任务起点。
+
+版本：C1 / 渲染链路诊断快照（无画质升级）；未改变产品版本；诊断结果与用户视觉参考归档。
+
+- `Assets/Scripts/RenderChainProbe.ts / Assets/main.scene及extra`：添加独立运行getter与临时强化探针，原生绑定保存；最终boost/report=false；原因：检验实际参数及强化响应，保留原算法；测试：MCP脚本编译succeeded、OTSC exit0；只读探针前后MAE=0；原FilmProbe/材质不变。
+- `docs/evidence/render-chain-diagnostic-20261105/ / tools/analyze_render_chain.py`：收录原生录制、原尺寸解码PNG、参数日志、静态与时域指标；原因：证明真实输入上的实际贡献；测试：正常vs旁路MAE7.38764；强化vs正常16.89567；四消融非零；动态时钟递增。
+- `docs/visual-standards/ / docs/MASTER_BASE.md / README.md / AGENTS.md / docs/SYNC_WORKFLOW.md / docs/RENDER_CHAIN_DIAGNOSTIC_REPORT.md`：标注AI概念参考，登记八项标准、活动诊断位置、可复核方法和未验证项；原因：用户最终视觉参考与同步要求；测试：原附件字节归档；概念参考没有混入实拍输入/结果。
 
 ## 2026-11-05 · 2026-11-05-c1-unification-delivery
 

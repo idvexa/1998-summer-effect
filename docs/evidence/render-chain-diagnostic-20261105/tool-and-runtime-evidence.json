@@ -1,0 +1,1649 @@
+{
+  "initial_captures": {
+    "native_full": [
+      {
+        "executed": 4,
+        "failed": 0,
+        "skipped": 0,
+        "success": true,
+        "status": "success",
+        "results": [
+          {
+            "command_type": "reset_preview",
+            "status": "success",
+            "result": {
+              "success": true
+            }
+          },
+          {
+            "command_type": "wait",
+            "status": "success",
+            "result": {
+              "success": true,
+              "waited_ms": 1400
+            }
+          },
+          {
+            "command_type": "screenshot",
+            "status": "success",
+            "result": {
+              "base64": "<image attached>",
+              "mime_type": "image/jpeg"
+            }
+          },
+          {
+            "command_type": "record_preview_video_mp4",
+            "status": "success",
+            "result": {
+              "success": true,
+              "path": "E:/XiangsuProjects/1998-Summer-RenderDiag-20261105/RenderDiag-Test/docs/evidence/render-chain-diagnostic-20261105/renders/01_full_native.mp4",
+              "duration_ms": 2000,
+              "total_elapsed_ms": 2045,
+              "mime_type": "video/mp4"
+            }
+          }
+        ],
+        "_handoff": {
+          "revision": 1,
+          "mutation_revision": 1
+        }
+      }
+    ],
+    "bypass": [
+      {
+        "executed": 5,
+        "failed": 0,
+        "skipped": 0,
+        "success": true,
+        "status": "success",
+        "results": [
+          {
+            "command_type": "wait",
+            "status": "success",
+            "result": {
+              "success": true,
+              "waited_ms": 1400
+            }
+          },
+          {
+            "command_type": "record_preview_video_mp4",
+            "status": "success",
+            "result": {
+              "success": true,
+              "path": "E:/XiangsuProjects/1998-Summer-RenderDiag-20261105/RenderDiag-Test/docs/evidence/render-chain-diagnostic-20261105/renders/00_hard_bypass.mp4",
+              "duration_ms": 2000,
+              "total_elapsed_ms": 2033,
+              "mime_type": "video/mp4"
+            }
+          },
+          {
+            "command_type": "reset_preview",
+            "status": "success",
+            "result": {
+              "success": true
+            }
+          },
+          {
+            "command_type": "wait",
+            "status": "success",
+            "result": {
+              "success": true,
+              "waited_ms": 1400
+            }
+          },
+          {
+            "command_type": "record_preview_video_mp4",
+            "status": "success",
+            "result": {
+              "success": true,
+              "path": "E:/XiangsuProjects/1998-Summer-RenderDiag-20261105/RenderDiag-Test/docs/evidence/render-chain-diagnostic-20261105/renders/00_hard_bypass_repeat.mp4",
+              "duration_ms": 2000,
+              "total_elapsed_ms": 2035,
+              "mime_type": "video/mp4"
+            }
+          }
+        ],
+        "_handoff": {
+          "revision": 1,
+          "mutation_revision": 4
+        }
+      }
+    ],
+    "full_with_readonly_probe": [
+      {
+        "executed": 3,
+        "failed": 0,
+        "skipped": 0,
+        "success": true,
+        "status": "success",
+        "results": [
+          {
+            "command_type": "reset_preview",
+            "status": "success",
+            "result": {
+              "success": true
+            }
+          },
+          {
+            "command_type": "wait",
+            "status": "success",
+            "result": {
+              "success": true,
+              "waited_ms": 1400
+            }
+          },
+          {
+            "command_type": "record_preview_video_mp4",
+            "status": "success",
+            "result": {
+              "success": true,
+              "path": "E:/XiangsuProjects/1998-Summer-RenderDiag-20261105/RenderDiag-Test/docs/evidence/render-chain-diagnostic-20261105/renders/01_full_probe_readonly.mp4",
+              "duration_ms": 2000,
+              "total_elapsed_ms": 2053,
+              "mime_type": "video/mp4"
+            }
+          }
+        ],
+        "_handoff": {
+          "revision": 1,
+          "mutation_revision": 11
+        }
+      }
+    ]
+  },
+  "cases": {
+    "03_no_color": {
+      "config": {
+        "name": "03_no_color",
+        "off": "colorOn"
+      },
+      "set": [
+        {
+          "executed": 1,
+          "failed": 0,
+          "skipped": 0,
+          "success": true,
+          "status": "success",
+          "results": [
+            {
+              "command_type": "set_component",
+              "status": "success",
+              "result": {
+                "componentType": "UserComponentEditor",
+                "guid": "c12",
+                "changes": [
+                  {
+                    "property": "effectOn",
+                    "oldValue": true,
+                    "newValue": true
+                  },
+                  {
+                    "property": "colorOn",
+                    "oldValue": true,
+                    "newValue": false
+                  },
+                  {
+                    "property": "grainOn",
+                    "oldValue": true,
+                    "newValue": true
+                  },
+                  {
+                    "property": "bloomOn",
+                    "oldValue": true,
+                    "newValue": true
+                  },
+                  {
+                    "property": "halationOn",
+                    "oldValue": true,
+                    "newValue": true
+                  }
+                ]
+              }
+            }
+          ],
+          "_handoff": {
+            "revision": 1,
+            "mutation_revision": 12
+          }
+        }
+      ],
+      "record": [
+        {
+          "executed": 2,
+          "failed": 0,
+          "skipped": 0,
+          "success": true,
+          "status": "success",
+          "results": [
+            {
+              "command_type": "wait",
+              "status": "success",
+              "result": {
+                "success": true,
+                "waited_ms": 1400
+              }
+            },
+            {
+              "command_type": "record_preview_video_mp4",
+              "status": "success",
+              "result": {
+                "success": true,
+                "path": "E:/XiangsuProjects/1998-Summer-RenderDiag-20261105/RenderDiag-Test/docs/evidence/render-chain-diagnostic-20261105/renders/03_no_color.mp4",
+                "duration_ms": 2000,
+                "total_elapsed_ms": 2045,
+                "mime_type": "video/mp4"
+              }
+            }
+          ],
+          "_handoff": {
+            "revision": 1,
+            "mutation_revision": 14
+          }
+        }
+      ],
+      "runtime_logs": [
+        [
+          {
+            "time": {},
+            "level": 2,
+            "level_name": "info",
+            "content": "[RenderChainProbe] {\"time\":3.697999954223633,\"boost\":false,\"color\":0,\"exposure\":0,\"halo\":0.3499999940395355,\"radius\":1,\"grain\":0.6000000238418579,\"size\":1,\"clock\":0,\"storedImagingMainTex\":false,\"storedGrainMainTex\":false,\"bloom\":{\"enabled\":true,\"intensity\":0.24200000000000002,\"threshold\":0.88,\"softKnee\":0.15,\"diffuse\":2.5,\"clamp\":3,\"fastMode\":true}}",
+            "tag": "INFO",
+            "env": "USER",
+            "location": {
+              "file": "AmazingProRuntime.js",
+              "line": 730
+            }
+          },
+          {
+            "time": {},
+            "level": 2,
+            "level_name": "info",
+            "content": "[RenderChainProbe] {\"time\":3.1430001258850098,\"boost\":false,\"color\":0,\"exposure\":0,\"halo\":0.3499999940395355,\"radius\":1,\"grain\":0.6000000238418579,\"size\":1,\"clock\":0,\"storedImagingMainTex\":false,\"storedGrainMainTex\":false,\"bloom\":{\"enabled\":true,\"intensity\":0.24200000000000002,\"threshold\":0.88,\"softKnee\":0.15,\"diffuse\":2.5,\"clamp\":3,\"fastMode\":true}}",
+            "tag": "INFO",
+            "env": "USER",
+            "location": {
+              "file": "AmazingProRuntime.js",
+              "line": 730
+            }
+          },
+          {
+            "time": {},
+            "level": 2,
+            "level_name": "info",
+            "content": "[RenderChainProbe] {\"time\":2.615999937057495,\"boost\":false,\"color\":0,\"exposure\":0,\"halo\":0.3499999940395355,\"radius\":1,\"grain\":0.6000000238418579,\"size\":1,\"clock\":0,\"storedImagingMainTex\":false,\"storedGrainMainTex\":false,\"bloom\":{\"enabled\":true,\"intensity\":0.24200000000000002,\"threshold\":0.88,\"softKnee\":0.15,\"diffuse\":2.5,\"clamp\":3,\"fastMode\":true}}",
+            "tag": "INFO",
+            "env": "USER",
+            "location": {
+              "file": "AmazingProRuntime.js",
+              "line": 730
+            }
+          },
+          {
+            "time": {},
+            "level": 2,
+            "level_name": "info",
+            "content": "[RenderChainProbe] {\"time\":2.0209999084472656,\"boost\":false,\"color\":0,\"exposure\":0,\"halo\":0.3499999940395355,\"radius\":1,\"grain\":0.6000000238418579,\"size\":1,\"clock\":0,\"storedImagingMainTex\":false,\"storedGrainMainTex\":false,\"bloom\":{\"enabled\":true,\"intensity\":0.24200000000000002,\"threshold\":0.88,\"softKnee\":0.15,\"diffuse\":2.5,\"clamp\":3,\"fastMode\":true}}",
+            "tag": "INFO",
+            "env": "USER",
+            "location": {
+              "file": "AmazingProRuntime.js",
+              "line": 730
+            }
+          }
+        ]
+      ]
+    },
+    "04_no_grain": {
+      "config": {
+        "name": "04_no_grain",
+        "off": "grainOn"
+      },
+      "set": [
+        {
+          "executed": 1,
+          "failed": 0,
+          "skipped": 0,
+          "success": true,
+          "status": "success",
+          "results": [
+            {
+              "command_type": "set_component",
+              "status": "success",
+              "result": {
+                "componentType": "UserComponentEditor",
+                "guid": "c12",
+                "changes": [
+                  {
+                    "property": "effectOn",
+                    "oldValue": true,
+                    "newValue": true
+                  },
+                  {
+                    "property": "colorOn",
+                    "oldValue": false,
+                    "newValue": true
+                  },
+                  {
+                    "property": "grainOn",
+                    "oldValue": true,
+                    "newValue": false
+                  },
+                  {
+                    "property": "bloomOn",
+                    "oldValue": true,
+                    "newValue": true
+                  },
+                  {
+                    "property": "halationOn",
+                    "oldValue": true,
+                    "newValue": true
+                  }
+                ]
+              }
+            }
+          ],
+          "_handoff": {
+            "revision": 1,
+            "mutation_revision": 15
+          }
+        }
+      ],
+      "record": [
+        {
+          "executed": 2,
+          "failed": 0,
+          "skipped": 0,
+          "success": true,
+          "status": "success",
+          "results": [
+            {
+              "command_type": "wait",
+              "status": "success",
+              "result": {
+                "success": true,
+                "waited_ms": 1400
+              }
+            },
+            {
+              "command_type": "record_preview_video_mp4",
+              "status": "success",
+              "result": {
+                "success": true,
+                "path": "E:/XiangsuProjects/1998-Summer-RenderDiag-20261105/RenderDiag-Test/docs/evidence/render-chain-diagnostic-20261105/renders/04_no_grain.mp4",
+                "duration_ms": 2000,
+                "total_elapsed_ms": 2033,
+                "mime_type": "video/mp4"
+              }
+            }
+          ],
+          "_handoff": {
+            "revision": 1,
+            "mutation_revision": 17
+          }
+        }
+      ],
+      "runtime_logs": [
+        [
+          {
+            "time": {},
+            "level": 2,
+            "level_name": "info",
+            "content": "[RenderChainProbe] {\"time\":3.759000062942505,\"boost\":false,\"color\":1,\"exposure\":0.05000000074505806,\"halo\":0.3499999940395355,\"radius\":1,\"grain\":0,\"size\":1,\"clock\":0,\"storedImagingMainTex\":false,\"storedGrainMainTex\":false,\"bloom\":{\"enabled\":true,\"intensity\":0.24200000000000002,\"threshold\":0.88,\"softKnee\":0.15,\"diffuse\":2.5,\"clamp\":3,\"fastMode\":true}}",
+            "tag": "INFO",
+            "env": "USER",
+            "location": {
+              "file": "AmazingProRuntime.js",
+              "line": 730
+            }
+          },
+          {
+            "time": {},
+            "level": 2,
+            "level_name": "info",
+            "content": "[RenderChainProbe] {\"time\":3.190999984741211,\"boost\":false,\"color\":1,\"exposure\":0.05000000074505806,\"halo\":0.3499999940395355,\"radius\":1,\"grain\":0,\"size\":1,\"clock\":0,\"storedImagingMainTex\":false,\"storedGrainMainTex\":false,\"bloom\":{\"enabled\":true,\"intensity\":0.24200000000000002,\"threshold\":0.88,\"softKnee\":0.15,\"diffuse\":2.5,\"clamp\":3,\"fastMode\":true}}",
+            "tag": "INFO",
+            "env": "USER",
+            "location": {
+              "file": "AmazingProRuntime.js",
+              "line": 730
+            }
+          },
+          {
+            "time": {},
+            "level": 2,
+            "level_name": "info",
+            "content": "[RenderChainProbe] {\"time\":2.5899999141693115,\"boost\":false,\"color\":1,\"exposure\":0.05000000074505806,\"halo\":0.3499999940395355,\"radius\":1,\"grain\":0,\"size\":1,\"clock\":0,\"storedImagingMainTex\":false,\"storedGrainMainTex\":false,\"bloom\":{\"enabled\":true,\"intensity\":0.24200000000000002,\"threshold\":0.88,\"softKnee\":0.15,\"diffuse\":2.5,\"clamp\":3,\"fastMode\":true}}",
+            "tag": "INFO",
+            "env": "USER",
+            "location": {
+              "file": "AmazingProRuntime.js",
+              "line": 730
+            }
+          },
+          {
+            "time": {},
+            "level": 2,
+            "level_name": "info",
+            "content": "[RenderChainProbe] {\"time\":2.055999994277954,\"boost\":false,\"color\":1,\"exposure\":0.05000000074505806,\"halo\":0.3499999940395355,\"radius\":1,\"grain\":0,\"size\":1,\"clock\":0,\"storedImagingMainTex\":false,\"storedGrainMainTex\":false,\"bloom\":{\"enabled\":true,\"intensity\":0.24200000000000002,\"threshold\":0.88,\"softKnee\":0.15,\"diffuse\":2.5,\"clamp\":3,\"fastMode\":true}}",
+            "tag": "INFO",
+            "env": "USER",
+            "location": {
+              "file": "AmazingProRuntime.js",
+              "line": 730
+            }
+          }
+        ]
+      ]
+    },
+    "05_no_bloom": {
+      "config": {
+        "name": "05_no_bloom",
+        "off": "bloomOn"
+      },
+      "set": [
+        {
+          "executed": 1,
+          "failed": 0,
+          "skipped": 0,
+          "success": true,
+          "status": "success",
+          "results": [
+            {
+              "command_type": "set_component",
+              "status": "success",
+              "result": {
+                "componentType": "UserComponentEditor",
+                "guid": "c12",
+                "changes": [
+                  {
+                    "property": "effectOn",
+                    "oldValue": true,
+                    "newValue": true
+                  },
+                  {
+                    "property": "colorOn",
+                    "oldValue": true,
+                    "newValue": true
+                  },
+                  {
+                    "property": "grainOn",
+                    "oldValue": false,
+                    "newValue": true
+                  },
+                  {
+                    "property": "bloomOn",
+                    "oldValue": true,
+                    "newValue": false
+                  },
+                  {
+                    "property": "halationOn",
+                    "oldValue": true,
+                    "newValue": true
+                  }
+                ]
+              }
+            }
+          ],
+          "_handoff": {
+            "revision": 1,
+            "mutation_revision": 18
+          }
+        }
+      ],
+      "record": [
+        {
+          "executed": 2,
+          "failed": 0,
+          "skipped": 0,
+          "success": true,
+          "status": "success",
+          "results": [
+            {
+              "command_type": "wait",
+              "status": "success",
+              "result": {
+                "success": true,
+                "waited_ms": 1400
+              }
+            },
+            {
+              "command_type": "record_preview_video_mp4",
+              "status": "success",
+              "result": {
+                "success": true,
+                "path": "E:/XiangsuProjects/1998-Summer-RenderDiag-20261105/RenderDiag-Test/docs/evidence/render-chain-diagnostic-20261105/renders/05_no_bloom.mp4",
+                "duration_ms": 2000,
+                "total_elapsed_ms": 2039,
+                "mime_type": "video/mp4"
+              }
+            }
+          ],
+          "_handoff": {
+            "revision": 1,
+            "mutation_revision": 20
+          }
+        }
+      ],
+      "runtime_logs": [
+        [
+          {
+            "time": {},
+            "level": 2,
+            "level_name": "info",
+            "content": "[RenderChainProbe] {\"time\":3.578000068664551,\"boost\":false,\"color\":1,\"exposure\":0.05000000074505806,\"halo\":0.3499999940395355,\"radius\":1,\"grain\":0.6000000238418579,\"size\":1,\"clock\":0,\"storedImagingMainTex\":false,\"storedGrainMainTex\":false,\"bloom\":{\"enabled\":false,\"intensity\":0.24200000000000002,\"threshold\":0.88,\"softKnee\":0.15,\"diffuse\":2.5,\"clamp\":3,\"fastMode\":true}}",
+            "tag": "INFO",
+            "env": "USER",
+            "location": {
+              "file": "AmazingProRuntime.js",
+              "line": 730
+            }
+          },
+          {
+            "time": {},
+            "level": 2,
+            "level_name": "info",
+            "content": "[RenderChainProbe] {\"time\":3.0480000972747803,\"boost\":false,\"color\":1,\"exposure\":0.05000000074505806,\"halo\":0.3499999940395355,\"radius\":1,\"grain\":0.6000000238418579,\"size\":1,\"clock\":0,\"storedImagingMainTex\":false,\"storedGrainMainTex\":false,\"bloom\":{\"enabled\":false,\"intensity\":0.24200000000000002,\"threshold\":0.88,\"softKnee\":0.15,\"diffuse\":2.5,\"clamp\":3,\"fastMode\":true}}",
+            "tag": "INFO",
+            "env": "USER",
+            "location": {
+              "file": "AmazingProRuntime.js",
+              "line": 730
+            }
+          },
+          {
+            "time": {},
+            "level": 2,
+            "level_name": "info",
+            "content": "[RenderChainProbe] {\"time\":2.5429999828338623,\"boost\":false,\"color\":1,\"exposure\":0.05000000074505806,\"halo\":0.3499999940395355,\"radius\":1,\"grain\":0.6000000238418579,\"size\":1,\"clock\":0,\"storedImagingMainTex\":false,\"storedGrainMainTex\":false,\"bloom\":{\"enabled\":false,\"intensity\":0.24200000000000002,\"threshold\":0.88,\"softKnee\":0.15,\"diffuse\":2.5,\"clamp\":3,\"fastMode\":true}}",
+            "tag": "INFO",
+            "env": "USER",
+            "location": {
+              "file": "AmazingProRuntime.js",
+              "line": 730
+            }
+          },
+          {
+            "time": {},
+            "level": 2,
+            "level_name": "info",
+            "content": "[RenderChainProbe] {\"time\":2.0180001258850098,\"boost\":false,\"color\":1,\"exposure\":0.05000000074505806,\"halo\":0.3499999940395355,\"radius\":1,\"grain\":0.6000000238418579,\"size\":1,\"clock\":0,\"storedImagingMainTex\":false,\"storedGrainMainTex\":false,\"bloom\":{\"enabled\":false,\"intensity\":0.24200000000000002,\"threshold\":0.88,\"softKnee\":0.15,\"diffuse\":2.5,\"clamp\":3,\"fastMode\":true}}",
+            "tag": "INFO",
+            "env": "USER",
+            "location": {
+              "file": "AmazingProRuntime.js",
+              "line": 730
+            }
+          }
+        ]
+      ]
+    },
+    "06_no_halation": {
+      "config": {
+        "name": "06_no_halation",
+        "off": "halationOn"
+      },
+      "set": [
+        {
+          "executed": 1,
+          "failed": 0,
+          "skipped": 0,
+          "success": true,
+          "status": "success",
+          "results": [
+            {
+              "command_type": "set_component",
+              "status": "success",
+              "result": {
+                "componentType": "UserComponentEditor",
+                "guid": "c12",
+                "changes": [
+                  {
+                    "property": "effectOn",
+                    "oldValue": true,
+                    "newValue": true
+                  },
+                  {
+                    "property": "colorOn",
+                    "oldValue": true,
+                    "newValue": true
+                  },
+                  {
+                    "property": "grainOn",
+                    "oldValue": true,
+                    "newValue": true
+                  },
+                  {
+                    "property": "bloomOn",
+                    "oldValue": false,
+                    "newValue": true
+                  },
+                  {
+                    "property": "halationOn",
+                    "oldValue": true,
+                    "newValue": false
+                  }
+                ]
+              }
+            }
+          ],
+          "_handoff": {
+            "revision": 1,
+            "mutation_revision": 21
+          }
+        }
+      ],
+      "record": [
+        {
+          "executed": 2,
+          "failed": 0,
+          "skipped": 0,
+          "success": true,
+          "status": "success",
+          "results": [
+            {
+              "command_type": "wait",
+              "status": "success",
+              "result": {
+                "success": true,
+                "waited_ms": 1400
+              }
+            },
+            {
+              "command_type": "record_preview_video_mp4",
+              "status": "success",
+              "result": {
+                "success": true,
+                "path": "E:/XiangsuProjects/1998-Summer-RenderDiag-20261105/RenderDiag-Test/docs/evidence/render-chain-diagnostic-20261105/renders/06_no_halation.mp4",
+                "duration_ms": 2000,
+                "total_elapsed_ms": 2045,
+                "mime_type": "video/mp4"
+              }
+            }
+          ],
+          "_handoff": {
+            "revision": 1,
+            "mutation_revision": 23
+          }
+        }
+      ],
+      "runtime_logs": [
+        [
+          {
+            "time": {},
+            "level": 2,
+            "level_name": "info",
+            "content": "[RenderChainProbe] {\"time\":3.6059999465942383,\"boost\":false,\"color\":1,\"exposure\":0.05000000074505806,\"halo\":0,\"radius\":1,\"grain\":0.6000000238418579,\"size\":1,\"clock\":0,\"storedImagingMainTex\":false,\"storedGrainMainTex\":false,\"bloom\":{\"enabled\":true,\"intensity\":0.24200000000000002,\"threshold\":0.88,\"softKnee\":0.15,\"diffuse\":2.5,\"clamp\":3,\"fastMode\":true}}",
+            "tag": "INFO",
+            "env": "USER",
+            "location": {
+              "file": "AmazingProRuntime.js",
+              "line": 730
+            }
+          },
+          {
+            "time": {},
+            "level": 2,
+            "level_name": "info",
+            "content": "[RenderChainProbe] {\"time\":3.005000114440918,\"boost\":false,\"color\":1,\"exposure\":0.05000000074505806,\"halo\":0,\"radius\":1,\"grain\":0.6000000238418579,\"size\":1,\"clock\":0,\"storedImagingMainTex\":false,\"storedGrainMainTex\":false,\"bloom\":{\"enabled\":true,\"intensity\":0.24200000000000002,\"threshold\":0.88,\"softKnee\":0.15,\"diffuse\":2.5,\"clamp\":3,\"fastMode\":true}}",
+            "tag": "INFO",
+            "env": "USER",
+            "location": {
+              "file": "AmazingProRuntime.js",
+              "line": 730
+            }
+          },
+          {
+            "time": {},
+            "level": 2,
+            "level_name": "info",
+            "content": "[RenderChainProbe] {\"time\":2.503999948501587,\"boost\":false,\"color\":1,\"exposure\":0.05000000074505806,\"halo\":0,\"radius\":1,\"grain\":0.6000000238418579,\"size\":1,\"clock\":0,\"storedImagingMainTex\":false,\"storedGrainMainTex\":false,\"bloom\":{\"enabled\":true,\"intensity\":0.24200000000000002,\"threshold\":0.88,\"softKnee\":0.15,\"diffuse\":2.5,\"clamp\":3,\"fastMode\":true}}",
+            "tag": "INFO",
+            "env": "USER",
+            "location": {
+              "file": "AmazingProRuntime.js",
+              "line": 730
+            }
+          },
+          {
+            "time": {},
+            "level": 2,
+            "level_name": "info",
+            "content": "[RenderChainProbe] {\"time\":1.9700000286102295,\"boost\":false,\"color\":1,\"exposure\":0.05000000074505806,\"halo\":0,\"radius\":1,\"grain\":0.6000000238418579,\"size\":1,\"clock\":0,\"storedImagingMainTex\":false,\"storedGrainMainTex\":false,\"bloom\":{\"enabled\":true,\"intensity\":0.24200000000000002,\"threshold\":0.88,\"softKnee\":0.15,\"diffuse\":2.5,\"clamp\":3,\"fastMode\":true}}",
+            "tag": "INFO",
+            "env": "USER",
+            "location": {
+              "file": "AmazingProRuntime.js",
+              "line": 730
+            }
+          }
+        ]
+      ]
+    },
+    "07_master_off": {
+      "config": {
+        "name": "07_master_off",
+        "off": "effectOn"
+      },
+      "set": [
+        {
+          "executed": 1,
+          "failed": 0,
+          "skipped": 0,
+          "success": true,
+          "status": "success",
+          "results": [
+            {
+              "command_type": "set_component",
+              "status": "success",
+              "result": {
+                "componentType": "UserComponentEditor",
+                "guid": "c12",
+                "changes": [
+                  {
+                    "property": "effectOn",
+                    "oldValue": true,
+                    "newValue": false
+                  },
+                  {
+                    "property": "colorOn",
+                    "oldValue": true,
+                    "newValue": true
+                  },
+                  {
+                    "property": "grainOn",
+                    "oldValue": true,
+                    "newValue": true
+                  },
+                  {
+                    "property": "bloomOn",
+                    "oldValue": true,
+                    "newValue": true
+                  },
+                  {
+                    "property": "halationOn",
+                    "oldValue": false,
+                    "newValue": true
+                  }
+                ]
+              }
+            }
+          ],
+          "_handoff": {
+            "revision": 1,
+            "mutation_revision": 24
+          }
+        }
+      ],
+      "record": [
+        {
+          "executed": 2,
+          "failed": 0,
+          "skipped": 0,
+          "success": true,
+          "status": "success",
+          "results": [
+            {
+              "command_type": "wait",
+              "status": "success",
+              "result": {
+                "success": true,
+                "waited_ms": 1400
+              }
+            },
+            {
+              "command_type": "record_preview_video_mp4",
+              "status": "success",
+              "result": {
+                "success": true,
+                "path": "E:/XiangsuProjects/1998-Summer-RenderDiag-20261105/RenderDiag-Test/docs/evidence/render-chain-diagnostic-20261105/renders/07_master_off.mp4",
+                "duration_ms": 2000,
+                "total_elapsed_ms": 2038,
+                "mime_type": "video/mp4"
+              }
+            }
+          ],
+          "_handoff": {
+            "revision": 1,
+            "mutation_revision": 26
+          }
+        }
+      ],
+      "runtime_logs": [
+        [
+          {
+            "time": {},
+            "level": 2,
+            "level_name": "info",
+            "content": "[RenderChainProbe] {\"time\":3.63700008392334,\"boost\":false,\"color\":0,\"exposure\":0,\"halo\":0,\"radius\":1,\"grain\":0,\"size\":1,\"clock\":0,\"storedImagingMainTex\":false,\"storedGrainMainTex\":false,\"bloom\":{\"enabled\":false,\"intensity\":0,\"threshold\":0.88,\"softKnee\":0.15,\"diffuse\":2.5,\"clamp\":3,\"fastMode\":true}}",
+            "tag": "INFO",
+            "env": "USER",
+            "location": {
+              "file": "AmazingProRuntime.js",
+              "line": 730
+            }
+          },
+          {
+            "time": {},
+            "level": 2,
+            "level_name": "info",
+            "content": "[RenderChainProbe] {\"time\":3.1040000915527344,\"boost\":false,\"color\":0,\"exposure\":0,\"halo\":0,\"radius\":1,\"grain\":0,\"size\":1,\"clock\":0,\"storedImagingMainTex\":false,\"storedGrainMainTex\":false,\"bloom\":{\"enabled\":false,\"intensity\":0,\"threshold\":0.88,\"softKnee\":0.15,\"diffuse\":2.5,\"clamp\":3,\"fastMode\":true}}",
+            "tag": "INFO",
+            "env": "USER",
+            "location": {
+              "file": "AmazingProRuntime.js",
+              "line": 730
+            }
+          },
+          {
+            "time": {},
+            "level": 2,
+            "level_name": "info",
+            "content": "[RenderChainProbe] {\"time\":2.578000068664551,\"boost\":false,\"color\":0,\"exposure\":0,\"halo\":0,\"radius\":1,\"grain\":0,\"size\":1,\"clock\":0,\"storedImagingMainTex\":false,\"storedGrainMainTex\":false,\"bloom\":{\"enabled\":false,\"intensity\":0,\"threshold\":0.88,\"softKnee\":0.15,\"diffuse\":2.5,\"clamp\":3,\"fastMode\":true}}",
+            "tag": "INFO",
+            "env": "USER",
+            "location": {
+              "file": "AmazingProRuntime.js",
+              "line": 730
+            }
+          },
+          {
+            "time": {},
+            "level": 2,
+            "level_name": "info",
+            "content": "[RenderChainProbe] {\"time\":1.9810001850128174,\"boost\":false,\"color\":0,\"exposure\":0,\"halo\":0,\"radius\":1,\"grain\":0,\"size\":1,\"clock\":0,\"storedImagingMainTex\":false,\"storedGrainMainTex\":false,\"bloom\":{\"enabled\":false,\"intensity\":0,\"threshold\":0.88,\"softKnee\":0.15,\"diffuse\":2.5,\"clamp\":3,\"fastMode\":true}}",
+            "tag": "INFO",
+            "env": "USER",
+            "location": {
+              "file": "AmazingProRuntime.js",
+              "line": 730
+            }
+          }
+        ]
+      ]
+    },
+    "02_boost": {
+      "config": null,
+      "set": [
+        {
+          "executed": 2,
+          "failed": 0,
+          "skipped": 0,
+          "success": true,
+          "status": "success",
+          "results": [
+            {
+              "command_type": "set_component",
+              "status": "success",
+              "result": {
+                "componentType": "UserComponentEditor",
+                "guid": "c12",
+                "changes": [
+                  {
+                    "property": "effectOn",
+                    "oldValue": false,
+                    "newValue": true
+                  },
+                  {
+                    "property": "colorOn",
+                    "oldValue": true,
+                    "newValue": true
+                  },
+                  {
+                    "property": "grainOn",
+                    "oldValue": true,
+                    "newValue": true
+                  },
+                  {
+                    "property": "bloomOn",
+                    "oldValue": true,
+                    "newValue": true
+                  },
+                  {
+                    "property": "halationOn",
+                    "oldValue": true,
+                    "newValue": true
+                  }
+                ]
+              }
+            },
+            {
+              "command_type": "set_component",
+              "status": "success",
+              "result": {
+                "componentType": "UserComponentEditor",
+                "guid": "c19",
+                "changes": [
+                  {
+                    "property": "boost",
+                    "oldValue": false,
+                    "newValue": true
+                  },
+                  {
+                    "property": "colorGain",
+                    "oldValue": 3,
+                    "newValue": 3
+                  },
+                  {
+                    "property": "boostExposure",
+                    "oldValue": -0.65,
+                    "newValue": -0.65
+                  }
+                ]
+              }
+            }
+          ],
+          "_handoff": {
+            "revision": 1,
+            "mutation_revision": 27
+          }
+        }
+      ],
+      "record": [
+        {
+          "executed": 2,
+          "failed": 0,
+          "skipped": 0,
+          "success": true,
+          "status": "success",
+          "results": [
+            {
+              "command_type": "wait",
+              "status": "success",
+              "result": {
+                "success": true,
+                "waited_ms": 1400
+              }
+            },
+            {
+              "command_type": "record_preview_video_mp4",
+              "status": "success",
+              "result": {
+                "success": true,
+                "path": "E:/XiangsuProjects/1998-Summer-RenderDiag-20261105/RenderDiag-Test/docs/evidence/render-chain-diagnostic-20261105/renders/02_boost.mp4",
+                "duration_ms": 2000,
+                "total_elapsed_ms": 2035,
+                "mime_type": "video/mp4"
+              }
+            }
+          ],
+          "_handoff": {
+            "revision": 1,
+            "mutation_revision": 29
+          }
+        }
+      ],
+      "runtime_logs": [
+        [
+          {
+            "time": {},
+            "level": 2,
+            "level_name": "info",
+            "content": "[RenderChainProbe] {\"time\":3.068000078201294,\"boost\":true,\"color\":3,\"exposure\":-0.6499999761581421,\"halo\":0.3499999940395355,\"radius\":1,\"grain\":0.6000000238418579,\"size\":1,\"clock\":0,\"storedImagingMainTex\":false,\"storedGrainMainTex\":false,\"bloom\":{\"enabled\":true,\"intensity\":0.24200000000000002,\"threshold\":0.88,\"softKnee\":0.15,\"diffuse\":2.5,\"clamp\":3,\"fastMode\":true}}",
+            "tag": "INFO",
+            "env": "USER",
+            "location": {
+              "file": "AmazingProRuntime.js",
+              "line": 730
+            }
+          },
+          {
+            "time": {},
+            "level": 2,
+            "level_name": "info",
+            "content": "[RenderChainProbe] {\"time\":2.4790000915527344,\"boost\":true,\"color\":3,\"exposure\":-0.6499999761581421,\"halo\":0.3499999940395355,\"radius\":1,\"grain\":0.6000000238418579,\"size\":1,\"clock\":0,\"storedImagingMainTex\":false,\"storedGrainMainTex\":false,\"bloom\":{\"enabled\":true,\"intensity\":0.24200000000000002,\"threshold\":0.88,\"softKnee\":0.15,\"diffuse\":2.5,\"clamp\":3,\"fastMode\":true}}",
+            "tag": "INFO",
+            "env": "USER",
+            "location": {
+              "file": "AmazingProRuntime.js",
+              "line": 730
+            }
+          },
+          {
+            "time": {},
+            "level": 2,
+            "level_name": "info",
+            "content": "[RenderChainProbe] {\"time\":1.9760000705718994,\"boost\":true,\"color\":3,\"exposure\":-0.6499999761581421,\"halo\":0.3499999940395355,\"radius\":1,\"grain\":0.6000000238418579,\"size\":1,\"clock\":0,\"storedImagingMainTex\":false,\"storedGrainMainTex\":false,\"bloom\":{\"enabled\":true,\"intensity\":0.24200000000000002,\"threshold\":0.88,\"softKnee\":0.15,\"diffuse\":2.5,\"clamp\":3,\"fastMode\":true}}",
+            "tag": "INFO",
+            "env": "USER",
+            "location": {
+              "file": "AmazingProRuntime.js",
+              "line": 730
+            }
+          },
+          {
+            "time": {},
+            "level": 2,
+            "level_name": "info",
+            "content": "[RenderChainProbe] {\"time\":1.440999984741211,\"boost\":true,\"color\":3,\"exposure\":-0.6499999761581421,\"halo\":0.3499999940395355,\"radius\":1,\"grain\":0.6000000238418579,\"size\":1,\"clock\":0,\"storedImagingMainTex\":false,\"storedGrainMainTex\":false,\"bloom\":{\"enabled\":true,\"intensity\":0.24200000000000002,\"threshold\":0.88,\"softKnee\":0.15,\"diffuse\":2.5,\"clamp\":3,\"fastMode\":true}}",
+            "tag": "INFO",
+            "env": "USER",
+            "location": {
+              "file": "AmazingProRuntime.js",
+              "line": 730
+            }
+          }
+        ]
+      ]
+    },
+    "08_frozen_control": {
+      "config": {
+        "name": "08_frozen_control",
+        "freeze": true,
+        "grain": true
+      },
+      "set": [
+        {
+          "executed": 2,
+          "failed": 0,
+          "skipped": 0,
+          "success": true,
+          "status": "success",
+          "results": [
+            {
+              "command_type": "set_component",
+              "status": "success",
+              "result": {
+                "componentType": "UserComponentEditor",
+                "guid": "c19",
+                "changes": [
+                  {
+                    "property": "boost",
+                    "oldValue": true,
+                    "newValue": false
+                  }
+                ]
+              }
+            },
+            {
+              "command_type": "set_component",
+              "status": "success",
+              "result": {
+                "componentType": "UserComponentEditor",
+                "guid": "c12",
+                "changes": [
+                  {
+                    "property": "freezeTime",
+                    "oldValue": true,
+                    "newValue": true
+                  },
+                  {
+                    "property": "grainOn",
+                    "oldValue": true,
+                    "newValue": true
+                  }
+                ]
+              }
+            }
+          ],
+          "_handoff": {
+            "revision": 1,
+            "mutation_revision": 30
+          }
+        }
+      ],
+      "record": [
+        {
+          "executed": 3,
+          "failed": 0,
+          "skipped": 0,
+          "success": true,
+          "status": "success",
+          "results": [
+            {
+              "command_type": "reset_preview",
+              "status": "success",
+              "result": {
+                "success": true
+              }
+            },
+            {
+              "command_type": "wait",
+              "status": "success",
+              "result": {
+                "success": true,
+                "waited_ms": 1400
+              }
+            },
+            {
+              "command_type": "record_preview_video_mp4",
+              "status": "success",
+              "result": {
+                "success": true,
+                "path": "E:/XiangsuProjects/1998-Summer-RenderDiag-20261105/RenderDiag-Test/docs/evidence/render-chain-diagnostic-20261105/renders/08_frozen_control.mp4",
+                "duration_ms": 3000,
+                "total_elapsed_ms": 3043,
+                "mime_type": "video/mp4"
+              }
+            }
+          ],
+          "_handoff": {
+            "revision": 1,
+            "mutation_revision": 32
+          }
+        }
+      ],
+      "runtime_logs": [
+        [
+          {
+            "time": {},
+            "level": 2,
+            "level_name": "info",
+            "content": "[RenderChainProbe] {\"time\":4.365000009536743,\"boost\":false,\"color\":1,\"exposure\":0.05000000074505806,\"halo\":0.3499999940395355,\"radius\":1,\"grain\":0.6000000238418579,\"size\":1,\"clock\":0,\"storedImagingMainTex\":false,\"storedGrainMainTex\":false,\"bloom\":{\"enabled\":true,\"intensity\":0.24200000000000002,\"threshold\":0.88,\"softKnee\":0.15,\"diffuse\":2.5,\"clamp\":3,\"fastMode\":true}}",
+            "tag": "INFO",
+            "env": "USER",
+            "location": {
+              "file": "AmazingProRuntime.js",
+              "line": 730
+            }
+          },
+          {
+            "time": {},
+            "level": 2,
+            "level_name": "info",
+            "content": "[RenderChainProbe] {\"time\":3.7280001640319824,\"boost\":false,\"color\":1,\"exposure\":0.05000000074505806,\"halo\":0.3499999940395355,\"radius\":1,\"grain\":0.6000000238418579,\"size\":1,\"clock\":0,\"storedImagingMainTex\":false,\"storedGrainMainTex\":false,\"bloom\":{\"enabled\":true,\"intensity\":0.24200000000000002,\"threshold\":0.88,\"softKnee\":0.15,\"diffuse\":2.5,\"clamp\":3,\"fastMode\":true}}",
+            "tag": "INFO",
+            "env": "USER",
+            "location": {
+              "file": "AmazingProRuntime.js",
+              "line": 730
+            }
+          },
+          {
+            "time": {},
+            "level": 2,
+            "level_name": "info",
+            "content": "[RenderChainProbe] {\"time\":3.125,\"boost\":false,\"color\":1,\"exposure\":0.05000000074505806,\"halo\":0.3499999940395355,\"radius\":1,\"grain\":0.6000000238418579,\"size\":1,\"clock\":0,\"storedImagingMainTex\":false,\"storedGrainMainTex\":false,\"bloom\":{\"enabled\":true,\"intensity\":0.24200000000000002,\"threshold\":0.88,\"softKnee\":0.15,\"diffuse\":2.5,\"clamp\":3,\"fastMode\":true}}",
+            "tag": "INFO",
+            "env": "USER",
+            "location": {
+              "file": "AmazingProRuntime.js",
+              "line": 730
+            }
+          },
+          {
+            "time": {},
+            "level": 2,
+            "level_name": "info",
+            "content": "[RenderChainProbe] {\"time\":2.564000129699707,\"boost\":false,\"color\":1,\"exposure\":0.05000000074505806,\"halo\":0.3499999940395355,\"radius\":1,\"grain\":0.6000000238418579,\"size\":1,\"clock\":0,\"storedImagingMainTex\":false,\"storedGrainMainTex\":false,\"bloom\":{\"enabled\":true,\"intensity\":0.24200000000000002,\"threshold\":0.88,\"softKnee\":0.15,\"diffuse\":2.5,\"clamp\":3,\"fastMode\":true}}",
+            "tag": "INFO",
+            "env": "USER",
+            "location": {
+              "file": "AmazingProRuntime.js",
+              "line": 730
+            }
+          },
+          {
+            "time": {},
+            "level": 2,
+            "level_name": "info",
+            "content": "[RenderChainProbe] {\"time\":1.9560000896453857,\"boost\":false,\"color\":1,\"exposure\":0.05000000074505806,\"halo\":0.3499999940395355,\"radius\":1,\"grain\":0.6000000238418579,\"size\":1,\"clock\":0,\"storedImagingMainTex\":false,\"storedGrainMainTex\":false,\"bloom\":{\"enabled\":true,\"intensity\":0.24200000000000002,\"threshold\":0.88,\"softKnee\":0.15,\"diffuse\":2.5,\"clamp\":3,\"fastMode\":true}}",
+            "tag": "INFO",
+            "env": "USER",
+            "location": {
+              "file": "AmazingProRuntime.js",
+              "line": 730
+            }
+          },
+          {
+            "time": {},
+            "level": 2,
+            "level_name": "info",
+            "content": "[RenderChainProbe] {\"time\":1.4200000762939453,\"boost\":false,\"color\":1,\"exposure\":0.05000000074505806,\"halo\":0.3499999940395355,\"radius\":1,\"grain\":0.6000000238418579,\"size\":1,\"clock\":0,\"storedImagingMainTex\":false,\"storedGrainMainTex\":false,\"bloom\":{\"enabled\":true,\"intensity\":0.24200000000000002,\"threshold\":0.88,\"softKnee\":0.15,\"diffuse\":2.5,\"clamp\":3,\"fastMode\":true}}",
+            "tag": "INFO",
+            "env": "USER",
+            "location": {
+              "file": "AmazingProRuntime.js",
+              "line": 730
+            }
+          }
+        ]
+      ]
+    },
+    "09_dynamic_grain": {
+      "config": {
+        "name": "09_dynamic_grain",
+        "freeze": false,
+        "grain": true
+      },
+      "set": [
+        {
+          "executed": 2,
+          "failed": 0,
+          "skipped": 0,
+          "success": true,
+          "status": "success",
+          "results": [
+            {
+              "command_type": "set_component",
+              "status": "success",
+              "result": {
+                "componentType": "UserComponentEditor",
+                "guid": "c19",
+                "changes": [
+                  {
+                    "property": "boost",
+                    "oldValue": false,
+                    "newValue": false
+                  }
+                ]
+              }
+            },
+            {
+              "command_type": "set_component",
+              "status": "success",
+              "result": {
+                "componentType": "UserComponentEditor",
+                "guid": "c12",
+                "changes": [
+                  {
+                    "property": "freezeTime",
+                    "oldValue": true,
+                    "newValue": false
+                  },
+                  {
+                    "property": "grainOn",
+                    "oldValue": true,
+                    "newValue": true
+                  }
+                ]
+              }
+            }
+          ],
+          "_handoff": {
+            "revision": 1,
+            "mutation_revision": 33
+          }
+        }
+      ],
+      "record": [
+        {
+          "executed": 3,
+          "failed": 0,
+          "skipped": 0,
+          "success": true,
+          "status": "success",
+          "results": [
+            {
+              "command_type": "reset_preview",
+              "status": "success",
+              "result": {
+                "success": true
+              }
+            },
+            {
+              "command_type": "wait",
+              "status": "success",
+              "result": {
+                "success": true,
+                "waited_ms": 1400
+              }
+            },
+            {
+              "command_type": "record_preview_video_mp4",
+              "status": "success",
+              "result": {
+                "success": true,
+                "path": "E:/XiangsuProjects/1998-Summer-RenderDiag-20261105/RenderDiag-Test/docs/evidence/render-chain-diagnostic-20261105/renders/09_dynamic_grain.mp4",
+                "duration_ms": 3000,
+                "total_elapsed_ms": 3061,
+                "mime_type": "video/mp4"
+              }
+            }
+          ],
+          "_handoff": {
+            "revision": 1,
+            "mutation_revision": 35
+          }
+        }
+      ],
+      "runtime_logs": [
+        [
+          {
+            "time": {},
+            "level": 2,
+            "level_name": "info",
+            "content": "[RenderChainProbe] {\"time\":4.315000057220459,\"boost\":false,\"color\":1,\"exposure\":0.05000000074505806,\"halo\":0.3499999940395355,\"radius\":1,\"grain\":0.6000000238418579,\"size\":1,\"clock\":4.315000057220459,\"storedImagingMainTex\":false,\"storedGrainMainTex\":false,\"bloom\":{\"enabled\":true,\"intensity\":0.24200000000000002,\"threshold\":0.88,\"softKnee\":0.15,\"diffuse\":2.5,\"clamp\":3,\"fastMode\":true}}",
+            "tag": "INFO",
+            "env": "USER",
+            "location": {
+              "file": "AmazingProRuntime.js",
+              "line": 730
+            }
+          },
+          {
+            "time": {},
+            "level": 2,
+            "level_name": "info",
+            "content": "[RenderChainProbe] {\"time\":3.75,\"boost\":false,\"color\":1,\"exposure\":0.05000000074505806,\"halo\":0.3499999940395355,\"radius\":1,\"grain\":0.6000000238418579,\"size\":1,\"clock\":3.75,\"storedImagingMainTex\":false,\"storedGrainMainTex\":false,\"bloom\":{\"enabled\":true,\"intensity\":0.24200000000000002,\"threshold\":0.88,\"softKnee\":0.15,\"diffuse\":2.5,\"clamp\":3,\"fastMode\":true}}",
+            "tag": "INFO",
+            "env": "USER",
+            "location": {
+              "file": "AmazingProRuntime.js",
+              "line": 730
+            }
+          },
+          {
+            "time": {},
+            "level": 2,
+            "level_name": "info",
+            "content": "[RenderChainProbe] {\"time\":3.187999963760376,\"boost\":false,\"color\":1,\"exposure\":0.05000000074505806,\"halo\":0.3499999940395355,\"radius\":1,\"grain\":0.6000000238418579,\"size\":1,\"clock\":3.187999963760376,\"storedImagingMainTex\":false,\"storedGrainMainTex\":false,\"bloom\":{\"enabled\":true,\"intensity\":0.24200000000000002,\"threshold\":0.88,\"softKnee\":0.15,\"diffuse\":2.5,\"clamp\":3,\"fastMode\":true}}",
+            "tag": "INFO",
+            "env": "USER",
+            "location": {
+              "file": "AmazingProRuntime.js",
+              "line": 730
+            }
+          },
+          {
+            "time": {},
+            "level": 2,
+            "level_name": "info",
+            "content": "[RenderChainProbe] {\"time\":2.5829999446868896,\"boost\":false,\"color\":1,\"exposure\":0.05000000074505806,\"halo\":0.3499999940395355,\"radius\":1,\"grain\":0.6000000238418579,\"size\":1,\"clock\":2.5829999446868896,\"storedImagingMainTex\":false,\"storedGrainMainTex\":false,\"bloom\":{\"enabled\":true,\"intensity\":0.24200000000000002,\"threshold\":0.88,\"softKnee\":0.15,\"diffuse\":2.5,\"clamp\":3,\"fastMode\":true}}",
+            "tag": "INFO",
+            "env": "USER",
+            "location": {
+              "file": "AmazingProRuntime.js",
+              "line": 730
+            }
+          },
+          {
+            "time": {},
+            "level": 2,
+            "level_name": "info",
+            "content": "[RenderChainProbe] {\"time\":1.9620001316070557,\"boost\":false,\"color\":1,\"exposure\":0.05000000074505806,\"halo\":0.3499999940395355,\"radius\":1,\"grain\":0.6000000238418579,\"size\":1,\"clock\":1.9620001316070557,\"storedImagingMainTex\":false,\"storedGrainMainTex\":false,\"bloom\":{\"enabled\":true,\"intensity\":0.24200000000000002,\"threshold\":0.88,\"softKnee\":0.15,\"diffuse\":2.5,\"clamp\":3,\"fastMode\":true}}",
+            "tag": "INFO",
+            "env": "USER",
+            "location": {
+              "file": "AmazingProRuntime.js",
+              "line": 730
+            }
+          },
+          {
+            "time": {},
+            "level": 2,
+            "level_name": "info",
+            "content": "[RenderChainProbe] {\"time\":1.3450000286102295,\"boost\":false,\"color\":1,\"exposure\":0.05000000074505806,\"halo\":0.3499999940395355,\"radius\":1,\"grain\":0.6000000238418579,\"size\":1,\"clock\":1.3450000286102295,\"storedImagingMainTex\":false,\"storedGrainMainTex\":false,\"bloom\":{\"enabled\":true,\"intensity\":0.24200000000000002,\"threshold\":0.88,\"softKnee\":0.15,\"diffuse\":2.5,\"clamp\":3,\"fastMode\":true}}",
+            "tag": "INFO",
+            "env": "USER",
+            "location": {
+              "file": "AmazingProRuntime.js",
+              "line": 730
+            }
+          }
+        ]
+      ]
+    },
+    "10_dynamic_no_grain": {
+      "config": {
+        "name": "10_dynamic_no_grain",
+        "freeze": false,
+        "grain": false
+      },
+      "set": [
+        {
+          "executed": 2,
+          "failed": 0,
+          "skipped": 0,
+          "success": true,
+          "status": "success",
+          "results": [
+            {
+              "command_type": "set_component",
+              "status": "success",
+              "result": {
+                "componentType": "UserComponentEditor",
+                "guid": "c19",
+                "changes": [
+                  {
+                    "property": "boost",
+                    "oldValue": false,
+                    "newValue": false
+                  }
+                ]
+              }
+            },
+            {
+              "command_type": "set_component",
+              "status": "success",
+              "result": {
+                "componentType": "UserComponentEditor",
+                "guid": "c12",
+                "changes": [
+                  {
+                    "property": "freezeTime",
+                    "oldValue": false,
+                    "newValue": false
+                  },
+                  {
+                    "property": "grainOn",
+                    "oldValue": true,
+                    "newValue": false
+                  }
+                ]
+              }
+            }
+          ],
+          "_handoff": {
+            "revision": 1,
+            "mutation_revision": 36
+          }
+        }
+      ],
+      "record": [
+        {
+          "executed": 3,
+          "failed": 0,
+          "skipped": 0,
+          "success": true,
+          "status": "success",
+          "results": [
+            {
+              "command_type": "reset_preview",
+              "status": "success",
+              "result": {
+                "success": true
+              }
+            },
+            {
+              "command_type": "wait",
+              "status": "success",
+              "result": {
+                "success": true,
+                "waited_ms": 1400
+              }
+            },
+            {
+              "command_type": "record_preview_video_mp4",
+              "status": "success",
+              "result": {
+                "success": true,
+                "path": "E:/XiangsuProjects/1998-Summer-RenderDiag-20261105/RenderDiag-Test/docs/evidence/render-chain-diagnostic-20261105/renders/10_dynamic_no_grain.mp4",
+                "duration_ms": 3000,
+                "total_elapsed_ms": 3036,
+                "mime_type": "video/mp4"
+              }
+            }
+          ],
+          "_handoff": {
+            "revision": 1,
+            "mutation_revision": 38
+          }
+        }
+      ],
+      "runtime_logs": [
+        [
+          {
+            "time": {},
+            "level": 2,
+            "level_name": "info",
+            "content": "[RenderChainProbe] {\"time\":4.062000036239624,\"boost\":false,\"color\":1,\"exposure\":0.05000000074505806,\"halo\":0.3499999940395355,\"radius\":1,\"grain\":0,\"size\":1,\"clock\":0,\"storedImagingMainTex\":false,\"storedGrainMainTex\":false,\"bloom\":{\"enabled\":true,\"intensity\":0.24200000000000002,\"threshold\":0.88,\"softKnee\":0.15,\"diffuse\":2.5,\"clamp\":3,\"fastMode\":true}}",
+            "tag": "INFO",
+            "env": "USER",
+            "location": {
+              "file": "AmazingProRuntime.js",
+              "line": 730
+            }
+          },
+          {
+            "time": {},
+            "level": 2,
+            "level_name": "info",
+            "content": "[RenderChainProbe] {\"time\":3.5299999713897705,\"boost\":false,\"color\":1,\"exposure\":0.05000000074505806,\"halo\":0.3499999940395355,\"radius\":1,\"grain\":0,\"size\":1,\"clock\":0,\"storedImagingMainTex\":false,\"storedGrainMainTex\":false,\"bloom\":{\"enabled\":true,\"intensity\":0.24200000000000002,\"threshold\":0.88,\"softKnee\":0.15,\"diffuse\":2.5,\"clamp\":3,\"fastMode\":true}}",
+            "tag": "INFO",
+            "env": "USER",
+            "location": {
+              "file": "AmazingProRuntime.js",
+              "line": 730
+            }
+          },
+          {
+            "time": {},
+            "level": 2,
+            "level_name": "info",
+            "content": "[RenderChainProbe] {\"time\":3.000999927520752,\"boost\":false,\"color\":1,\"exposure\":0.05000000074505806,\"halo\":0.3499999940395355,\"radius\":1,\"grain\":0,\"size\":1,\"clock\":0,\"storedImagingMainTex\":false,\"storedGrainMainTex\":false,\"bloom\":{\"enabled\":true,\"intensity\":0.24200000000000002,\"threshold\":0.88,\"softKnee\":0.15,\"diffuse\":2.5,\"clamp\":3,\"fastMode\":true}}",
+            "tag": "INFO",
+            "env": "USER",
+            "location": {
+              "file": "AmazingProRuntime.js",
+              "line": 730
+            }
+          },
+          {
+            "time": {},
+            "level": 2,
+            "level_name": "info",
+            "content": "[RenderChainProbe] {\"time\":2.4029998779296875,\"boost\":false,\"color\":1,\"exposure\":0.05000000074505806,\"halo\":0.3499999940395355,\"radius\":1,\"grain\":0,\"size\":1,\"clock\":0,\"storedImagingMainTex\":false,\"storedGrainMainTex\":false,\"bloom\":{\"enabled\":true,\"intensity\":0.24200000000000002,\"threshold\":0.88,\"softKnee\":0.15,\"diffuse\":2.5,\"clamp\":3,\"fastMode\":true}}",
+            "tag": "INFO",
+            "env": "USER",
+            "location": {
+              "file": "AmazingProRuntime.js",
+              "line": 730
+            }
+          },
+          {
+            "time": {},
+            "level": 2,
+            "level_name": "info",
+            "content": "[RenderChainProbe] {\"time\":1.8379998207092285,\"boost\":false,\"color\":1,\"exposure\":0.05000000074505806,\"halo\":0.3499999940395355,\"radius\":1,\"grain\":0,\"size\":1,\"clock\":0,\"storedImagingMainTex\":false,\"storedGrainMainTex\":false,\"bloom\":{\"enabled\":true,\"intensity\":0.24200000000000002,\"threshold\":0.88,\"softKnee\":0.15,\"diffuse\":2.5,\"clamp\":3,\"fastMode\":true}}",
+            "tag": "INFO",
+            "env": "USER",
+            "location": {
+              "file": "AmazingProRuntime.js",
+              "line": 730
+            }
+          },
+          {
+            "time": {},
+            "level": 2,
+            "level_name": "info",
+            "content": "[RenderChainProbe] {\"time\":1.310999870300293,\"boost\":false,\"color\":1,\"exposure\":0.05000000074505806,\"halo\":0.3499999940395355,\"radius\":1,\"grain\":0,\"size\":1,\"clock\":0,\"storedImagingMainTex\":false,\"storedGrainMainTex\":false,\"bloom\":{\"enabled\":true,\"intensity\":0.24200000000000002,\"threshold\":0.88,\"softKnee\":0.15,\"diffuse\":2.5,\"clamp\":3,\"fastMode\":true}}",
+            "tag": "INFO",
+            "env": "USER",
+            "location": {
+              "file": "AmazingProRuntime.js",
+              "line": 730
+            }
+          }
+        ]
+      ]
+    }
+  },
+  "probe_add": [
+    {
+      "executed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "success": true,
+      "status": "success",
+      "results": [
+        {
+          "command_type": "add_script",
+          "status": "success",
+          "result": {
+            "success": true,
+            "compiled": true,
+            "class_name": "RenderChainProbe",
+            "asset_path": "Assets/Scripts/RenderChainProbe.ts",
+            "guid": "r11",
+            "compile_duration_ms": 2687,
+            "compile_timed_out": false,
+            "compile_state": "succeeded",
+            "compile_warnings": [],
+            "attached": true,
+            "script_component_guid": "c19"
+          }
+        }
+      ],
+      "_compile_check": {
+        "has_errors": false
+      },
+      "_handoff": {
+        "revision": 1,
+        "mutation_revision": 7
+      }
+    }
+  ],
+  "probe_bind": [
+    {
+      "executed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "success": true,
+      "status": "success",
+      "results": [
+        {
+          "command_type": "set_component",
+          "status": "success",
+          "result": {
+            "componentType": "UserComponentEditor",
+            "guid": "c19",
+            "changes": [
+              {
+                "property": "imaging",
+                "oldValue": {
+                  "guid": "c20"
+                },
+                "newValue": {
+                  "guid": "c21"
+                }
+              },
+              {
+                "property": "grain",
+                "oldValue": {
+                  "guid": "c20"
+                },
+                "newValue": {
+                  "guid": "c22"
+                }
+              },
+              {
+                "property": "bloomHost",
+                "oldValue": {
+                  "guid": "c23"
+                },
+                "newValue": {
+                  "guid": "c23"
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "_handoff": {
+        "revision": 1,
+        "mutation_revision": 8
+      }
+    }
+  ],
+  "screenshot_limit": "MCP screenshot returned inline 320x569 JPEG and ignored supplied path. Native VESDK MP4 decoded without resizing to 1080x1920 PNG. MP4 is lossy.",
+  "otsc_observed_result": {
+    "success": true,
+    "exit_code": 0,
+    "duration_ms": 745,
+    "stdout": "",
+    "stderr": "",
+    "no_emit": true,
+    "source": "Actual run_otsc_check response observed in this task; no algorithm edit."
+  }
+}

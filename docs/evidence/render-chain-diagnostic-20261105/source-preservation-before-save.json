@@ -1,0 +1,22 @@
+{
+  "original_C1_tracked_files_unchanged": 200,
+  "original_changed_files": [],
+  "film_probe_unchanged": true,
+  "native_materials": [
+    {
+      "file": "Assets/Materials/1998胶片成像.omtl",
+      "sha256": "65a583945afbb7e37f9e04792e797e92014831ef34317db3b3c6bc30948e5699",
+      "byte_identical_to_saved_C1": true
+    },
+    {
+      "file": "Assets/Materials/1998胶片颗粒.omtl",
+      "sha256": "f9e7356036b2d09dd265b9cafdc5c988d4a0e7163f42b9cb6392cb0da7bd3860",
+      "byte_identical_to_saved_C1": true
+    },
+    {
+      "file": "Assets/Materials/验证透传.omtl",
+      "sha256": "b84a0c30d68626dd2c74375ab24be7192d46eaab5754eaa2a97bd11d1f3623d0",
+      "byte_identical_to_saved_C1": true
+    }
+  ]
+}

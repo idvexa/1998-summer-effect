@@ -1,0 +1,35 @@
+{
+  "original_C1_files_unchanged": 200,
+  "no_FilmProbe_or_Shader_algorithm_edit": true,
+  "code_and_native_material_hashes": [
+    {
+      "path": "Source/C1-AUSL/1998胶片成像.omtl.txt",
+      "sha256": "ee29df311dc551b312f97df317755daffca02852328c6dc5da33f913657601a8",
+      "matches_original_C1_after_save": true
+    },
+    {
+      "path": "Source/C1-AUSL/1998胶片颗粒.omtl.txt",
+      "sha256": "c1ab3395b6155f880f506b5ea3d246d7e8ccb2fd79a60034edc09fbcb23f9bac",
+      "matches_original_C1_after_save": true
+    },
+    {
+      "path": "Assets/Materials/1998胶片成像.omtl",
+      "sha256": "65a583945afbb7e37f9e04792e797e92014831ef34317db3b3c6bc30948e5699",
+      "matches_original_C1_after_save": true
+    },
+    {
+      "path": "Assets/Materials/1998胶片颗粒.omtl",
+      "sha256": "f9e7356036b2d09dd265b9cafdc5c988d4a0e7163f42b9cb6392cb0da7bd3860",
+      "matches_original_C1_after_save": true
+    },
+    {
+      "path": "Assets/Materials/验证透传.omtl",
+      "sha256": "b84a0c30d68626dd2c74375ab24be7192d46eaab5754eaa2a97bd11d1f3623d0",
+      "matches_original_C1_after_save": true
+    }
+  ],
+  "diagnostic_code": "Assets/Scripts/RenderChainProbe.ts",
+  "analysis_code": "tools/analyze_render_chain.py",
+  "active_project": "E:\\XiangsuProjects\\1998-Summer-RenderDiag-20261105\\RenderDiag-Test",
+  "checked_at": "2026-11-05T06:24:31.475284+00:00"
+}

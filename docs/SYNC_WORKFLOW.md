@@ -44,7 +44,7 @@
 
 ## 本地Git范围
 
-当前只在独立C1-Saved-Test中管理，保留从Visible-Test原生另存继承的全部Git历史和`codex/project-records`分支。旧Visible-Test冻结保留，不回写。首次提交是已有Candidate 1工作中状态的记录起点，不是候选画质验收或产品版本升级。以commit+源码哈希+证据定位修改，保持V0.1.1、V0.2及原测试数据原样。
+本轮只在独立RenderDiag-Test中管理，分支codex/render-chain-diagnostic，保留从d7bea357继承的完整Git历史。C1-Saved-Test、旧Visible-Test、V0.1.1/V0.2及原测试资料均保护保留。当前活动记录根以PROJECT_MASTER.md为准；本次诊断不等于产品升级或画质验收。用commit+源码哈希+原视频/输入定位结果。
 
 ## 已授权的私仓同步（2026-11-05）
 
@@ -54,7 +54,7 @@
 
 每次任务交付前：
 
-1. 补充`docs/evidence/shared/`及其manifest中的相对路径证据，原字节复制、SHA-256核对；原文件留存。大视频/审计ZIP默认保留本地，必要性及配额未确认前不自动上传。
+1. 补充`docs/evidence/shared/`及其manifest中的相对路径证据，原字节复制、SHA-256核对；原文件留存。大视频/审计ZIP默认保留本地；本轮用户明确要求上传诊断短片，已选择必要原生2–3秒视频（单文件不足6MiB）随独立分支同步，完整ZIP仍只留E盘。
 2. 运行record和check，更新三份文档，区分四种验证状态。当前任务只能引用仓库内证据路径；历史任务原件不改写。
 3. 明确逐项暂存本轮文件，再运行`python -X utf8 tools/repo_guard.py`，检查全部可达历史及暂存blob、敏感文件名、已知凭据格式、个人邮箱、图片GPS/身份元数据、25MiB单文件上限和共享证据哈希。检查是有限规则，不代表绝对排除敏感信息。机器缓存路径已有人工审查说明。
 4. 查看暂存差异，提交本轮文件。推送前用已登录GitHub的仓库页面或官方API确认目标仍为Private；无法确认则停止推送。

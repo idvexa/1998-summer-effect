@@ -1,0 +1,86 @@
+{
+  "kind": "resource",
+  "name": "最终渲染纹理",
+  "type": "SceneOutputRT",
+  "group": "SceneOutputRT",
+  "guid": "r1",
+  "filePath": "C:\\Users\\32440\\AppData\\Local\\DouyinAR\\Shared\\Cache\\BuiltInAssets\\00000000-0000-0000-0000-000000000009\\Final Render Output.rt",
+  "properties": {
+    "colorClearType": {
+      "type": "Enum",
+      "data": "TEXTURE",
+      "options": [
+        "TEXTURE",
+        "COLOR",
+        "DONT"
+      ]
+    },
+    "clearColor": {
+      "r": 0,
+      "g": 0,
+      "b": 0,
+      "a": 1
+    },
+    "inputTexture": {
+      "guid": "null"
+    },
+    "clearDepth": false,
+    "sizeMode": {
+      "type": "Enum",
+      "data": "FollowScreen",
+      "options": [
+        "FollowScreen",
+        "FollowInput",
+        "Custom"
+      ]
+    },
+    "customWidth": 720,
+    "customHeight": 1280,
+    "msaaMode": {
+      "type": "Enum",
+      "data": "NONE",
+      "options": [
+        "NONE",
+        "MSAA_16X",
+        "_4X",
+        "_16X",
+        "MSAA_4X"
+      ]
+    },
+    "filterMin": {
+      "type": "Enum",
+      "data": "Linear",
+      "options": [
+        "Nearest",
+        "Linear"
+      ]
+    },
+    "filterMag": {
+      "type": "Enum",
+      "data": "Linear",
+      "options": [
+        "Nearest",
+        "Linear"
+      ]
+    },
+    "enableMipmap": false,
+    "wrapMode": {
+      "type": "Enum",
+      "data": "Clamp",
+      "options": [
+        "Repeat",
+        "Clamp",
+        "Mirror"
+      ]
+    },
+    "filterMipmap": {
+      "type": "Enum",
+      "data": "None",
+      "options": [
+        "None",
+        "Nearest",
+        "Linear"
+      ]
+    }
+  }
+}

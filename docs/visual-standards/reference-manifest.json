@@ -1,0 +1,7 @@
+{
+  "file": "docs/visual-standards/millennium-warm-dark-AI-concept-reference.png",
+  "sha256": "68f6e00061ba2831de16ae2cf515a9e8f9f36690e9aaf642946824e488bb5d18",
+  "label": "AI 概念参考，非像塑实际渲染成果",
+  "user_confirmed": true,
+  "scope": "Only color, tone, fine grain and optical feel. Subjects, buildings, streets, light sources are scene content, not generated filter elements. Not a diagnostic input or test output."
+}

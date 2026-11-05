@@ -330,6 +330,24 @@ entities:
             strength: 1
         enabled: true
         className: !<str> f2aa49b7-d98e-3195-528b-626cae11c167
+      - __class: DynamicComponent
+        name: !<str> ""
+        guid: {a: 4784792798163392666, b: 130278345441234055}
+        serializedProperty:
+          __class: ScriptSerializedProperty
+          name: !<str> ""
+          guid: {a: 5602343880912121725, b: 10492374543335007881}
+          properties:
+            __class: Map
+            bloomHost: {localId: 10}
+            boost: false
+            boostExposure: -0.65
+            colorGain: 3
+            grain: {localId: 1, path: 1f54fcf7-1512-2b2c-2e87-8513a89bc270--1f54fcf7-1512-2b2c-2e87-8513a89bc270.material}
+            imaging: {localId: 1, path: 6142ca8a-3ca0-65a6-e047-59897a5b55f3--6142ca8a-3ca0-65a6-e047-59897a5b55f3.material}
+            report: false
+        enabled: true
+        className: !<str> 4e3675a9-37c6-f3c7-fec7-0a131c541b32
     layer: 0
   - __class: Entity
     name: !<str> 后处理 (1)

@@ -1,0 +1,1005 @@
+{
+  "original_C1_unchanged": 200,
+  "files": [
+    {
+      "path": ".gitattributes",
+      "sha256": "3d39fbde853cbf4984d6ecf7a2845c01a76dfc13d48d77812260f6b3c4a4897e",
+      "unchanged": true
+    },
+    {
+      "path": ".githooks/pre-push",
+      "sha256": "4884fe9c69967fe3677567ef87e02871069b9fb37715983980e6651c00c74a2e",
+      "unchanged": true
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "7d017ba82b589335505e7af03ec83f6681cacaa48146c0652fc1deb9b5645a60",
+      "unchanged": true
+    },
+    {
+      "path": "AGENTS.md",
+      "sha256": "007d079e6fb134ca52da33b88a378afe3f2b4ed133b5e80809542896ed4ed7d4",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Materials.extra",
+      "sha256": "4a2e657cb26077497c08fa14b2b043323390cee2581648125dda16b2db8ce5c9",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Materials/1998胶片成像.omtl",
+      "sha256": "65a583945afbb7e37f9e04792e797e92014831ef34317db3b3c6bc30948e5699",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Materials/1998胶片成像.omtl.extra",
+      "sha256": "421b8629c7cd9f5f739e3f151dd7e2b86b1e232d4a6de95fedab4371f0a2b3f2",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Materials/1998胶片颗粒.omtl",
+      "sha256": "f9e7356036b2d09dd265b9cafdc5c988d4a0e7163f42b9cb6392cb0da7bd3860",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Materials/1998胶片颗粒.omtl.extra",
+      "sha256": "23a210c914edca280a94faf53764d71b874cd2963d7f27d11a1bb3dec07d3e83",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Materials/验证透传.omtl",
+      "sha256": "b84a0c30d68626dd2c74375ab24be7192d46eaab5754eaa2a97bd11d1f3623d0",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Materials/验证透传.omtl.extra",
+      "sha256": "86117ac84aeb99ca5314102d7bbb204fbf5f8cd05ebdc425cb99f130b9d303a8",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Scripts.extra",
+      "sha256": "f21b6193fd2a1b8fbd0e847d99e80e67d15390d5ac3dc2a9d780322a0f48bab3",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Scripts/FilmProbe.ts",
+      "sha256": "34d01afc185a477bb49715318e8ec7635e1e7d69b8e7a82d7e56e784a6d2bca7",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Scripts/FilmProbe.ts.extra",
+      "sha256": "6dbf3b6227028b95282af93541efb7159ee08b5d5160bf129f3f429f34fbe0d1",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/_DynamicAsset.extra",
+      "sha256": "8f826f9e351e08aba5b444f94a3277c0baeaed344c1d0ae5183c78cf76b24e4b",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/_DynamicAsset/folder.ignore",
+      "sha256": "684c2b57197a1a68867a3b85fa47a30836cfcfe84f7d66294ac783f2f9f78600",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/main.scene",
+      "sha256": "266ed032b39ad4dda220e61e7873e42180099eef23e692514d94d651061d709b",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/main.scene.extra",
+      "sha256": "04970d7f7cb9ab5c4420d38c48589475af033e506d5a6f0213d5b980edefced9",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/画面特效.oVideoEffectJSA",
+      "sha256": "7400b660742b4f4bb0df450f5fcebd5925b82170da5a81cb642a60d9dbdf8066",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/画面特效.oVideoEffectJSA.extra",
+      "sha256": "32b5fcb3f8a25f3e7953274d6b0167fcc72fc4a22e88358ee495aa47ed3a245b",
+      "unchanged": true
+    },
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "3c0d6e512b92b1b7023cdf4cfbd9461b133788d828b757b428ebfa16fdda96e3",
+      "unchanged": true
+    },
+    {
+      "path": "EffectSettings/BuiltinPropertySettingsModule.json",
+      "sha256": "07b5524e579fda4892299bfd6b1fa5dba35035b2f970ef5e4e71394b6e7b4643",
+      "unchanged": true
+    },
+    {
+      "path": "EffectSettings/Physics2DSettingsModule.json",
+      "sha256": "893fdb395c22fd58f6605970e3ba1b7bfa6c4ceae1e2da6ecbd88ee34f41b8ef",
+      "unchanged": true
+    },
+    {
+      "path": "EffectSettings/PhysicsSettingsModule.json",
+      "sha256": "036f2a50d52f99e2bbfc4046ca479d6f35728a75250bd94e86feacc003380f72",
+      "unchanged": true
+    },
+    {
+      "path": "EventChains/eventchains.backup",
+      "sha256": "a3c24a3296f88aa90a2266e6024ad1175c3761fcab66f0173daf1d60332dfc7b",
+      "unchanged": true
+    },
+    {
+      "path": "EventChains/eventchains.json",
+      "sha256": "a3c24a3296f88aa90a2266e6024ad1175c3761fcab66f0173daf1d60332dfc7b",
+      "unchanged": true
+    },
+    {
+      "path": "Graph/ScriptTemplate/OnStart/CGOnStart.js",
+      "sha256": "ccc95679287ea4c4e2ed305ebbc5dafd840d17962eb88ada5301671296deb09e",
+      "unchanged": true
+    },
+    {
+      "path": "Graph/ScriptTemplate/OnStart/node.json",
+      "sha256": "e1c253e491d6d025d1509219430fb244a0ab278228605da2dee8981e3241a039",
+      "unchanged": true
+    },
+    {
+      "path": "Graph/ScriptTemplate/OnUpdate/CGOnUpdate.js",
+      "sha256": "719e97277a3a0f2695d4b16c4abd30c0fc4ad71e74ff1ae7c6c3d468325a5257",
+      "unchanged": true
+    },
+    {
+      "path": "Graph/ScriptTemplate/OnUpdate/node.json",
+      "sha256": "4a63ab2bea527aa69c960c3a377192ba87224152a4be675395822414e48c2e8e",
+      "unchanged": true
+    },
+    {
+      "path": "Graph/graph.backup",
+      "sha256": "0409e6a86617018eefb7d3e92bfd5ed05cd3c0f34fcb77747a8fdcf01b632610",
+      "unchanged": true
+    },
+    {
+      "path": "Graph/graph.json",
+      "sha256": "9f8a63c3b75071868db6e3f9deeb2984bc3afbab33303ba9b2e33a7df02fe5a8",
+      "unchanged": true
+    },
+    {
+      "path": "Icon/iconInfo.json",
+      "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "unchanged": true
+    },
+    {
+      "path": "PROJECT_MASTER.md",
+      "sha256": "8b4ff66068e1af0851f57fd17d8accc38ac38084f1791427cce0a851edfa98b0",
+      "unchanged": true
+    },
+    {
+      "path": "PROJECT_STATUS.md",
+      "sha256": "eace005030e524eae93bd0e954732d4f4f296222b7d1faa3e3dc3ea86190fb65",
+      "unchanged": true
+    },
+    {
+      "path": "README.md",
+      "sha256": "6818fe87bcc1ab76d66dafc9d48d38153bcf0b55bc5891558073513732e0d61f",
+      "unchanged": true
+    },
+    {
+      "path": "Source/C1-AUSL/1998胶片成像.omtl.txt",
+      "sha256": "ee29df311dc551b312f97df317755daffca02852328c6dc5da33f913657601a8",
+      "unchanged": true
+    },
+    {
+      "path": "Source/C1-AUSL/1998胶片颗粒.omtl.txt",
+      "sha256": "c1ab3395b6155f880f506b5ea3d246d7e8ccb2fd79a60034edc09fbcb23f9bac",
+      "unchanged": true
+    },
+    {
+      "path": "Source/C1-AUSL/README.md",
+      "sha256": "3a5a287c8e444e3a90520df4111857b95da262a7942212449702b1a70277e95c",
+      "unchanged": true
+    },
+    {
+      "path": "V0.1交付/01_全关闭基线.jpg",
+      "sha256": "1492b6fa5c0dcd69f0bf8eb3e2b45c70d5a05c26d3ba3356938e2a42a389410a",
+      "unchanged": true
+    },
+    {
+      "path": "V0.1交付/02_负片色彩.jpg",
+      "sha256": "8dcb60e8daf208fd2fc4a315a2222f45bd71b694d9ba3a12f40733363802683f",
+      "unchanged": true
+    },
+    {
+      "path": "V0.1交付/03_加入Halation.jpg",
+      "sha256": "fd2ceabc1d674b19513bcd31516ea3c4b8def102edccf8d6c04c44d04ef5ab7b",
+      "unchanged": true
+    },
+    {
+      "path": "V0.1交付/04_加入Bloom.jpg",
+      "sha256": "088cac4d8b5032a7538dee63ac2a13ea6577347a5fbcdaece66e2dc7924eb6d2",
+      "unchanged": true
+    },
+    {
+      "path": "V0.1交付/05_颗粒时刻一.jpg",
+      "sha256": "94bb2913c6cb3209eb92517d8883ea3c94ce588e6adb698d5355a12304e84f5a",
+      "unchanged": true
+    },
+    {
+      "path": "V0.1交付/06_颗粒时刻二.jpg",
+      "sha256": "5a73b6912ae4ec0ddbc50c05e28f1cb907b0a600e03b47351d22ecd5029d3778",
+      "unchanged": true
+    },
+    {
+      "path": "V0.1交付/AUSL编译结果.json",
+      "sha256": "0a5c4d27eed19a2d2ac2a4b2953cc95ffe7ff5d5a14b54ced27b56194c659ed7",
+      "unchanged": true
+    },
+    {
+      "path": "V0.1交付/V01_实际人像预览.mp4",
+      "sha256": "b9b4b264b8395a0190016d9ddc294e6ae4fd841a18a5c3364aa6a57e6fde54c1",
+      "unchanged": true
+    },
+    {
+      "path": "V0.1交付/人像_V01已保存默认.jpg",
+      "sha256": "7d8270e1b7755f3cb454626623f0af2c3c26dcf237a2d4d834e3a6217d832717",
+      "unchanged": true
+    },
+    {
+      "path": "V0.1交付/人像_V01默认效果.jpg",
+      "sha256": "8b9254c21f5153d0686966f531bbcf767409e603a30cdcab910556c69e3b897c",
+      "unchanged": true
+    },
+    {
+      "path": "V0.1交付/人像_初始组合.jpg",
+      "sha256": "ebf56b5c8d1b0ae69acc04b18266587e476387ce16806cb3c9f8723722b9faed",
+      "unchanged": true
+    },
+    {
+      "path": "V0.1交付/人像_原画_不同时刻.jpg",
+      "sha256": "5a1ca316f812109b3efba3dcb5d55dc67edb0a8cb2fd2811c6e77ab5a45dfce9",
+      "unchanged": true
+    },
+    {
+      "path": "V0.1交付/使用与完成报告.md",
+      "sha256": "6c571eac9a306db983696e2a60ff61b6de54d5e1ba016c90ec17ac9fc48874ee",
+      "unchanged": true
+    },
+    {
+      "path": "V0.1交付/天空_V01_不同时刻.jpg",
+      "sha256": "9a0329ce928d05f3a252ebaddc3f2d600086162d250d8cf1c53f68803cabdb21",
+      "unchanged": true
+    },
+    {
+      "path": "V0.1交付/天空_原画_不同时刻.jpg",
+      "sha256": "d77d93ba6a113d3787839598e8dc5d5998694a6658a8614781c522b6640ea5f0",
+      "unchanged": true
+    },
+    {
+      "path": "V0.1交付/模块测量.json",
+      "sha256": "a032583f92b2d285c149b3bf5749211e9e8576d54ae2e17b0e3c7b933800b038",
+      "unchanged": true
+    },
+    {
+      "path": "V0.1交付/编辑器循环观测.json",
+      "sha256": "7180a0096524268c8d11f6aa30d2aaf91a1cffac0abfe24847519644eceda812",
+      "unchanged": true
+    },
+    {
+      "path": "docs/GITHUB_SYNC_PLAN.md",
+      "sha256": "67b55462acc54dc093c6cb51f03a03f20c6669dcff557193671a746109962c48",
+      "unchanged": true
+    },
+    {
+      "path": "docs/MASTER_BASE.md",
+      "sha256": "29e7b02d44aa50e876733391c637896fec6caa1f6f036d49b1fb307eab5969fc",
+      "unchanged": true
+    },
+    {
+      "path": "docs/STATE_UNIFICATION_REPORT.md",
+      "sha256": "6b86b21674bbc1184af4afc05170fe0b6c3d9f426eac65629b4a3425ebc3d543",
+      "unchanged": true
+    },
+    {
+      "path": "docs/SYNC_WORKFLOW.md",
+      "sha256": "2f7c92e97347b3eef51b418f5f5cfd2b468c264caf2c8f6e0b14618024554648",
+      "unchanged": true
+    },
+    {
+      "path": "docs/TASK_RECORD_TEMPLATE.json",
+      "sha256": "33e0292a428660ceb558aa196b1c6b3715e01b864e73995a6a938c77335fadd2",
+      "unchanged": true
+    },
+    {
+      "path": "docs/audits/1998-Summer-C1-State-Unification-20261105-001.json",
+      "sha256": "9afac621f821cc1dad26a955a44b0449400e987078f145f612be38aac2096124",
+      "unchanged": true
+    },
+    {
+      "path": "docs/audits/1998-Summer-GitHubSync-20261105-001.json",
+      "sha256": "1639eb1cfb4c4e3ad98f2b9e0ebdbae24a9310785d648a89ec0025f9b4ef4f96",
+      "unchanged": true
+    },
+    {
+      "path": "docs/audits/1998-Summer-InfoSystem-20261105-001.json",
+      "sha256": "0d4d85adc696a8eca5d0d212711f5068936cf79798ff713c6f784a0ef1978d83",
+      "unchanged": true
+    },
+    {
+      "path": "docs/audits/1998-Summer-InfoSystem-20261105-002.json",
+      "sha256": "fe0d5358ffa7ce7baaa62cc78afa5ed4c79646725488d8bec9a8d86d94dcddd4",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/2026-11-04-information-system/protected-before.json",
+      "sha256": "c7d5032cfde0947b012fb321fdb37396c6f5a29af1f96b966c3f2c535f9e7840",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/2026-11-04-information-system/source-identity.json",
+      "sha256": "9182436b056b31506482bf6ce6a2e6abcd68776f02996cd3a7b5048583df56d8",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/github-plan-20261105/environment.json",
+      "sha256": "18682958b37d098484ee78799738d5a42241c4cf579d6d5799fe866d792bc765",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/github-plan-20261105/source-preservation.json",
+      "sha256": "9562e3cf274860655ada89d5fefabdb945c2e4655b123b5430a08d7910187f09",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/github-sync-20261105/baseline.json",
+      "sha256": "140cade3068c5d9438a8509d22198d92f5e1064598e219339edf348aacf67c81",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/github-sync-20261105/guard-validation.json",
+      "sha256": "3b472278078746a5fc3ea6e79143f915d7656cc54f0d44f4f45a44bfd5b324fb",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/github-sync-20261105/live-project-identity.json",
+      "sha256": "368f24cba5860bd927b5cda16da277b51e0f19d4153c353431f1effa786d8ebb",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/github-sync-20261105/pre-upload-check-v2.json",
+      "sha256": "9b982b2ba7d4eecb85bdff0776425b33151a391d4ca840af1c7a5f601b36bc53",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/github-sync-20261105/pre-upload-check.json",
+      "sha256": "ba2495cd0d9b9e76130fd4ae2a5855d2ea9416d5a9f1e920fc00426ed93fe015",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/github-sync-20261105/remote-roundtrip.json",
+      "sha256": "42df7cf31a4727ab6f7b7c1eebb717e992578edc9e708bbf7fa1b28f985cace4",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/github-sync-20261105/repository-created.json",
+      "sha256": "4b9769dfe8fbfda3ad2da98c0e132dba30bae83779fe96f9e76b834988460d98",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/github-sync-20261105/source-preservation-final.json",
+      "sha256": "5986ef9647a689903e8b09aadf6a11c8de37744b9707896e98dd108e1462bb37",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/information-system/current-mcp.json",
+      "sha256": "e9dcc9883270815617836b93255e6e11cf85d663353dc10f32a99bed429a4238",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/information-system/current-source-hashes.json",
+      "sha256": "79f424445bed90d24698820746b2299f2bb4071059e612a98a42ab7245b1babb",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/information-system/existing-image-inventory.json",
+      "sha256": "ab22b0842b542483bf9724a768036dc0c64132706fe9e2cc202a61b6d3f4100e",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/information-system/existing-media-hashes.json",
+      "sha256": "cdc5dc20b19ccd44f334c55310cb14807e42b24d66f87e0cd03054a4c60b83d7",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/information-system/final-integrity.json",
+      "sha256": "9f4e8fa87d1711ec11246a852c4d067395b5b51f74251b5f89e12fda36ba08d2",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/information-system/git-initialization.json",
+      "sha256": "ae2caa84519c7dfbc803c5aa3192525ffd46c06f6e854be8878f654bb1c84c0b",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/information-system/historical-compile-evidence.json",
+      "sha256": "1f04d9e2e9610100f38535e12269bdaae67a1d083b37c59673fab1d3f340432f",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/information-system/ordering-regression.json",
+      "sha256": "a8823b46c185765438130eec9a96bb0c049285b6cee1fb2d6ccabe87ed17fc40",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/information-system/records-validation.json",
+      "sha256": "684e0fa2140a17d8a79a503ca340cf1d54b3597afc57b0178c15c21f4f8f398a",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/information-system/saved-scene-excerpt.json",
+      "sha256": "83a7180cbce48d6204ce0d33490cbfad98210624c87cf2952e1e94d8863e05d6",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/information-system/source-preservation-check.json",
+      "sha256": "9c1b279321fef1f3f0432d6a193d5d69a97eb92889e45ecd282136e483335069",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/shared/README.md",
+      "sha256": "3b69126889c69b15adc364a6f07a3c44666ede4dd557cfef7955d533dfc1a932",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/shared/baselines/v011/FilmProbe.ts",
+      "sha256": "5c49b9f6d5ab8c52712f974a76ae89ee27c771bddba09a7632647de1cfbc8ad8",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/shared/baselines/v011/Materials/1998胶片成像.omtl",
+      "sha256": "027260c56e5a539d18d9db953ef5c6eddf08dee44f0f41c706154ed25dbd6b1c",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/shared/baselines/v011/Materials/1998胶片颗粒.omtl",
+      "sha256": "8fed680ea64f58ed8e8bdc30bec85c8f61ea06641c72fb863c1781aeea09f5cb",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/shared/baselines/v011/Materials/验证透传.omtl",
+      "sha256": "b84a0c30d68626dd2c74375ab24be7192d46eaab5754eaa2a97bd11d1f3623d0",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/shared/baselines/v02/FilmProbe.ts",
+      "sha256": "5c49b9f6d5ab8c52712f974a76ae89ee27c771bddba09a7632647de1cfbc8ad8",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/shared/baselines/v02/Materials/1998胶片成像.omtl",
+      "sha256": "5dc6f5acebf49d51897a7a27f21299aad0cfb0a83773153449653f49fad3926b",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/shared/baselines/v02/Materials/1998胶片颗粒.omtl",
+      "sha256": "8fed680ea64f58ed8e8bdc30bec85c8f61ea06641c72fb863c1781aeea09f5cb",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/shared/baselines/v02/Materials/验证透传.omtl",
+      "sha256": "b84a0c30d68626dd2c74375ab24be7192d46eaab5754eaa2a97bd11d1f3623d0",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/shared/c1/capture-observations.json",
+      "sha256": "2d12e620cb874121c14cd8922ee4ba663a7a6019f771716ff8c32301817a2e64",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/shared/c1/grain_changes.diff",
+      "sha256": "6be35685dd83f7520a70e0f2b09f7ee50abb08df62bf3f89ce34ac0b6a901220",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/shared/c1/imaging_changes.diff",
+      "sha256": "4e443cd504151688ad9cd2779fd8c0190ed351072b5aa70640b95dffe62dbe9b",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/shared/c1/interior/01_V02_old.mp4",
+      "sha256": "7a04e850e26d6d1a63caa7c178b0941380af8b7471bfa2c6397db37e613fd559",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/shared/c1/interior/01_V02_old.png",
+      "sha256": "f921660e3f270a0e1e571212b567d3148f1bfb186ea50b6f33844c1e56728254",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/shared/c1/interior/02_Candidate.mp4",
+      "sha256": "119bc3a06820d2f16fd6f9b5e1132ecb1879a3a7f6a542cbb076e4af92ff9a45",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/shared/c1/interior/02_Candidate.png",
+      "sha256": "cca4d90c8bfb49f583d40ca06aea974c65ef5b99423dc67d2873765bd7682d66",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/shared/c1/night/01_V02_old.mp4",
+      "sha256": "7e4c165356e33d227d4e0bf4e8c81807cccedad8d121895a369c046c9821d942",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/shared/c1/night/01_V02_old.png",
+      "sha256": "3908b1a95afe53b28990c3a7542cd6251b5d6e895e6ec2b9083b2bd349fb4d98",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/shared/c1/night/02_Candidate.mp4",
+      "sha256": "d5c8b5786db05618e9aa645d89424192a554906915cb08c2d039b501a9d19c53",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/shared/c1/night/02_Candidate.png",
+      "sha256": "7258f8988a16468834633cd2a0376faffe0a4f9a8d570f6fb88c9947000d329b",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/shared/c1/portrait/01_V02_old.mp4",
+      "sha256": "a2703aae1b37c45b053b5d9418ecb0ce988c2ca80649dd97f7798ea6ee6700b9",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/shared/c1/portrait/01_V02_old.png",
+      "sha256": "3ae733c15b115f4ba7636d5c5102ac00b0703921b033493328a551e6f1571886",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/shared/c1/portrait/02_Candidate.mp4",
+      "sha256": "588b71cb95c0566e9d4c2c4cfcd9a8859b226a240bdf4c742ba4b68bbd106580",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/shared/c1/portrait/02_Candidate.png",
+      "sha256": "3d738dbaeefa7f0e7c95916b8754d0607187d537d515df76d3aa8da438b6615e",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/shared/input-sources.json",
+      "sha256": "4d780f79f7a62577e484f87fe6926d9cd59f3a64e6da0169842b266072564afe",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/shared/inputs/interior.png",
+      "sha256": "7869c741f9356cc987c4624d9973b0320134b6e209867298072d9d6296b0d5a0",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/shared/inputs/night.jpg",
+      "sha256": "4076e5b689920b1470bde311ba5f0597f0ed6d1fe380e92342f1a88e5683b841",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/shared/inputs/portrait.png",
+      "sha256": "a9acd208055f352bee2e1d80bca6434bffbd4fcfc926ee7c43395c4f111a7476",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/shared/inputs/street.png",
+      "sha256": "edfd883572bab94decfcccbccb64c3dcdc3bf58f01aacb6cc637e0dfc8e18651",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/shared/inputs/sunlight.png",
+      "sha256": "2f249993b98aeff79c658096166ae004f124830ada584fbb8d016996876c68cc",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/shared/manifest.json",
+      "sha256": "2e0745d88aa229095a89c317a638314706bc291fef67fdbf125f00b39328c65c",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/shared/v02/decoded-capture-manifest.json",
+      "sha256": "306f0644b1f7d19fc08b6fbf75a04adbe67d406790af44cacee6c38ec51648ff",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/shared/v02/interior/00_Original.png",
+      "sha256": "1d3e16ddf87b1ccb8f78349787de3e9b13c372c802ceadfbb71e163291f6f585",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/shared/v02/interior/01_V011.png",
+      "sha256": "b3abfe9b19b01187add455cfd9dddbcc41e341b430445084701b9abd1e4dd4ce",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/shared/v02/interior/02_V02.png",
+      "sha256": "f921660e3f270a0e1e571212b567d3148f1bfb186ea50b6f33844c1e56728254",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/shared/v02/mcp-verification-evidence.json",
+      "sha256": "cb864ebb2c45c1d4a7598d92fe42e12e0f437925f199d3dafac8710fb9e44e55",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/shared/v02/night/00_Original.png",
+      "sha256": "54e7b835c5e703e39de84f77c2c756bf76e0d394e7a0bf61c3f13fedf632fd50",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/shared/v02/night/01_V011.png",
+      "sha256": "2d8a1e9f0198662cc9d1fcdc878d05348853537b0cfb5f41db04981edbd9c835",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/shared/v02/night/02_V02.png",
+      "sha256": "3908b1a95afe53b28990c3a7542cd6251b5d6e895e6ec2b9083b2bd349fb4d98",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/shared/v02/portrait/00_Original.png",
+      "sha256": "1f8da6fb7e2df4e9a7236eb7883520e7b80994e85b1d6a240791aff3e81b40bb",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/shared/v02/portrait/01_V011.png",
+      "sha256": "cc0879f14782acbe602dfee086e84512cf6a318e926e65f3f60ac84f0ec5cd5e",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/shared/v02/portrait/02_V02.png",
+      "sha256": "3ae733c15b115f4ba7636d5c5102ac00b0703921b033493328a551e6f1571886",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/shared/v02/quality-report.md",
+      "sha256": "45477bddf5012b932577974c1c70e12dfa4327d3ee604b66ace10955249fee90",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/shared/v02/street/00_Original.png",
+      "sha256": "5bd80a74fa5b971d2ae457dba41bff5a724195f80ab8730b2c821523f0755f58",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/shared/v02/street/01_V011.png",
+      "sha256": "64ce9fd261ccf68faac778793bda2504b46b5dd8b65725e917ba880902db5eff",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/shared/v02/street/02_V02.png",
+      "sha256": "03f5d4f007f3098a3ce71fd17438d54363024650315b0388bf9c60d725dab414",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/shared/v02/sunlight/00_Original.png",
+      "sha256": "e2ab7e08b58b2fe5605d06efd81ef056fc29ece13a675ee9df9f80c32357da5e",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/shared/v02/sunlight/01_V011.png",
+      "sha256": "2eeb09b134b5948dfb6b2929b674872589714f15a2ea3c6fddc97501fd609daa",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/shared/v02/sunlight/02_V02.png",
+      "sha256": "e3bbd4b6b303b6b6554e51eff9b9190d88bca9c2bef8ab2c20429fbf72b553c4",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/state-unification-20261105/all-save-differences.json",
+      "sha256": "2800eed8e47b8b511e78d95c114cd6c5b570272cb983609b9f2d183091c9491e",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/state-unification-20261105/backup-manifest.json",
+      "sha256": "36c879ad923580ac61eff01ed09bbea1e30f0547ad731eb1b86bfe9abef61750",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/state-unification-20261105/before-grain-material.json",
+      "sha256": "4eb3309408203a3c30cae78c21447252c963a3103e80d8a67a729037c4ae57af",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/state-unification-20261105/before-imaging-material.json",
+      "sha256": "f9ee6b7b04ba57be8abe47c8953c3a4b6e3fca09fd4bb37e54ce8d33e890dd83",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/state-unification-20261105/before-preview.json",
+      "sha256": "a5df116e0ec5f2e0e333f2002f02ba48db173b85a08ffd4b0d5f099d9b892703",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/state-unification-20261105/before-resources.json",
+      "sha256": "15798cec96c2b76995099c5baae3ed21d58ffec125426f8ec710c65c4fd0f1cb",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/state-unification-20261105/before-scene.json",
+      "sha256": "38512cd6a85be1d64601fd4b7548b6b708230af59243f9795adb5f6992a48794",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/state-unification-20261105/before-status.json",
+      "sha256": "f25f946d9688a4478c1f357fb14beb0005b3075c8167194be1d0c769b5c998c4",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/state-unification-20261105/delivery-live-status.json",
+      "sha256": "ebf79ec3ea4b70988f73c252aa6d1bd63f7f48a1f754b62a47eb4edab1a640bd",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/state-unification-20261105/file-diffs/Assets__Materials__1998胶片成像.omtl.extra.diff",
+      "sha256": "011d997fe76af4ae8830cba336e7aa0f2f2ac4ba59a462da539cd1fd38205d37",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/state-unification-20261105/file-diffs/Assets__Materials__1998胶片颗粒.omtl.extra.diff",
+      "sha256": "34de02aaed06547cdd593ef6feecb48b88a43a60cb6301fbcc5713c5189f6020",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/state-unification-20261105/file-diffs/Assets__main.scene.diff",
+      "sha256": "74fd78c0e65099aa277837330c1a3a97ba747f7a3e42c5bc672d5e8ad6e915d7",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/state-unification-20261105/file-diffs/Assets__画面特效.oVideoEffectJSA.diff",
+      "sha256": "e378c74c2ef2ea0ab6c0f9356046c36eed2bb91b7e8b88f7a981ca5dc4987026",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/state-unification-20261105/file-diffs/Graph__graph.json.diff",
+      "sha256": "051ac5299a8a9c25ddaf2a7c98654b5383641495ce7e6e73573a0c461c4f8c27",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/state-unification-20261105/file-diffs/effect.dyehpj.diff",
+      "sha256": "f164b3742613e96f3a87fb61d76046e13f0a517f7b747595e57607cc1199e9d1",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/state-unification-20261105/final-saved-status.json",
+      "sha256": "ebf79ec3ea4b70988f73c252aa6d1bd63f7f48a1f754b62a47eb4edab1a640bd",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/state-unification-20261105/memory-saved-manifest.json",
+      "sha256": "4ca0f6a24ac62a47ed0b69c797bc3ee8b343fa89d9bad439879e424b50b307ad",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/state-unification-20261105/original-after-saveas.json",
+      "sha256": "1fd4ec97e97ebfd75481e662df66cb578b582de7aa9b3b3e27d13a5f29b1d8bb",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/state-unification-20261105/original-final-hashes.json",
+      "sha256": "eb0bb3523af8470eb41bfd4d38bc61f67f051a6af4cd30d39b59cff0a84b944b",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/state-unification-20261105/persistence-comparison.json",
+      "sha256": "a9ece27f788d56daadee511294e34e4c094d15f6af3864a22c7cd1a23a56656a",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/state-unification-20261105/pre-push-check.json",
+      "sha256": "8a2f058231f36708f8bc542acec767a70b4bc7dc89551ff01e3b6f2353a3dc92",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/state-unification-20261105/remote-roundtrip.json",
+      "sha256": "0e41cfbae887962c486178068ddc8a5dca0de9736a48530541eb9c9ed4b62e70",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/state-unification-20261105/reopened-grain-material.json",
+      "sha256": "980ddfd1ceed64f62573a92d14d57307e4c896c5eaf209579ce9ea07a38d87f0",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/state-unification-20261105/reopened-identity.json",
+      "sha256": "335a08f1b2b68dc5ecfb63cd6961714f8442f06900c8a895bc7206643139f423",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/state-unification-20261105/reopened-imaging-material.json",
+      "sha256": "6a4b86be2dcd60616be55df11f41c137d9d1a9acbd1c34022488480cc43896d7",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/state-unification-20261105/reopened-preview.json",
+      "sha256": "a5df116e0ec5f2e0e333f2002f02ba48db173b85a08ffd4b0d5f099d9b892703",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/state-unification-20261105/reopened-scene.json",
+      "sha256": "38512cd6a85be1d64601fd4b7548b6b708230af59243f9795adb5f6992a48794",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/state-unification-20261105/reopened-status.json",
+      "sha256": "774333c7c0e0ccbd439d1efcd0accaa985b583e4837374658096817ac55bceac",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/state-unification-20261105/saved-grain-material.json",
+      "sha256": "980ddfd1ceed64f62573a92d14d57307e4c896c5eaf209579ce9ea07a38d87f0",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/state-unification-20261105/saved-imaging-material.json",
+      "sha256": "6a4b86be2dcd60616be55df11f41c137d9d1a9acbd1c34022488480cc43896d7",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/state-unification-20261105/saved-preview.json",
+      "sha256": "a5df116e0ec5f2e0e333f2002f02ba48db173b85a08ffd4b0d5f099d9b892703",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/state-unification-20261105/saved-scene.json",
+      "sha256": "38512cd6a85be1d64601fd4b7548b6b708230af59243f9795adb5f6992a48794",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/state-unification-20261105/saved-status.json",
+      "sha256": "ebf79ec3ea4b70988f73c252aa6d1bd63f7f48a1f754b62a47eb4edab1a640bd",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/state-unification-20261105/second-save-comparison.json",
+      "sha256": "255bc4ae240230e08b1b7a911cb0374b7b49ed5313ede8eefc76c0680d45856b",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/state-unification-20261105/serialized-scene-differences.json",
+      "sha256": "4e1302795a04ef3526cd4a6f0082cee39759cf1676af614011f3b0c1f0f0e8ba",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/state-unification-20261105/source-and-original-preservation.json",
+      "sha256": "947c446e0793433d5c5a87a6c56f67a4ecc223a9d2d6300b71613d48af42f049",
+      "unchanged": true
+    },
+    {
+      "path": "docs/evidence/state-unification-20261105/user-confirmations.json",
+      "sha256": "46de114202bce10a3b6708d0efe8b9094739c0095c5cdfe30fddb2fc350cabce",
+      "unchanged": true
+    },
+    {
+      "path": "docs/records/current.json",
+      "sha256": "600ee75764abaeeb20b927c9be3362379611fb5f6bd999b5011d7b73234b49ae",
+      "unchanged": true
+    },
+    {
+      "path": "docs/records/history.json",
+      "sha256": "b015ba985b2675f3594827f34bc7b984ce017e7e20fa933ee1d0376330f5d285",
+      "unchanged": true
+    },
+    {
+      "path": "docs/records/pending/2026-11-05-c1-state-unification-visual-standard.json",
+      "sha256": "9976c4f5d104092b836675068fde42a76d2fbafe6f64c24016bc0e4dcd9c8200",
+      "unchanged": true
+    },
+    {
+      "path": "docs/records/pending/2026-11-05-c1-unification-delivery.json",
+      "sha256": "75909e715f5fe70aed892af9320378f29da1c1c6fae0a1bdb082c2eee92aaf0a",
+      "unchanged": true
+    },
+    {
+      "path": "docs/records/pending/2026-11-05-information-system-delivery.json",
+      "sha256": "68d3821829df7488a15a8d539581691c41705105a8932aa766007084f8259483",
+      "unchanged": true
+    },
+    {
+      "path": "docs/records/pending/2026-11-05-information-system-ordering-fix.json",
+      "sha256": "7418ae717801160130ba8b33898747101c4db04147f9f0167a72890f57784481",
+      "unchanged": true
+    },
+    {
+      "path": "docs/records/pending/2026-11-05-information-system-setup.json",
+      "sha256": "09772bcfb5dee4dcbe0072ad52cf95bdfb8fbc57ccf3f7b7f4a01886e590337f",
+      "unchanged": true
+    },
+    {
+      "path": "docs/records/pending/2026-11-05-information-system-verified.json",
+      "sha256": "17ab311cbdcfe1cd090b986b10c2aea98ce18022884c6c9630e640d447f34060",
+      "unchanged": true
+    },
+    {
+      "path": "docs/records/pending/2026-11-05-private-github-delivered.json",
+      "sha256": "1fdc52d66fd6c2bf75208d9929f153cf8e8666947e93ea4fbaf4f618b7581788",
+      "unchanged": true
+    },
+    {
+      "path": "docs/records/pending/2026-11-05-private-github-prepared.json",
+      "sha256": "037b9ad593e65296c77ba40fabd22c46261ccf8454003ab9158876b9998358be",
+      "unchanged": true
+    },
+    {
+      "path": "docs/records/pending/2026-11-05-private-github-sync-plan.json",
+      "sha256": "efb8e1c2e31e86320e3d8da89424da2f1b537dd4f946d28ce00aec5f0752be96",
+      "unchanged": true
+    },
+    {
+      "path": "docs/records/tasks/2026-11-05-c1-state-unification-visual-standard.json",
+      "sha256": "cd1db71a013ad7eb7a0c63ae3273adc41653df16fbf89e91522de30bb85033f5",
+      "unchanged": true
+    },
+    {
+      "path": "docs/records/tasks/2026-11-05-c1-unification-delivery.json",
+      "sha256": "600ee75764abaeeb20b927c9be3362379611fb5f6bd999b5011d7b73234b49ae",
+      "unchanged": true
+    },
+    {
+      "path": "docs/records/tasks/2026-11-05-information-system-delivery.json",
+      "sha256": "abe679fbd6991f8a08efb628407714a066af59c07939ce52946a29391003099a",
+      "unchanged": true
+    },
+    {
+      "path": "docs/records/tasks/2026-11-05-information-system-ordering-fix.json",
+      "sha256": "8eb9c344cf42e3e12811798ac64e408721ab12ade65ddde0cfbfb7a71972264f",
+      "unchanged": true
+    },
+    {
+      "path": "docs/records/tasks/2026-11-05-information-system-setup.json",
+      "sha256": "be66b267996ff2f8474758c453ad4158a67dcb669c0c16f42e7a00083926b898",
+      "unchanged": true
+    },
+    {
+      "path": "docs/records/tasks/2026-11-05-information-system-verified.json",
+      "sha256": "2d78c7eef02ca63adfcdf5a80b34780aab36c1e2c065080a2869a084bc6b3f60",
+      "unchanged": true
+    },
+    {
+      "path": "docs/records/tasks/2026-11-05-private-github-delivered.json",
+      "sha256": "bde47c0d83f8010599f1b792536ba15890c50129ecbcb4af3a79d3e82af8019b",
+      "unchanged": true
+    },
+    {
+      "path": "docs/records/tasks/2026-11-05-private-github-prepared.json",
+      "sha256": "90df0b598202c33536bb5f7189e648298c9a64c724feb2a91686f16bd609d677",
+      "unchanged": true
+    },
+    {
+      "path": "docs/records/tasks/2026-11-05-private-github-sync-plan.json",
+      "sha256": "53b116eb5dc0a2c8fe13c8845ca1134597733f1b00bd63ca9ff2674b6dd08a37",
+      "unchanged": true
+    },
+    {
+      "path": "effect.dyehpj",
+      "sha256": "f54013ef3d74db14970c3be32a00bb58324c5bebb61233a35f6e1a4778ac8665",
+      "unchanged": true
+    },
+    {
+      "path": "tools/project_sync.py",
+      "sha256": "619c727c0e3349c15b757c55b196efea23e24dd97bf2d1a0d74fca9aa5c753ba",
+      "unchanged": true
+    },
+    {
+      "path": "tools/repo_guard.py",
+      "sha256": "7ab43458561e5de96fa1f535c0d371ff0e3e61eaf80b8891263d25e552f3257a",
+      "unchanged": true
+    },
+    {
+      "path": "tsconfig.json",
+      "sha256": "e4a566052144d7d81e6771351feb70418f4635eae5b8bf1044253d47a9bcc074",
+      "unchanged": true
+    },
+    {
+      "path": "开发资料/1998胶片成像_AUSL源码.txt",
+      "sha256": "db2a9b31213b5e8c795e9bb78062dfe6ba427cac71d992f2c19b1bed72e86173",
+      "unchanged": true
+    },
+    {
+      "path": "开发资料/1998胶片颗粒_AUSL源码.txt",
+      "sha256": "2e28659b6b136c08132576330295888baa4bfc5b795b0686c032c285d6678ed6",
+      "unchanged": true
+    }
+  ]
+}

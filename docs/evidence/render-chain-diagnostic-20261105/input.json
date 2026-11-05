@@ -1,0 +1,12 @@
+{
+  "source": "Official real camera preview sofa1.mp4 fixed frame 30, from existing QA input",
+  "source_file": "E:\\XiangsuProjects\\1998-Summer-QA-20261104\\Outputs\\Inputs\\4.png",
+  "repo_input": "docs/evidence/shared/inputs/interior.png",
+  "sha256": "7869c741f9356cc987c4624d9973b0320134b6e209867298072d9d6296b0d5a0",
+  "dimensions": [
+    1080,
+    1920
+  ],
+  "AI_generated": false,
+  "concept_reference_not_used_as_input": true
+}

@@ -1,0 +1,334 @@
+{
+  "files": [
+    {
+      "video": "docs/evidence/render-chain-diagnostic-20261105/renders/00_hard_bypass.mp4",
+      "png": "docs/evidence/render-chain-diagnostic-20261105/renders/00_hard_bypass.png",
+      "video_sha256": "2e2181f53eb47d823e07abf48e3f7e1cf83315368bd6926594bdda935bda0a7b",
+      "png_sha256": "fe326a3b6cae98bae441348d5673b914add3195e99865b01b66b4a0f5cebaf7c",
+      "video_bytes": 3001206,
+      "png_bytes": 1434652,
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "decoded_frame_zero_based": 25,
+      "frame_count": 60,
+      "stream_fps_metadata": 30.0,
+      "fps_is_not_GPU_performance": true
+    },
+    {
+      "video": "docs/evidence/render-chain-diagnostic-20261105/renders/00_hard_bypass_repeat.mp4",
+      "png": "docs/evidence/render-chain-diagnostic-20261105/renders/00_hard_bypass_repeat.png",
+      "video_sha256": "b159589e6ee16ab80833c8f26bd3c6e1668b34fe481732165b76b229ec6b919a",
+      "png_sha256": "fe326a3b6cae98bae441348d5673b914add3195e99865b01b66b4a0f5cebaf7c",
+      "video_bytes": 3457484,
+      "png_bytes": 1434652,
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "decoded_frame_zero_based": 25,
+      "frame_count": 61,
+      "stream_fps_metadata": 30.0,
+      "fps_is_not_GPU_performance": true
+    },
+    {
+      "video": "docs/evidence/render-chain-diagnostic-20261105/renders/01_full_native.mp4",
+      "png": "docs/evidence/render-chain-diagnostic-20261105/renders/01_full_native.png",
+      "video_sha256": "7eb7334a533bb7e646a63b1d97efce94fe0bb90ef82135873209e464b0b1bb94",
+      "png_sha256": "cca4d90c8bfb49f583d40ca06aea974c65ef5b99423dc67d2873765bd7682d66",
+      "video_bytes": 3580766,
+      "png_bytes": 1856967,
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "decoded_frame_zero_based": 25,
+      "frame_count": 61,
+      "stream_fps_metadata": 30.0,
+      "fps_is_not_GPU_performance": true
+    },
+    {
+      "video": "docs/evidence/render-chain-diagnostic-20261105/renders/01_full_probe_readonly.mp4",
+      "png": "docs/evidence/render-chain-diagnostic-20261105/renders/01_full_probe_readonly.png",
+      "video_sha256": "c60a675992539efa6e046664640be0faf884cd63b2adcc6f2eb4eb1341012a5a",
+      "png_sha256": "cca4d90c8bfb49f583d40ca06aea974c65ef5b99423dc67d2873765bd7682d66",
+      "video_bytes": 3580766,
+      "png_bytes": 1856967,
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "decoded_frame_zero_based": 25,
+      "frame_count": 61,
+      "stream_fps_metadata": 30.0,
+      "fps_is_not_GPU_performance": true
+    },
+    {
+      "video": "docs/evidence/render-chain-diagnostic-20261105/renders/02_boost.mp4",
+      "png": "docs/evidence/render-chain-diagnostic-20261105/renders/02_boost.png",
+      "video_sha256": "96f2876efc37502a90e672d36f879519385726304f9556da2f0b9b229e36c836",
+      "png_sha256": "305621aa620ceee3157db61ebf85bdc8406f337905273fa37ee903bfb79c4d14",
+      "video_bytes": 3001242,
+      "png_bytes": 1887438,
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "decoded_frame_zero_based": 25,
+      "frame_count": 60,
+      "stream_fps_metadata": 30.0,
+      "fps_is_not_GPU_performance": true
+    },
+    {
+      "video": "docs/evidence/render-chain-diagnostic-20261105/renders/03_no_color.mp4",
+      "png": "docs/evidence/render-chain-diagnostic-20261105/renders/03_no_color.png",
+      "video_sha256": "1dd3f1ee95ba6fd1a1cda98374b00871cbaf5768b3c60c778e4f5dd3e411a6c1",
+      "png_sha256": "dd96566eb1a8ae521ce04c28ffbc3fe594543e5ca1edc36449270bf9fd21b368",
+      "video_bytes": 3001243,
+      "png_bytes": 1758917,
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "decoded_frame_zero_based": 25,
+      "frame_count": 60,
+      "stream_fps_metadata": 30.0,
+      "fps_is_not_GPU_performance": true
+    },
+    {
+      "video": "docs/evidence/render-chain-diagnostic-20261105/renders/04_no_grain.mp4",
+      "png": "docs/evidence/render-chain-diagnostic-20261105/renders/04_no_grain.png",
+      "video_sha256": "c5ce698d772e1506989d329624ae383480539fac678d6cac67992ec8c13d5d25",
+      "png_sha256": "5324dffea29ad79425d0ac3b7376b18f47f6b0ca7868ee2c4a2c347e93a811f2",
+      "video_bytes": 3469151,
+      "png_bytes": 1531148,
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "decoded_frame_zero_based": 25,
+      "frame_count": 61,
+      "stream_fps_metadata": 30.0,
+      "fps_is_not_GPU_performance": true
+    },
+    {
+      "video": "docs/evidence/render-chain-diagnostic-20261105/renders/05_no_bloom.mp4",
+      "png": "docs/evidence/render-chain-diagnostic-20261105/renders/05_no_bloom.png",
+      "video_sha256": "030a1c5eeb3506c633a784879e00842061cfbba97641c2e7867dcb3fe799aeb4",
+      "png_sha256": "2af850608ac33e59ad69fa96106e2d7e9f11fd82652b61719575bc28abec778f",
+      "video_bytes": 3582344,
+      "png_bytes": 1857052,
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "decoded_frame_zero_based": 25,
+      "frame_count": 61,
+      "stream_fps_metadata": 30.0,
+      "fps_is_not_GPU_performance": true
+    },
+    {
+      "video": "docs/evidence/render-chain-diagnostic-20261105/renders/06_no_halation.mp4",
+      "png": "docs/evidence/render-chain-diagnostic-20261105/renders/06_no_halation.png",
+      "video_sha256": "af0c354543653a8e4c830530831cb5a309a6dded9ac5525ae450620a12cce6f3",
+      "png_sha256": "fd95fab8666bd35a2b295f4ce214ddbc00079125964b6d39bc2d24f2fadf41b0",
+      "video_bytes": 3580930,
+      "png_bytes": 1856073,
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "decoded_frame_zero_based": 25,
+      "frame_count": 61,
+      "stream_fps_metadata": 30.0,
+      "fps_is_not_GPU_performance": true
+    },
+    {
+      "video": "docs/evidence/render-chain-diagnostic-20261105/renders/07_master_off.mp4",
+      "png": "docs/evidence/render-chain-diagnostic-20261105/renders/07_master_off.png",
+      "video_sha256": "3cfc2c1c935f76735a033f079bb9527912861026846aedb34ad5e472df5a3777",
+      "png_sha256": "fe326a3b6cae98bae441348d5673b914add3195e99865b01b66b4a0f5cebaf7c",
+      "video_bytes": 3457484,
+      "png_bytes": 1434652,
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "decoded_frame_zero_based": 25,
+      "frame_count": 61,
+      "stream_fps_metadata": 30.0,
+      "fps_is_not_GPU_performance": true
+    },
+    {
+      "video": "docs/evidence/render-chain-diagnostic-20261105/renders/08_frozen_control.mp4",
+      "png": "docs/evidence/render-chain-diagnostic-20261105/renders/08_frozen_control.png",
+      "video_sha256": "3b8ce6e64fc7442907d1b6327d5813bdf0b0101ba4116d81c1906be4b4f732ff",
+      "png_sha256": "cca4d90c8bfb49f583d40ca06aea974c65ef5b99423dc67d2873765bd7682d66",
+      "video_bytes": 5080940,
+      "png_bytes": 1856967,
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "decoded_frame_zero_based": 25,
+      "frame_count": 91,
+      "stream_fps_metadata": 30.0,
+      "fps_is_not_GPU_performance": true
+    },
+    {
+      "video": "docs/evidence/render-chain-diagnostic-20261105/renders/09_dynamic_grain.mp4",
+      "png": "docs/evidence/render-chain-diagnostic-20261105/renders/09_dynamic_grain.png",
+      "video_sha256": "c270820b8fce3a970572d541dd183afb40bfe437078d7df1d8fce605958ecbfa",
+      "png_sha256": "7b987f1a5410f35e0a2ee851103749c4f9db842535862341513a14e618681ab2",
+      "video_bytes": 5738645,
+      "png_bytes": 1766731,
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "decoded_frame_zero_based": 25,
+      "frame_count": 92,
+      "stream_fps_metadata": 30.0,
+      "fps_is_not_GPU_performance": true
+    },
+    {
+      "video": "docs/evidence/render-chain-diagnostic-20261105/renders/10_dynamic_no_grain.mp4",
+      "png": "docs/evidence/render-chain-diagnostic-20261105/renders/10_dynamic_no_grain.png",
+      "video_sha256": "76fe1e152813c8e19fe2cbfd58c20a8fdd327258bb4f56f3b6d9a8d164b043e0",
+      "png_sha256": "5324dffea29ad79425d0ac3b7376b18f47f6b0ca7868ee2c4a2c347e93a811f2",
+      "video_bytes": 4969299,
+      "png_bytes": 1531148,
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "decoded_frame_zero_based": 25,
+      "frame_count": 91,
+      "stream_fps_metadata": 30.0,
+      "fps_is_not_GPU_performance": true
+    }
+  ],
+  "metrics": {
+    "bypass_repeat_floor": {
+      "a": "00_hard_bypass",
+      "b": "00_hard_bypass_repeat",
+      "mean_absolute_RGB_DN": 0.0,
+      "p99_absolute_channel_DN": 0.0,
+      "max_absolute_channel_DN": 0.0,
+      "pixels_any_channel_changed_pct": 0.0,
+      "pixels_any_channel_over_2DN_pct": 0.0,
+      "signed_encoded_luma_change_DN": 0.0
+    },
+    "normal_vs_bypass": {
+      "a": "00_hard_bypass",
+      "b": "01_full_native",
+      "mean_absolute_RGB_DN": 7.387640953063965,
+      "p99_absolute_channel_DN": 16.0,
+      "max_absolute_channel_DN": 38.0,
+      "pixels_any_channel_changed_pct": 98.81852816358024,
+      "pixels_any_channel_over_2DN_pct": 90.86463155864197,
+      "signed_encoded_luma_change_DN": 6.564130675315857
+    },
+    "probe_readonly_vs_native": {
+      "a": "01_full_native",
+      "b": "01_full_probe_readonly",
+      "mean_absolute_RGB_DN": 0.0,
+      "p99_absolute_channel_DN": 0.0,
+      "max_absolute_channel_DN": 0.0,
+      "pixels_any_channel_changed_pct": 0.0,
+      "pixels_any_channel_over_2DN_pct": 0.0,
+      "signed_encoded_luma_change_DN": 0.0
+    },
+    "boost_vs_normal": {
+      "a": "01_full_native",
+      "b": "02_boost",
+      "mean_absolute_RGB_DN": 16.895668029785156,
+      "p99_absolute_channel_DN": 43.0,
+      "max_absolute_channel_DN": 59.0,
+      "pixels_any_channel_changed_pct": 99.33617862654322,
+      "pixels_any_channel_over_2DN_pct": 93.00737847222223,
+      "signed_encoded_luma_change_DN": -13.815556753730773
+    },
+    "boost_vs_bypass": {
+      "a": "00_hard_bypass",
+      "b": "02_boost",
+      "mean_absolute_RGB_DN": 20.519054412841797,
+      "p99_absolute_channel_DN": 46.0,
+      "max_absolute_channel_DN": 72.0,
+      "pixels_any_channel_changed_pct": 99.99792631172839,
+      "pixels_any_channel_over_2DN_pct": 99.94999035493827,
+      "signed_encoded_luma_change_DN": -7.25506271443367
+    },
+    "color_tone_marginal": {
+      "a": "01_full_native",
+      "b": "03_no_color",
+      "mean_absolute_RGB_DN": 7.273810386657715,
+      "p99_absolute_channel_DN": 16.0,
+      "max_absolute_channel_DN": 41.0,
+      "pixels_any_channel_changed_pct": 99.31973379629629,
+      "pixels_any_channel_over_2DN_pct": 92.88179976851852,
+      "signed_encoded_luma_change_DN": -6.422218877220153
+    },
+    "grain_marginal": {
+      "a": "01_full_native",
+      "b": "04_no_grain",
+      "mean_absolute_RGB_DN": 1.3579440116882324,
+      "p99_absolute_channel_DN": 6.0,
+      "max_absolute_channel_DN": 14.0,
+      "pixels_any_channel_changed_pct": 66.38348765432099,
+      "pixels_any_channel_over_2DN_pct": 26.2908950617284,
+      "signed_encoded_luma_change_DN": 0.01694316214416176
+    },
+    "bloom_marginal": {
+      "a": "01_full_native",
+      "b": "05_no_bloom",
+      "mean_absolute_RGB_DN": 0.6817460656166077,
+      "p99_absolute_channel_DN": 6.0,
+      "max_absolute_channel_DN": 14.0,
+      "pixels_any_channel_changed_pct": 39.34321952160494,
+      "pixels_any_channel_over_2DN_pct": 11.385898919753085,
+      "signed_encoded_luma_change_DN": -0.22212379200458526
+    },
+    "halation_marginal": {
+      "a": "01_full_native",
+      "b": "06_no_halation",
+      "mean_absolute_RGB_DN": 0.4553872346878052,
+      "p99_absolute_channel_DN": 4.0,
+      "max_absolute_channel_DN": 16.0,
+      "pixels_any_channel_changed_pct": 31.219859182098762,
+      "pixels_any_channel_over_2DN_pct": 7.3323688271604945,
+      "signed_encoded_luma_change_DN": -0.013051789520122111
+    },
+    "master_off_vs_bypass": {
+      "a": "00_hard_bypass",
+      "b": "07_master_off",
+      "mean_absolute_RGB_DN": 0.0,
+      "p99_absolute_channel_DN": 0.0,
+      "max_absolute_channel_DN": 0.0,
+      "pixels_any_channel_changed_pct": 0.0,
+      "pixels_any_channel_over_2DN_pct": 0.0,
+      "signed_encoded_luma_change_DN": 0.0
+    }
+  },
+  "limitations": [
+    "PNG decoded from lossy native VESDK MP4; no uncompressed GPU readback.",
+    "All static comparisons use the same fixed photographic source and frozen grain clock 0.",
+    "No rescale, crop, recoloring, AI generation, or extra video encoding.",
+    "Marginal module differences include codec effects and interactions and are not additive.",
+    "Numerical differences measure effect contribution, not film fidelity or visual acceptance.",
+    "Stream frame-rate metadata is not real GPU frame rate or phone performance."
+  ],
+  "threeway_order": [
+    "hard bypass",
+    "native C1 all on",
+    "temporary diagnostic boost"
+  ],
+  "modules_order": [
+    "all on",
+    "no color/tone",
+    "no grain",
+    "no Bloom",
+    "no Halation"
+  ]
+}

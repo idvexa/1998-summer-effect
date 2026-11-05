@@ -11,13 +11,15 @@
 - 保存的场景：`Assets/main.scene`。最新任务的pipeline/parameters在PROJECT_MASTER及`docs/records/current.json`。
 - V0.1.1/V0.2源文件的只读证据副本：[历史源码](docs/evidence/shared/baselines/)。它们不构成可直接重新打开的完整历史工程。
 
-当前唯一活动工程/记录根：`E:/XiangsuProjects/1998-Summer-C1-State-20261105/C1-Saved-Test`，分支`codex/c1-state-unification`。旧Visible-Test及其Git历史冻结保留。新副本已实际关闭并重新打开验证，色彩1、颗粒.6、freezeTime=true与落盘一致；最后保存标志干净。freezeTime=true是保留的静态对照状态，动态颗粒当前冻结。
+当前唯一活动诊断工程/记录根：`E:/XiangsuProjects/1998-Summer-RenderDiag-20261105/RenderDiag-Test`，分支`codex/render-chain-diagnostic`；基于d7bea357创建，原C1-Saved-Test和其他版本只读保留。新副本实际冷打开、运行原生材质；最终恢复正常C1静态参数、保存标志干净。诊断探针boost=false/report=false，freezeTime=true保留原C1静态基线。
 
-重启曾再次触发dirty标志，但完整公开参数无差异；新副本再次保存后scene_dirty=false，其根因尚未确认。详细差异、双版本备份、源码格式变化及验证限制见[状态统一报告](docs/STATE_UNIFICATION_REPORT.md)。这不等于画质、精确Shader编译或手机性能通过。
+[本轮诊断报告与原尺寸对照](docs/RENDER_CHAIN_DIAGNOSTIC_REPORT.md)：正常处理、完全旁路、临时强化及逐模块消融均有实际VESDK录制；各模块对最终画面的贡献已测得，动态颗粒有递增时钟与连续帧控制证据。尚未直接捕获GPU中间纹理/颜色域，未测试物理摄像头、真实GPU或手机性能。不是新画质验收。
+
+[确认的四宫格参考](docs/visual-standards/README.md)标为「AI 概念参考，非像塑实际渲染成果」；人物、建筑与光源不属于滤镜生成内容，不用作实际输出或测试输入。
 
 ## 原素材与测试证据
 
-[证据导航](docs/evidence/shared/README.md)提供五场景原输入、V011/V02旁路与完整效果、三场景C1对照和采集元数据。[manifest](docs/evidence/shared/manifest.json)记录每项SHA-256、尺寸、字节数与来源；文件均由现有证据逐字节复制，本轮不生成新图片。
+[证据导航](docs/evidence/shared/README.md)提供五场景原输入、V011/V02旁路与完整效果、三场景C1对照和采集元数据。[manifest](docs/evidence/shared/manifest.json)记录每项SHA-256、尺寸、字节数与来源；历史文件均由现有证据逐字节复制；本轮新增的实际诊断录制和无缩放解码PNG见[诊断证据导航](docs/evidence/render-chain-diagnostic-20261105/README.md)。
 
 PNG由已有有损预览MP4解码，不能称为无损GPU读回。夜景原JPEG2304×3636，编辑器媒体转换曾记录1298×2048，预览输出1152×2048；不保证输入到输出的逐像素映射。无Portra同景标定，无手机性能验证。
 

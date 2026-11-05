@@ -1,0 +1,108 @@
+{
+  "pipeline": [
+    "模板Filter关闭、旧前景隐藏；启用链路没有原创LUT。",
+    "原输入→近似sRGB解码→Halation→曝光→C1明暗/颜色和色域压缩→sRGB编码/钳位。",
+    "像塑原生Bloom→C1颗粒→输出；本保存基线freezeTime=true、公开_Clock=0，是静态对照状态。"
+  ],
+  "parameters": [
+    "2026-11-05当前独立C1副本已实际重启回读：effectOn/colorOn/grainOn/bloomOn/halationOn均true；strength=1、colorStrength=1、exposure=.05档、grainStrength=.6、grainSize=1、bloomStrength=.22、halationStrength=.35、glowScale=1、diagnosticMode=0、freezeTime=true、profile=false。公开编辑态值，不是GPU getter。",
+    "原磁盘.scene为色彩.8、颗粒.45、freezeTime=false；新副本保存1/.6/true。前两项为C1控制值；冻结为历史静态采集状态，脚本默认仍false，本轮未解除。",
+    "C1明暗：shadowLift=1.40、尺度.05，中灰.18，幂1.10，三次肩部，RGB limit=1.04/1.02/.98；肤色耦合/参考保护=.65/.55。均为工程参数，非Kodak拟合数据。",
+    "C1颗粒：三hash求和细噪声权重.72，低频value noise权重.28、尺度.52，30Hz虚拟颗粒时钟，彩噪.025，幅度系数.095；末端编码RGB叠加。",
+    "Halation：线性高亮smoothstep(.72,.96)，5×5权重，默认采样步长1像素/支持半径2，增益.50×.35，暖色比例[1,.16,.02]。",
+    "两份原始C1可读文本材质位于Source/C1-AUSL，SHA-256与基线53d14da相同；Assets对应omtl经像塑原生保存变为TTEH二进制，不沿用原文本哈希宣称封装后精确编译已验证。FilmProbe.ts原字节未变。",
+    "本诊断实际运行Bloom getter：enabled=true/intensity=.242/threshold=.88/softKnee=.15/diffuse=2.5/clamp=3/fastMode=true；GPU域未知。",
+    "临时强化_ColorStrength=3、_Exposure=-.65，其余C1正常。静态每组重置+1400ms稳定，原生录制2秒，第25帧PNG；动态录3秒、时域跳过首10帧。保存时boost/report=false，freezeTime=true。"
+  ],
+  "task_id": "2026-11-05-render-chain-diagnostic",
+  "date": "2026-11-05",
+  "summary": "原生C1冷打开后实际渲染通过；四模块最终贡献可测，动态颗粒递增并有连续帧控制。保留原尺寸视频/PNG及参考原件。用户随后授权连续三阶段开发，诊断快照保留作为新任务起点。",
+  "scope": "独立副本现有算法诊断、临时参数强化、概念参考归档；本快照不改原Shader或FilmProbe，不发布。",
+  "product_version": "C1 / 渲染链路诊断快照（无画质升级）",
+  "product_state": "活动诊断根E:/XiangsuProjects/1998-Summer-RenderDiag-20261105/RenderDiag-Test，codex/render-chain-diagnostic；保存干净，正常参数、freezeTime=true、探针boost/report=false。原C1 200文件不变。此快照保留；最新用户授权将在新的独立候选副本继续开发。",
+  "version_change": "未改变产品版本；诊断结果与用户视觉参考归档",
+  "changes": [
+    {
+      "file": "Assets/Scripts/RenderChainProbe.ts / Assets/main.scene及extra",
+      "change": "添加独立运行getter与临时强化探针，原生绑定保存；最终boost/report=false",
+      "reason": "检验实际参数及强化响应，保留原算法",
+      "test_result": "MCP脚本编译succeeded、OTSC exit0；只读探针前后MAE=0；原FilmProbe/材质不变"
+    },
+    {
+      "file": "docs/evidence/render-chain-diagnostic-20261105/ / tools/analyze_render_chain.py",
+      "change": "收录原生录制、原尺寸解码PNG、参数日志、静态与时域指标",
+      "reason": "证明真实输入上的实际贡献",
+      "test_result": "正常vs旁路MAE7.38764；强化vs正常16.89567；四消融非零；动态时钟递增"
+    },
+    {
+      "file": "docs/visual-standards/ / docs/MASTER_BASE.md / README.md / AGENTS.md / docs/SYNC_WORKFLOW.md / docs/RENDER_CHAIN_DIAGNOSTIC_REPORT.md",
+      "change": "标注AI概念参考，登记八项标准、活动诊断位置、可复核方法和未验证项",
+      "reason": "用户最终视觉参考与同步要求",
+      "test_result": "原附件字节归档；概念参考没有混入实拍输入/结果"
+    }
+  ],
+  "verification": [
+    {
+      "status": "已实际验证",
+      "kind": "当前原生材质实际运行",
+      "claim": "未复制Library冷打开；添加探针前正常C1已实际录制，正常/旁路/强化存在明确差异。",
+      "evidence": [
+        "docs/evidence/render-chain-diagnostic-20261105/baseline.json",
+        "docs/evidence/render-chain-diagnostic-20261105/image-metrics-and-manifest.json",
+        "docs/evidence/render-chain-diagnostic-20261105/renders/01_full_native.png"
+      ]
+    },
+    {
+      "status": "已实际验证",
+      "kind": "模块贡献和动态",
+      "claim": "明暗/颜色7.27381、颗粒1.35794、Bloom.68175、Halation.45539 DN边际MAE；动态时钟递增及连续帧变化高于控制。",
+      "evidence": [
+        "docs/evidence/render-chain-diagnostic-20261105/runtime-values-by-case.json",
+        "docs/evidence/render-chain-diagnostic-20261105/temporal-metrics.json",
+        "docs/evidence/render-chain-diagnostic-20261105/tool-and-runtime-evidence.json"
+      ]
+    },
+    {
+      "status": "已实际验证",
+      "kind": "正常恢复与原版本保护",
+      "claim": "正常C1参数恢复、原生保存标志干净；原C1 200文件未变，Shader/FilmProbe未改。",
+      "evidence": [
+        "docs/evidence/render-chain-diagnostic-20261105/final-saved-status.json",
+        "docs/evidence/render-chain-diagnostic-20261105/final-source-preservation.json",
+        "docs/evidence/render-chain-diagnostic-20261105/delivery-source-check.json"
+      ]
+    },
+    {
+      "status": "已实际验证",
+      "kind": "SDK Bloom读取",
+      "claim": "运行getter clamp=3，intensity=.242/threshold=.88/diffuse2.5；静态编辑器值65513不代表运行getter。",
+      "evidence": [
+        "docs/evidence/render-chain-diagnostic-20261105/runtime-values-by-case.json"
+      ]
+    },
+    {
+      "status": "尚未验证",
+      "kind": "GPU中间依赖/颜色域/性能",
+      "claim": "序列化排序已查；GPU中间纹理身份、Bloom内部颜色域和真实GPU/手机性能没有直接测量，视频30fps不是性能。",
+      "evidence": []
+    },
+    {
+      "status": "存在问题",
+      "kind": "采集限制与画质",
+      "claim": "PNG来自有损MP4；此轮仅室内固定实拍帧，非物理摄像头和五场景回归，未按新标准画质验收。",
+      "evidence": [
+        "docs/evidence/render-chain-diagnostic-20261105/image-metrics-and-manifest.json"
+      ]
+    }
+  ],
+  "issues": [
+    "各模块生效不等于胶片质感验收；需按最新授权继续完整候选开发。",
+    "逐级GPU纹理身份及端到端颜色域未捕获；getTexture存储属性null不能推出输入丢失。",
+    "PNG保留1080x1920但上游录制有损。",
+    "手机、真实GPU帧率/资源、夜景映射仍未测。"
+  ],
+  "next_actions": [
+    "依据用户最新三阶段任务，保留诊断与原C1，创建独立候选副本连续开发及五场景验收；不自动发布。"
+  ],
+  "audit_sources": []
+}

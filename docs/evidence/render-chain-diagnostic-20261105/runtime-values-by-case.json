@@ -1,0 +1,944 @@
+{
+  "03_no_color": [
+    {
+      "time": 3.697999954223633,
+      "boost": false,
+      "color": 0,
+      "exposure": 0,
+      "halo": 0.3499999940395355,
+      "radius": 1,
+      "grain": 0.6000000238418579,
+      "size": 1,
+      "clock": 0,
+      "storedImagingMainTex": false,
+      "storedGrainMainTex": false,
+      "bloom": {
+        "enabled": true,
+        "intensity": 0.24200000000000002,
+        "threshold": 0.88,
+        "softKnee": 0.15,
+        "diffuse": 2.5,
+        "clamp": 3,
+        "fastMode": true
+      }
+    },
+    {
+      "time": 3.1430001258850098,
+      "boost": false,
+      "color": 0,
+      "exposure": 0,
+      "halo": 0.3499999940395355,
+      "radius": 1,
+      "grain": 0.6000000238418579,
+      "size": 1,
+      "clock": 0,
+      "storedImagingMainTex": false,
+      "storedGrainMainTex": false,
+      "bloom": {
+        "enabled": true,
+        "intensity": 0.24200000000000002,
+        "threshold": 0.88,
+        "softKnee": 0.15,
+        "diffuse": 2.5,
+        "clamp": 3,
+        "fastMode": true
+      }
+    },
+    {
+      "time": 2.615999937057495,
+      "boost": false,
+      "color": 0,
+      "exposure": 0,
+      "halo": 0.3499999940395355,
+      "radius": 1,
+      "grain": 0.6000000238418579,
+      "size": 1,
+      "clock": 0,
+      "storedImagingMainTex": false,
+      "storedGrainMainTex": false,
+      "bloom": {
+        "enabled": true,
+        "intensity": 0.24200000000000002,
+        "threshold": 0.88,
+        "softKnee": 0.15,
+        "diffuse": 2.5,
+        "clamp": 3,
+        "fastMode": true
+      }
+    },
+    {
+      "time": 2.0209999084472656,
+      "boost": false,
+      "color": 0,
+      "exposure": 0,
+      "halo": 0.3499999940395355,
+      "radius": 1,
+      "grain": 0.6000000238418579,
+      "size": 1,
+      "clock": 0,
+      "storedImagingMainTex": false,
+      "storedGrainMainTex": false,
+      "bloom": {
+        "enabled": true,
+        "intensity": 0.24200000000000002,
+        "threshold": 0.88,
+        "softKnee": 0.15,
+        "diffuse": 2.5,
+        "clamp": 3,
+        "fastMode": true
+      }
+    }
+  ],
+  "04_no_grain": [
+    {
+      "time": 3.759000062942505,
+      "boost": false,
+      "color": 1,
+      "exposure": 0.05000000074505806,
+      "halo": 0.3499999940395355,
+      "radius": 1,
+      "grain": 0,
+      "size": 1,
+      "clock": 0,
+      "storedImagingMainTex": false,
+      "storedGrainMainTex": false,
+      "bloom": {
+        "enabled": true,
+        "intensity": 0.24200000000000002,
+        "threshold": 0.88,
+        "softKnee": 0.15,
+        "diffuse": 2.5,
+        "clamp": 3,
+        "fastMode": true
+      }
+    },
+    {
+      "time": 3.190999984741211,
+      "boost": false,
+      "color": 1,
+      "exposure": 0.05000000074505806,
+      "halo": 0.3499999940395355,
+      "radius": 1,
+      "grain": 0,
+      "size": 1,
+      "clock": 0,
+      "storedImagingMainTex": false,
+      "storedGrainMainTex": false,
+      "bloom": {
+        "enabled": true,
+        "intensity": 0.24200000000000002,
+        "threshold": 0.88,
+        "softKnee": 0.15,
+        "diffuse": 2.5,
+        "clamp": 3,
+        "fastMode": true
+      }
+    },
+    {
+      "time": 2.5899999141693115,
+      "boost": false,
+      "color": 1,
+      "exposure": 0.05000000074505806,
+      "halo": 0.3499999940395355,
+      "radius": 1,
+      "grain": 0,
+      "size": 1,
+      "clock": 0,
+      "storedImagingMainTex": false,
+      "storedGrainMainTex": false,
+      "bloom": {
+        "enabled": true,
+        "intensity": 0.24200000000000002,
+        "threshold": 0.88,
+        "softKnee": 0.15,
+        "diffuse": 2.5,
+        "clamp": 3,
+        "fastMode": true
+      }
+    },
+    {
+      "time": 2.055999994277954,
+      "boost": false,
+      "color": 1,
+      "exposure": 0.05000000074505806,
+      "halo": 0.3499999940395355,
+      "radius": 1,
+      "grain": 0,
+      "size": 1,
+      "clock": 0,
+      "storedImagingMainTex": false,
+      "storedGrainMainTex": false,
+      "bloom": {
+        "enabled": true,
+        "intensity": 0.24200000000000002,
+        "threshold": 0.88,
+        "softKnee": 0.15,
+        "diffuse": 2.5,
+        "clamp": 3,
+        "fastMode": true
+      }
+    }
+  ],
+  "05_no_bloom": [
+    {
+      "time": 3.578000068664551,
+      "boost": false,
+      "color": 1,
+      "exposure": 0.05000000074505806,
+      "halo": 0.3499999940395355,
+      "radius": 1,
+      "grain": 0.6000000238418579,
+      "size": 1,
+      "clock": 0,
+      "storedImagingMainTex": false,
+      "storedGrainMainTex": false,
+      "bloom": {
+        "enabled": false,
+        "intensity": 0.24200000000000002,
+        "threshold": 0.88,
+        "softKnee": 0.15,
+        "diffuse": 2.5,
+        "clamp": 3,
+        "fastMode": true
+      }
+    },
+    {
+      "time": 3.0480000972747803,
+      "boost": false,
+      "color": 1,
+      "exposure": 0.05000000074505806,
+      "halo": 0.3499999940395355,
+      "radius": 1,
+      "grain": 0.6000000238418579,
+      "size": 1,
+      "clock": 0,
+      "storedImagingMainTex": false,
+      "storedGrainMainTex": false,
+      "bloom": {
+        "enabled": false,
+        "intensity": 0.24200000000000002,
+        "threshold": 0.88,
+        "softKnee": 0.15,
+        "diffuse": 2.5,
+        "clamp": 3,
+        "fastMode": true
+      }
+    },
+    {
+      "time": 2.5429999828338623,
+      "boost": false,
+      "color": 1,
+      "exposure": 0.05000000074505806,
+      "halo": 0.3499999940395355,
+      "radius": 1,
+      "grain": 0.6000000238418579,
+      "size": 1,
+      "clock": 0,
+      "storedImagingMainTex": false,
+      "storedGrainMainTex": false,
+      "bloom": {
+        "enabled": false,
+        "intensity": 0.24200000000000002,
+        "threshold": 0.88,
+        "softKnee": 0.15,
+        "diffuse": 2.5,
+        "clamp": 3,
+        "fastMode": true
+      }
+    },
+    {
+      "time": 2.0180001258850098,
+      "boost": false,
+      "color": 1,
+      "exposure": 0.05000000074505806,
+      "halo": 0.3499999940395355,
+      "radius": 1,
+      "grain": 0.6000000238418579,
+      "size": 1,
+      "clock": 0,
+      "storedImagingMainTex": false,
+      "storedGrainMainTex": false,
+      "bloom": {
+        "enabled": false,
+        "intensity": 0.24200000000000002,
+        "threshold": 0.88,
+        "softKnee": 0.15,
+        "diffuse": 2.5,
+        "clamp": 3,
+        "fastMode": true
+      }
+    }
+  ],
+  "06_no_halation": [
+    {
+      "time": 3.6059999465942383,
+      "boost": false,
+      "color": 1,
+      "exposure": 0.05000000074505806,
+      "halo": 0,
+      "radius": 1,
+      "grain": 0.6000000238418579,
+      "size": 1,
+      "clock": 0,
+      "storedImagingMainTex": false,
+      "storedGrainMainTex": false,
+      "bloom": {
+        "enabled": true,
+        "intensity": 0.24200000000000002,
+        "threshold": 0.88,
+        "softKnee": 0.15,
+        "diffuse": 2.5,
+        "clamp": 3,
+        "fastMode": true
+      }
+    },
+    {
+      "time": 3.005000114440918,
+      "boost": false,
+      "color": 1,
+      "exposure": 0.05000000074505806,
+      "halo": 0,
+      "radius": 1,
+      "grain": 0.6000000238418579,
+      "size": 1,
+      "clock": 0,
+      "storedImagingMainTex": false,
+      "storedGrainMainTex": false,
+      "bloom": {
+        "enabled": true,
+        "intensity": 0.24200000000000002,
+        "threshold": 0.88,
+        "softKnee": 0.15,
+        "diffuse": 2.5,
+        "clamp": 3,
+        "fastMode": true
+      }
+    },
+    {
+      "time": 2.503999948501587,
+      "boost": false,
+      "color": 1,
+      "exposure": 0.05000000074505806,
+      "halo": 0,
+      "radius": 1,
+      "grain": 0.6000000238418579,
+      "size": 1,
+      "clock": 0,
+      "storedImagingMainTex": false,
+      "storedGrainMainTex": false,
+      "bloom": {
+        "enabled": true,
+        "intensity": 0.24200000000000002,
+        "threshold": 0.88,
+        "softKnee": 0.15,
+        "diffuse": 2.5,
+        "clamp": 3,
+        "fastMode": true
+      }
+    },
+    {
+      "time": 1.9700000286102295,
+      "boost": false,
+      "color": 1,
+      "exposure": 0.05000000074505806,
+      "halo": 0,
+      "radius": 1,
+      "grain": 0.6000000238418579,
+      "size": 1,
+      "clock": 0,
+      "storedImagingMainTex": false,
+      "storedGrainMainTex": false,
+      "bloom": {
+        "enabled": true,
+        "intensity": 0.24200000000000002,
+        "threshold": 0.88,
+        "softKnee": 0.15,
+        "diffuse": 2.5,
+        "clamp": 3,
+        "fastMode": true
+      }
+    }
+  ],
+  "07_master_off": [
+    {
+      "time": 3.63700008392334,
+      "boost": false,
+      "color": 0,
+      "exposure": 0,
+      "halo": 0,
+      "radius": 1,
+      "grain": 0,
+      "size": 1,
+      "clock": 0,
+      "storedImagingMainTex": false,
+      "storedGrainMainTex": false,
+      "bloom": {
+        "enabled": false,
+        "intensity": 0,
+        "threshold": 0.88,
+        "softKnee": 0.15,
+        "diffuse": 2.5,
+        "clamp": 3,
+        "fastMode": true
+      }
+    },
+    {
+      "time": 3.1040000915527344,
+      "boost": false,
+      "color": 0,
+      "exposure": 0,
+      "halo": 0,
+      "radius": 1,
+      "grain": 0,
+      "size": 1,
+      "clock": 0,
+      "storedImagingMainTex": false,
+      "storedGrainMainTex": false,
+      "bloom": {
+        "enabled": false,
+        "intensity": 0,
+        "threshold": 0.88,
+        "softKnee": 0.15,
+        "diffuse": 2.5,
+        "clamp": 3,
+        "fastMode": true
+      }
+    },
+    {
+      "time": 2.578000068664551,
+      "boost": false,
+      "color": 0,
+      "exposure": 0,
+      "halo": 0,
+      "radius": 1,
+      "grain": 0,
+      "size": 1,
+      "clock": 0,
+      "storedImagingMainTex": false,
+      "storedGrainMainTex": false,
+      "bloom": {
+        "enabled": false,
+        "intensity": 0,
+        "threshold": 0.88,
+        "softKnee": 0.15,
+        "diffuse": 2.5,
+        "clamp": 3,
+        "fastMode": true
+      }
+    },
+    {
+      "time": 1.9810001850128174,
+      "boost": false,
+      "color": 0,
+      "exposure": 0,
+      "halo": 0,
+      "radius": 1,
+      "grain": 0,
+      "size": 1,
+      "clock": 0,
+      "storedImagingMainTex": false,
+      "storedGrainMainTex": false,
+      "bloom": {
+        "enabled": false,
+        "intensity": 0,
+        "threshold": 0.88,
+        "softKnee": 0.15,
+        "diffuse": 2.5,
+        "clamp": 3,
+        "fastMode": true
+      }
+    }
+  ],
+  "02_boost": [
+    {
+      "time": 3.068000078201294,
+      "boost": true,
+      "color": 3,
+      "exposure": -0.6499999761581421,
+      "halo": 0.3499999940395355,
+      "radius": 1,
+      "grain": 0.6000000238418579,
+      "size": 1,
+      "clock": 0,
+      "storedImagingMainTex": false,
+      "storedGrainMainTex": false,
+      "bloom": {
+        "enabled": true,
+        "intensity": 0.24200000000000002,
+        "threshold": 0.88,
+        "softKnee": 0.15,
+        "diffuse": 2.5,
+        "clamp": 3,
+        "fastMode": true
+      }
+    },
+    {
+      "time": 2.4790000915527344,
+      "boost": true,
+      "color": 3,
+      "exposure": -0.6499999761581421,
+      "halo": 0.3499999940395355,
+      "radius": 1,
+      "grain": 0.6000000238418579,
+      "size": 1,
+      "clock": 0,
+      "storedImagingMainTex": false,
+      "storedGrainMainTex": false,
+      "bloom": {
+        "enabled": true,
+        "intensity": 0.24200000000000002,
+        "threshold": 0.88,
+        "softKnee": 0.15,
+        "diffuse": 2.5,
+        "clamp": 3,
+        "fastMode": true
+      }
+    },
+    {
+      "time": 1.9760000705718994,
+      "boost": true,
+      "color": 3,
+      "exposure": -0.6499999761581421,
+      "halo": 0.3499999940395355,
+      "radius": 1,
+      "grain": 0.6000000238418579,
+      "size": 1,
+      "clock": 0,
+      "storedImagingMainTex": false,
+      "storedGrainMainTex": false,
+      "bloom": {
+        "enabled": true,
+        "intensity": 0.24200000000000002,
+        "threshold": 0.88,
+        "softKnee": 0.15,
+        "diffuse": 2.5,
+        "clamp": 3,
+        "fastMode": true
+      }
+    },
+    {
+      "time": 1.440999984741211,
+      "boost": true,
+      "color": 3,
+      "exposure": -0.6499999761581421,
+      "halo": 0.3499999940395355,
+      "radius": 1,
+      "grain": 0.6000000238418579,
+      "size": 1,
+      "clock": 0,
+      "storedImagingMainTex": false,
+      "storedGrainMainTex": false,
+      "bloom": {
+        "enabled": true,
+        "intensity": 0.24200000000000002,
+        "threshold": 0.88,
+        "softKnee": 0.15,
+        "diffuse": 2.5,
+        "clamp": 3,
+        "fastMode": true
+      }
+    }
+  ],
+  "08_frozen_control": [
+    {
+      "time": 4.365000009536743,
+      "boost": false,
+      "color": 1,
+      "exposure": 0.05000000074505806,
+      "halo": 0.3499999940395355,
+      "radius": 1,
+      "grain": 0.6000000238418579,
+      "size": 1,
+      "clock": 0,
+      "storedImagingMainTex": false,
+      "storedGrainMainTex": false,
+      "bloom": {
+        "enabled": true,
+        "intensity": 0.24200000000000002,
+        "threshold": 0.88,
+        "softKnee": 0.15,
+        "diffuse": 2.5,
+        "clamp": 3,
+        "fastMode": true
+      }
+    },
+    {
+      "time": 3.7280001640319824,
+      "boost": false,
+      "color": 1,
+      "exposure": 0.05000000074505806,
+      "halo": 0.3499999940395355,
+      "radius": 1,
+      "grain": 0.6000000238418579,
+      "size": 1,
+      "clock": 0,
+      "storedImagingMainTex": false,
+      "storedGrainMainTex": false,
+      "bloom": {
+        "enabled": true,
+        "intensity": 0.24200000000000002,
+        "threshold": 0.88,
+        "softKnee": 0.15,
+        "diffuse": 2.5,
+        "clamp": 3,
+        "fastMode": true
+      }
+    },
+    {
+      "time": 3.125,
+      "boost": false,
+      "color": 1,
+      "exposure": 0.05000000074505806,
+      "halo": 0.3499999940395355,
+      "radius": 1,
+      "grain": 0.6000000238418579,
+      "size": 1,
+      "clock": 0,
+      "storedImagingMainTex": false,
+      "storedGrainMainTex": false,
+      "bloom": {
+        "enabled": true,
+        "intensity": 0.24200000000000002,
+        "threshold": 0.88,
+        "softKnee": 0.15,
+        "diffuse": 2.5,
+        "clamp": 3,
+        "fastMode": true
+      }
+    },
+    {
+      "time": 2.564000129699707,
+      "boost": false,
+      "color": 1,
+      "exposure": 0.05000000074505806,
+      "halo": 0.3499999940395355,
+      "radius": 1,
+      "grain": 0.6000000238418579,
+      "size": 1,
+      "clock": 0,
+      "storedImagingMainTex": false,
+      "storedGrainMainTex": false,
+      "bloom": {
+        "enabled": true,
+        "intensity": 0.24200000000000002,
+        "threshold": 0.88,
+        "softKnee": 0.15,
+        "diffuse": 2.5,
+        "clamp": 3,
+        "fastMode": true
+      }
+    },
+    {
+      "time": 1.9560000896453857,
+      "boost": false,
+      "color": 1,
+      "exposure": 0.05000000074505806,
+      "halo": 0.3499999940395355,
+      "radius": 1,
+      "grain": 0.6000000238418579,
+      "size": 1,
+      "clock": 0,
+      "storedImagingMainTex": false,
+      "storedGrainMainTex": false,
+      "bloom": {
+        "enabled": true,
+        "intensity": 0.24200000000000002,
+        "threshold": 0.88,
+        "softKnee": 0.15,
+        "diffuse": 2.5,
+        "clamp": 3,
+        "fastMode": true
+      }
+    },
+    {
+      "time": 1.4200000762939453,
+      "boost": false,
+      "color": 1,
+      "exposure": 0.05000000074505806,
+      "halo": 0.3499999940395355,
+      "radius": 1,
+      "grain": 0.6000000238418579,
+      "size": 1,
+      "clock": 0,
+      "storedImagingMainTex": false,
+      "storedGrainMainTex": false,
+      "bloom": {
+        "enabled": true,
+        "intensity": 0.24200000000000002,
+        "threshold": 0.88,
+        "softKnee": 0.15,
+        "diffuse": 2.5,
+        "clamp": 3,
+        "fastMode": true
+      }
+    }
+  ],
+  "09_dynamic_grain": [
+    {
+      "time": 4.315000057220459,
+      "boost": false,
+      "color": 1,
+      "exposure": 0.05000000074505806,
+      "halo": 0.3499999940395355,
+      "radius": 1,
+      "grain": 0.6000000238418579,
+      "size": 1,
+      "clock": 4.315000057220459,
+      "storedImagingMainTex": false,
+      "storedGrainMainTex": false,
+      "bloom": {
+        "enabled": true,
+        "intensity": 0.24200000000000002,
+        "threshold": 0.88,
+        "softKnee": 0.15,
+        "diffuse": 2.5,
+        "clamp": 3,
+        "fastMode": true
+      }
+    },
+    {
+      "time": 3.75,
+      "boost": false,
+      "color": 1,
+      "exposure": 0.05000000074505806,
+      "halo": 0.3499999940395355,
+      "radius": 1,
+      "grain": 0.6000000238418579,
+      "size": 1,
+      "clock": 3.75,
+      "storedImagingMainTex": false,
+      "storedGrainMainTex": false,
+      "bloom": {
+        "enabled": true,
+        "intensity": 0.24200000000000002,
+        "threshold": 0.88,
+        "softKnee": 0.15,
+        "diffuse": 2.5,
+        "clamp": 3,
+        "fastMode": true
+      }
+    },
+    {
+      "time": 3.187999963760376,
+      "boost": false,
+      "color": 1,
+      "exposure": 0.05000000074505806,
+      "halo": 0.3499999940395355,
+      "radius": 1,
+      "grain": 0.6000000238418579,
+      "size": 1,
+      "clock": 3.187999963760376,
+      "storedImagingMainTex": false,
+      "storedGrainMainTex": false,
+      "bloom": {
+        "enabled": true,
+        "intensity": 0.24200000000000002,
+        "threshold": 0.88,
+        "softKnee": 0.15,
+        "diffuse": 2.5,
+        "clamp": 3,
+        "fastMode": true
+      }
+    },
+    {
+      "time": 2.5829999446868896,
+      "boost": false,
+      "color": 1,
+      "exposure": 0.05000000074505806,
+      "halo": 0.3499999940395355,
+      "radius": 1,
+      "grain": 0.6000000238418579,
+      "size": 1,
+      "clock": 2.5829999446868896,
+      "storedImagingMainTex": false,
+      "storedGrainMainTex": false,
+      "bloom": {
+        "enabled": true,
+        "intensity": 0.24200000000000002,
+        "threshold": 0.88,
+        "softKnee": 0.15,
+        "diffuse": 2.5,
+        "clamp": 3,
+        "fastMode": true
+      }
+    },
+    {
+      "time": 1.9620001316070557,
+      "boost": false,
+      "color": 1,
+      "exposure": 0.05000000074505806,
+      "halo": 0.3499999940395355,
+      "radius": 1,
+      "grain": 0.6000000238418579,
+      "size": 1,
+      "clock": 1.9620001316070557,
+      "storedImagingMainTex": false,
+      "storedGrainMainTex": false,
+      "bloom": {
+        "enabled": true,
+        "intensity": 0.24200000000000002,
+        "threshold": 0.88,
+        "softKnee": 0.15,
+        "diffuse": 2.5,
+        "clamp": 3,
+        "fastMode": true
+      }
+    },
+    {
+      "time": 1.3450000286102295,
+      "boost": false,
+      "color": 1,
+      "exposure": 0.05000000074505806,
+      "halo": 0.3499999940395355,
+      "radius": 1,
+      "grain": 0.6000000238418579,
+      "size": 1,
+      "clock": 1.3450000286102295,
+      "storedImagingMainTex": false,
+      "storedGrainMainTex": false,
+      "bloom": {
+        "enabled": true,
+        "intensity": 0.24200000000000002,
+        "threshold": 0.88,
+        "softKnee": 0.15,
+        "diffuse": 2.5,
+        "clamp": 3,
+        "fastMode": true
+      }
+    }
+  ],
+  "10_dynamic_no_grain": [
+    {
+      "time": 4.062000036239624,
+      "boost": false,
+      "color": 1,
+      "exposure": 0.05000000074505806,
+      "halo": 0.3499999940395355,
+      "radius": 1,
+      "grain": 0,
+      "size": 1,
+      "clock": 0,
+      "storedImagingMainTex": false,
+      "storedGrainMainTex": false,
+      "bloom": {
+        "enabled": true,
+        "intensity": 0.24200000000000002,
+        "threshold": 0.88,
+        "softKnee": 0.15,
+        "diffuse": 2.5,
+        "clamp": 3,
+        "fastMode": true
+      }
+    },
+    {
+      "time": 3.5299999713897705,
+      "boost": false,
+      "color": 1,
+      "exposure": 0.05000000074505806,
+      "halo": 0.3499999940395355,
+      "radius": 1,
+      "grain": 0,
+      "size": 1,
+      "clock": 0,
+      "storedImagingMainTex": false,
+      "storedGrainMainTex": false,
+      "bloom": {
+        "enabled": true,
+        "intensity": 0.24200000000000002,
+        "threshold": 0.88,
+        "softKnee": 0.15,
+        "diffuse": 2.5,
+        "clamp": 3,
+        "fastMode": true
+      }
+    },
+    {
+      "time": 3.000999927520752,
+      "boost": false,
+      "color": 1,
+      "exposure": 0.05000000074505806,
+      "halo": 0.3499999940395355,
+      "radius": 1,
+      "grain": 0,
+      "size": 1,
+      "clock": 0,
+      "storedImagingMainTex": false,
+      "storedGrainMainTex": false,
+      "bloom": {
+        "enabled": true,
+        "intensity": 0.24200000000000002,
+        "threshold": 0.88,
+        "softKnee": 0.15,
+        "diffuse": 2.5,
+        "clamp": 3,
+        "fastMode": true
+      }
+    },
+    {
+      "time": 2.4029998779296875,
+      "boost": false,
+      "color": 1,
+      "exposure": 0.05000000074505806,
+      "halo": 0.3499999940395355,
+      "radius": 1,
+      "grain": 0,
+      "size": 1,
+      "clock": 0,
+      "storedImagingMainTex": false,
+      "storedGrainMainTex": false,
+      "bloom": {
+        "enabled": true,
+        "intensity": 0.24200000000000002,
+        "threshold": 0.88,
+        "softKnee": 0.15,
+        "diffuse": 2.5,
+        "clamp": 3,
+        "fastMode": true
+      }
+    },
+    {
+      "time": 1.8379998207092285,
+      "boost": false,
+      "color": 1,
+      "exposure": 0.05000000074505806,
+      "halo": 0.3499999940395355,
+      "radius": 1,
+      "grain": 0,
+      "size": 1,
+      "clock": 0,
+      "storedImagingMainTex": false,
+      "storedGrainMainTex": false,
+      "bloom": {
+        "enabled": true,
+        "intensity": 0.24200000000000002,
+        "threshold": 0.88,
+        "softKnee": 0.15,
+        "diffuse": 2.5,
+        "clamp": 3,
+        "fastMode": true
+      }
+    },
+    {
+      "time": 1.310999870300293,
+      "boost": false,
+      "color": 1,
+      "exposure": 0.05000000074505806,
+      "halo": 0.3499999940395355,
+      "radius": 1,
+      "grain": 0,
+      "size": 1,
+      "clock": 0,
+      "storedImagingMainTex": false,
+      "storedGrainMainTex": false,
+      "bloom": {
+        "enabled": true,
+        "intensity": 0.24200000000000002,
+        "threshold": 0.88,
+        "softKnee": 0.15,
+        "diffuse": 2.5,
+        "clamp": 3,
+        "fastMode": true
+      }
+    }
+  ]
+}

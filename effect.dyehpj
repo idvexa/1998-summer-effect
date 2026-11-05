@@ -1,6 +1,6 @@
 {
   "name": "未命名",
-  "lastModified": "Wed, 04 Nov 2026 17:52:11 GMT",
+  "lastModified": "Thu, 05 Nov 2026 06:23:01 GMT",
   "version": "9.7.6",
   "toolName": "Douyin AR",
   "renderNames": {
@@ -69,8 +69,8 @@
     "62": "Layer 62",
     "63": "Layer 63"
   },
-  "durationToCreate": 106302098,
-  "durationCreation": 70164170,
+  "durationToCreate": 151352422,
+  "durationCreation": 71589592,
   "durationBackground": 66352861,
   "effectHint": "",
   "templateID": "",
@@ -94,9 +94,9 @@
   "soundEndTime": 0,
   "LastVideoInput": {
     "type": "preview_localmedia",
-    "name": "E:\\XiangsuProjects\\1998-Summer-QA-20261104\\Outputs\\Inputs\\night-original.jpg",
-    "index": 90,
-    "resourceUrl": "C:\\Users\\32440\\AppData\\Local\\DouyinAR\\Shared\\Resources\\CustomMedias\\b7a41ce6-a4b3-182f-132e-cdf0951d2a55.jpg"
+    "name": "E:\\XiangsuProjects\\1998-Summer-QA-20261104\\Outputs\\Inputs\\4.png",
+    "index": 89,
+    "resourceUrl": "E:\\XiangsuProjects\\1998-Summer-QA-20261104\\Outputs\\Inputs\\4.png"
   },
   "selectedIdList": [
     "amz:Guid(5235766738323728026, 17248936664971851656)"

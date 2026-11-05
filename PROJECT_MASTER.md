@@ -18,7 +18,20 @@
 
 原创图像处理、35mm彩色负片成像研究和真实纹理保留原则继续适用。“油画”描述色彩厚度及柔和层次，不授权绘画化、全局柔焦或丢失人脸细节。禁止用整体黄偏、统一降饱和、固定噪点或预设滤镜冒充胶片。
 
-Kodak Portra 400研究保留为明暗、色彩、肤色与胶片成像的技术参考，**不再作为唯一视觉目标或唯一验收依据**。作品名称不表示复刻某年乳剂；冲印、扫描和后期造成的视觉变化要与乳剂特性区分。本轮只登记标准，当前C1尚未按新标准验收，未实施任何对应画质优化。
+Kodak Portra 400研究保留为明暗、色彩、肤色与胶片成像的技术参考，**不再作为唯一视觉目标或唯一验收依据**。作品名称不表示复刻某年乳剂；冲印、扫描和后期造成的视觉变化要与乳剂特性区分。当前C1尚未按新标准验收；本轮只做渲染诊断和参考归档，未实施对应画质优化。
+
+用户随后正式确认[四宫格视觉参考](visual-standards/millennium-warm-dark-AI-concept-reference.png)，归档目录为`docs/visual-standards/`，必须标注 **「AI 概念参考，非像塑实际渲染成果」**。确认的八项要求为：
+
+1. 整体偏暗，具有温暖、柔软的氛围。
+2. 光线自然，亮部柔和，暗部浓郁且保留细节。
+3. 色彩厚实、沉稳，具有油画般层次，但不能变成真正的油画。
+4. 人物肤色自然，避免泛黄和过度美颜。
+5. 真实胶片的细腻颗粒与柔和光学质感。
+6. 不依赖特定场景，普通环境也有统一摄影风格。
+7. 不添加日期、边框、水印或装饰。
+8. 保持真实摄影感，禁止AI重新生成画面冒充滤镜效果。
+
+参考中的人物、房屋、街道、光源属于拍摄内容，不是滤镜生成元素；只研究色彩、明暗、颗粒和光学质感。概念图不是实际胶片型号证据或像塑验收成果，不可混入渲染证据。本轮归档原字节及SHA-256，不调整算法。优先完成当前诊断，停止等待ChatGPT检查；画质开发须另有明确任务。
 
 真实胶片与扫描输出必须区分。Kodak密度/曝光曲线不是屏幕RGB曲线；当前没有同景数字输入与标准Portra135扫描配对。参数属于工程假设，禁止宣称还原百分比或未经标定的胶片匹配成功。
 
@@ -32,7 +45,7 @@ Kodak Portra 400研究保留为明暗、色彩、肤色与胶片成像的技术�
 - Halation：原始输入高亮提取及5×5暖色邻域扩散；Bloom为引擎内置实现，不能冒充已导出其原创源码。
 - 颗粒：时钟驱动的程序噪声及亮度调制。Candidate 1的具体噪声与曲线参数见当前事实，不把其名称视作物理染料云模型。
 - 细节：现有输入已受ISP、磨皮、降噪或锐化影响，不能声称恢复原本不存在的信息。
-- 当前可读AUSL源档为`Source/C1-AUSL/1998胶片成像.omtl.txt`和`1998胶片颗粒.omtl.txt`，均为另存前C1文本材质的原字节副本；控制脚本仍为`Assets/Scripts/FilmProbe.ts`。像塑另存时自动将Assets下两份活动omtl改为原生TTEH二进制封装；没有人工改写算法。封装后的独立源码等价性未反解证明，不能沿用原文本哈希宣称新文件精确编译已通过。`开发资料`为早期稿，不得覆盖C1。
+- 当前可读AUSL源档为`Source/C1-AUSL/1998胶片成像.omtl.txt`和`1998胶片颗粒.omtl.txt`，均为另存前C1文本材质的原字节副本；控制脚本仍为`Assets/Scripts/FilmProbe.ts`。像塑另存时自动将Assets下两份活动omtl改为原生TTEH二进制封装；没有人工改写算法。封装后的独立源码等价性未反解证明，不能沿用原文本哈希宣称新文件精确编译已通过。2026-11-05诊断副本不复制Library冷打开，原生二进制材质实际输出及参数响应已验证；这与二进制反解或精确编译证书分别记录。`开发资料`为早期稿，不得覆盖C1。
 
 ## 协作与开发原则
 
@@ -44,15 +57,15 @@ Kodak Portra 400研究保留为明暗、色彩、肤色与胶片成像的技术�
 
 ## 文档权威位置
 
-当前唯一活动工程及记录根：`E:/XiangsuProjects/1998-Summer-C1-State-20261105/C1-Saved-Test`。它通过原生另存继承C1内存状态及既有Git历史。旧`Visible-Test`保留为冻结历史，不能把旧目录的三份记录当作新的实时状态。原V011/V02及既有证据保留。
+本轮唯一活动诊断工程/记录根：`E:/XiangsuProjects/1998-Summer-RenderDiag-20261105/RenderDiag-Test`，分支`codex/render-chain-diagnostic`。它从`d7bea3572ae5c1572de8b3f1736d5387dd842383`的C1-Saved-Test建立独立副本，没有复制Library。产品基线仍为只读保留的`E:/XiangsuProjects/1998-Summer-C1-State-20261105/C1-Saved-Test`，原C1及Visible-Test、V011/V02均不回写。
 
-本轮用户明确授权在独立副本保存状态；已保存并实际关闭/重新打开读取验证。新副本Git分支`codex/c1-state-unification`用于本轮核查，不自动合并main。后续任务仍按docs/SYNC_WORKFLOW.md同步。源码、参数落盘和视觉目标确认是不同结论，不代表新标准画质验收通过。
+本轮只做现有算法实际渲染诊断、临时输入强化及参考归档，不构成新产品版本或新画质候选。详见`docs/RENDER_CHAIN_DIAGNOSTIC_REPORT.md`。各模块最终贡献已证明；逐级GPU纹理依赖、颜色域、手机性能与新标准画质仍未确认。后续任务按docs/SYNC_WORKFLOW.md同步，不自动合并main、不开发V0.3、不发布。
 
 ## 当前实现快照
 
-同步任务：2026-11-05-c1-unification-delivery · 2026-11-05（Asia/Singapore）
+同步任务：2026-11-05-render-chain-diagnostic · 2026-11-05（Asia/Singapore）
 
-实现版本：Visible Candidate 1 / C1（状态已保存统一，仍未画质验收）。唯一活动根为E:/XiangsuProjects/1998-Summer-C1-State-20261105/C1-Saved-Test，分支codex/c1-state-unification。C1参数1/.6/true已落盘且实际重启读回；最终is_saved=true、is_changed=false、scene_dirty=false。重启曾再触发dirty但全部公开属性无差异，根因未确认。原Visible-Test冻结保留。
+实现版本：C1 / 渲染链路诊断快照（无画质升级）。活动诊断根E:/XiangsuProjects/1998-Summer-RenderDiag-20261105/RenderDiag-Test，codex/render-chain-diagnostic；保存干净，正常参数、freezeTime=true、探针boost/report=false。原C1 200文件不变。此快照保留；最新用户授权将在新的独立候选副本继续开发。
 
 执行顺序：
 
@@ -67,6 +80,6 @@ Kodak Portra 400研究保留为明暗、色彩、肤色与胶片成像的技术�
 - C1明暗：shadowLift=1.40、尺度.05，中灰.18，幂1.10，三次肩部，RGB limit=1.04/1.02/.98；肤色耦合/参考保护=.65/.55。均为工程参数，非Kodak拟合数据。
 - C1颗粒：三hash求和细噪声权重.72，低频value noise权重.28、尺度.52，30Hz虚拟颗粒时钟，彩噪.025，幅度系数.095；末端编码RGB叠加。
 - Halation：线性高亮smoothstep(.72,.96)，5×5权重，默认采样步长1像素/支持半径2，增益.50×.35，暖色比例[1,.16,.02]。
-- 采集口径：同一固定输入、颗粒时钟0，reset→1400ms稳定→录1秒→倒数第3帧解码。没有无损读回；近黑/近白及像素差不是胶片评分。
-- Bloom公开编辑态及重启回读：intensity=.242、threshold=.88、softKnee=.15、diffuse=2.5、fastMode=true、clamp=65513、白色；脚本请求clamp=3的旧差异保留，实际GPU参数和颜色域未确认。
 - 两份原始C1可读文本材质位于Source/C1-AUSL，SHA-256与基线53d14da相同；Assets对应omtl经像塑原生保存变为TTEH二进制，不沿用原文本哈希宣称封装后精确编译已验证。FilmProbe.ts原字节未变。
+- 本诊断实际运行Bloom getter：enabled=true/intensity=.242/threshold=.88/softKnee=.15/diffuse=2.5/clamp=3/fastMode=true；GPU域未知。
+- 临时强化_ColorStrength=3、_Exposure=-.65，其余C1正常。静态每组重置+1400ms稳定，原生录制2秒，第25帧PNG；动态录3秒、时域跳过首10帧。保存时boost/report=false，freezeTime=true。

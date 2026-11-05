@@ -1,0 +1,23 @@
+[
+  {
+    "guid": {
+      "a": "4e3675a9-37c6-f3c7-fec7-0a131c541b32",
+      "b": ""
+    },
+    "extraType": "ResItemJSScript",
+    "name": "RenderChainProbe",
+    "version": "0.1.0",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "resourceFilePath": "E:\\XiangsuProjects\\1998-Summer-RenderDiag-20261105\\RenderDiag-Test\\Assets\\Scripts\\RenderChainProbe.ts",
+    "references": [],
+    "scriptAnnotation": [],
+    "needCompile": true,
+    "isUserScript": true
+  }
+]

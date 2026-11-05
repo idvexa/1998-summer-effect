@@ -1,0 +1,1060 @@
+{
+  "kind": "scene",
+  "mode": "full",
+  "staticEditorData": true,
+  "renderGroupCount": 5,
+  "topLevelSceneObjectCount": 6,
+  "totalSceneObjectCount": 7,
+  "renderGroups": [
+    {
+      "name": "滤镜",
+      "topLevelObjectCount": 2,
+      "totalSceneObjectCount": 2,
+      "sceneObjects": [
+        {
+          "kind": "sceneObject",
+          "name": "相机",
+          "guid": "s1",
+          "visible": true,
+          "components": [
+            {
+              "kind": "component",
+              "type": "Transform",
+              "guid": "c1",
+              "properties": {
+                "enabled": true,
+                "localPosition": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 40
+                },
+                "localScale": {
+                  "x": 1,
+                  "y": 1,
+                  "z": 1
+                },
+                "eulerAngle": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                }
+              }
+            },
+            {
+              "kind": "component",
+              "type": "Camera",
+              "guid": "c2",
+              "properties": {
+                "enabled": true,
+                "renderLayer": {
+                  "hexadecimal": 1
+                },
+                "renderTexture": {
+                  "guid": "r1"
+                },
+                "depthRenderTexture": {
+                  "guid": "null"
+                },
+                "enableMask": false,
+                "maskTexture": {
+                  "guid": "r2"
+                },
+                "renderOrder": 0,
+                "viewport": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 1,
+                  "height": 1
+                },
+                "cameraType": {
+                  "type": "Enum",
+                  "data": "PERSPECTIVE",
+                  "options": [
+                    "PERSPECTIVE",
+                    "ORTHO"
+                  ]
+                },
+                "orthoHeight": 1,
+                "physicalFovy": false,
+                "fov": 60,
+                "near": 0.1,
+                "far": 1000,
+                "clearType": {
+                  "type": "Enum",
+                  "data": "DEPTH",
+                  "options": [
+                    "COLOR_DEPTH",
+                    "COLOR",
+                    "DEPTH",
+                    "DEPTH_STENCIL",
+                    "COLOR_DEPTH_STENCIL",
+                    "DONT",
+                    "STENCIL",
+                    "COLOR_STENCIL",
+                    "TEXTURE",
+                    "TEXTURE_DEPTH"
+                  ]
+                },
+                "clearColor": {
+                  "r": 0,
+                  "g": 0,
+                  "b": 0,
+                  "a": 1
+                },
+                "inputTexture": {
+                  "guid": "null"
+                }
+              }
+            }
+          ],
+          "componentTypes": [
+            "Transform",
+            "Camera"
+          ],
+          "childCount": 0,
+          "renderOrder": 0
+        },
+        {
+          "kind": "sceneObject",
+          "name": "滤镜",
+          "guid": "s2",
+          "visible": true,
+          "components": [
+            {
+              "kind": "component",
+              "type": "Transform",
+              "guid": "c3",
+              "properties": {
+                "enabled": true,
+                "localPosition": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 40
+                },
+                "localScale": {
+                  "x": 1,
+                  "y": 1,
+                  "z": 1
+                },
+                "eulerAngle": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                }
+              }
+            },
+            {
+              "kind": "component",
+              "type": "Filter",
+              "guid": "c4",
+              "properties": {
+                "enabled": false,
+                "lutEnabled": true,
+                "lutTexture": {
+                  "guid": "r3"
+                },
+                "intensity": 1,
+                "externalIntensity": 1,
+                "colorCorrEnabled": false,
+                "exposure": 0,
+                "contrast": 0,
+                "brightness": 0,
+                "saturation": 0,
+                "temperature": 0,
+                "tint": 0
+              }
+            }
+          ],
+          "componentTypes": [
+            "Transform",
+            "Filter"
+          ],
+          "childCount": 0,
+          "renderOrder": 1
+        }
+      ],
+      "guid": "s3",
+      "type": "Filter",
+      "enabled": true,
+      "hierarchySorting": true
+    },
+    {
+      "name": "2D 前景",
+      "topLevelObjectCount": 1,
+      "totalSceneObjectCount": 2,
+      "sceneObjects": [
+        {
+          "kind": "sceneObject",
+          "name": "2D 摄像机",
+          "guid": "s4",
+          "visible": true,
+          "components": [
+            {
+              "kind": "component",
+              "type": "Transform",
+              "guid": "c5",
+              "properties": {
+                "enabled": true,
+                "localPosition": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 40
+                },
+                "localScale": {
+                  "x": 1,
+                  "y": 1,
+                  "z": 1
+                },
+                "eulerAngle": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                }
+              }
+            },
+            {
+              "kind": "component",
+              "type": "Camera",
+              "guid": "c6",
+              "properties": {
+                "enabled": true,
+                "renderLayer": {
+                  "hexadecimal": 1
+                },
+                "renderTexture": {
+                  "guid": "r1"
+                },
+                "depthRenderTexture": {
+                  "guid": "null"
+                },
+                "enableMask": false,
+                "maskTexture": {
+                  "guid": "r2"
+                },
+                "renderOrder": 0,
+                "viewport": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 1,
+                  "height": 1
+                },
+                "cameraType": {
+                  "type": "Enum",
+                  "data": "ORTHO",
+                  "options": [
+                    "PERSPECTIVE",
+                    "ORTHO"
+                  ]
+                },
+                "orthoHeight": 20,
+                "physicalFovy": false,
+                "fov": 60,
+                "near": 0.1,
+                "far": 1000,
+                "clearType": {
+                  "type": "Enum",
+                  "data": "DEPTH",
+                  "options": [
+                    "COLOR_DEPTH",
+                    "COLOR",
+                    "DEPTH",
+                    "DEPTH_STENCIL",
+                    "COLOR_DEPTH_STENCIL",
+                    "DONT",
+                    "STENCIL",
+                    "COLOR_STENCIL",
+                    "TEXTURE",
+                    "TEXTURE_DEPTH"
+                  ]
+                },
+                "clearColor": {
+                  "r": 0,
+                  "g": 0,
+                  "b": 0,
+                  "a": 1
+                },
+                "inputTexture": {
+                  "guid": "null"
+                }
+              }
+            }
+          ],
+          "componentTypes": [
+            "Transform",
+            "Camera"
+          ],
+          "childCount": 1,
+          "children": [
+            {
+              "kind": "sceneObject",
+              "name": "画面特效",
+              "guid": "s5",
+              "visible": false,
+              "components": [
+                {
+                  "kind": "component",
+                  "type": "ScreenTransform",
+                  "guid": "c7",
+                  "properties": {
+                    "kind": "component",
+                    "properties": {
+                      "enabled": true,
+                      "horizontalConstraint": {
+                        "type": "Enum",
+                        "data": "FIXED",
+                        "options": [
+                          "STRETCH",
+                          "FIXED",
+                          "LEFT",
+                          "RIGHT",
+                          "LEFT_AND_FIXED",
+                          "RIGHT_AND_FIXED",
+                          "LEFT_AND_RIGHT",
+                          "INVALID"
+                        ]
+                      },
+                      "verticalConstraint": {
+                        "type": "Enum",
+                        "data": "FIXED",
+                        "options": [
+                          "STRETCH",
+                          "FIXED",
+                          "BOTTOM",
+                          "TOP",
+                          "BOTTOM_AND_FIXED",
+                          "TOP_AND_FIXED",
+                          "BOTTOM_AND_TOP",
+                          "INVALID"
+                        ]
+                      },
+                      "offsets": {
+                        "x": -360,
+                        "y": 360,
+                        "z": -640,
+                        "w": 640
+                      },
+                      "anchoredPosition": {
+                        "x": 0,
+                        "y": 0
+                      },
+                      "sizeDelta": {
+                        "x": 720,
+                        "y": 1280
+                      },
+                      "pivot": {
+                        "x": 0.5,
+                        "y": 0.5
+                      },
+                      "rotation": 0,
+                      "scale": {
+                        "x": 1,
+                        "y": 1
+                      },
+                      "pixelsPerUnit": 32,
+                      "anchors": {
+                        "x": 0.5,
+                        "y": 0.5,
+                        "z": 0.5,
+                        "w": 0.5
+                      }
+                    }
+                  }
+                },
+                {
+                  "kind": "component",
+                  "type": "Image",
+                  "guid": "c8",
+                  "properties": {
+                    "kind": "component",
+                    "properties": {
+                      "enabled": true,
+                      "sharedMaterial": {
+                        "guid": "r4"
+                      },
+                      "texture": {
+                        "guid": "r5"
+                      },
+                      "segTex": {
+                        "guid": "undefined"
+                      },
+                      "segBlendMode": {
+                        "type": "Enum",
+                        "data": "NORMAL",
+                        "options": [
+                          "DISABLED",
+                          "NORMAL",
+                          "MULTIPLY",
+                          "SCREEN",
+                          "AVERAGE",
+                          "LINEAR_DODGE_HARD",
+                          "ALPHA_PREMULTIPLY",
+                          "GLASS",
+                          "TRANSMISSION",
+                          "COLOR_BURN",
+                          "LINEAR_BURN",
+                          "COLOR_DODGE",
+                          "OVERLAY",
+                          "SOFT_LIGHT",
+                          "HARD_LIGHT",
+                          "VIVID_LIGHT",
+                          "LINEAR_LIGHT",
+                          "PIN_LIGHT",
+                          "HARD_MIX",
+                          "DIFFERENCE",
+                          "EXCLUSION",
+                          "DISSOLVE",
+                          "DARKER_COLOR",
+                          "LIGHTER_COLOR",
+                          "SUBTRACT",
+                          "DIVIDE",
+                          "HUE",
+                          "SATURATION",
+                          "COLOR",
+                          "LUMINOSITY",
+                          "COLORED_GLASS",
+                          "ALPHA_TEST",
+                          "LINEAR_DODGE",
+                          "DARKEN",
+                          "LIGHTEN",
+                          "MULTIPLY_SOFT",
+                          "SCREEN_SOFT",
+                          "AVERAGE_SOFT",
+                          "FROM_SHADER",
+                          "NORMAL_LEGACY",
+                          "TRANSPARENT_LEGACY",
+                          "COLORED_GLASS_LEGACY",
+                          "GLASS_LEGACY",
+                          "DARKEN_LEGACY",
+                          "MULTIPLY_LEGACY",
+                          "COLOR_BURN_LEGACY",
+                          "LIGHTEN_LEGACY",
+                          "SCREEN_LEGACY",
+                          "COLOR_DODGE_LEGACY",
+                          "LINEAR_DODGE_LEGACY",
+                          "OVERLAY_LEGACY",
+                          "SOFT_LIGHT_LEGACY",
+                          "DIFFERENCE_LEGACY",
+                          "EXCLUSION_LEGACY",
+                          "PARTICLE_ADD_LEGACY",
+                          "PARTICLE_NORMAL_LEGACY",
+                          "PARTICLE_PREMULTIPLY_NORMAL_LEGACY",
+                          "PARTICLE_PREMULTIPLY_ADD_LEGACY",
+                          "GAN_TRANSPARENT_LEGACY",
+                          "PREMULTIPLY_ALPHA_LEGACY",
+                          "FACEMASK_ADD"
+                        ]
+                      },
+                      "segRadius": 0.5,
+                      "segSoftness": 0.5,
+                      "blendMode": {
+                        "type": "Enum",
+                        "data": "Normal",
+                        "options": [
+                          "Normal",
+                          "Darken",
+                          "Multiply",
+                          "ColorBurn",
+                          "LinearBurn",
+                          "Lighten",
+                          "Screen",
+                          "ColorDodge",
+                          "LinearDodge",
+                          "Overlay",
+                          "SoftLight",
+                          "HardLight",
+                          "VividLight",
+                          "LinearLight",
+                          "PinLight",
+                          "HardMix",
+                          "Difference",
+                          "Exclusion"
+                        ]
+                      },
+                      "opacity": 1,
+                      "color": {
+                        "r": 1,
+                        "g": 1,
+                        "b": 1,
+                        "a": 1
+                      },
+                      "size": {
+                        "x": 10,
+                        "y": 10
+                      },
+                      "pivot": {
+                        "x": 0.5,
+                        "y": 0.5
+                      },
+                      "flipX": false,
+                      "flipY": false,
+                      "drawMode": {
+                        "type": "Enum",
+                        "data": "Normal",
+                        "options": [
+                          "Normal",
+                          "Tiled",
+                          "Filled",
+                          "Ellipse"
+                        ]
+                      },
+                      "stretchMode": {
+                        "type": "Enum",
+                        "data": "Fit",
+                        "options": [
+                          "Fit",
+                          "FitWidth",
+                          "FitHeight",
+                          "Stretch",
+                          "Fill",
+                          "FillAndCut"
+                        ]
+                      },
+                      "filledType": {
+                        "type": "Enum",
+                        "data": "Horizontal",
+                        "options": [
+                          "Horizontal",
+                          "Vertical",
+                          "Radial"
+                        ]
+                      },
+                      "startPoint": 0,
+                      "filledRange": 1,
+                      "ellipseX": 1,
+                      "ellipseY": 1
+                    }
+                  }
+                }
+              ],
+              "componentTypes": [
+                "ScreenTransform",
+                "Image"
+              ],
+              "childCount": 0,
+              "properties": {
+                "kind": "sceneObject"
+              },
+              "renderOrder": 3
+            }
+          ],
+          "renderOrder": 2
+        }
+      ],
+      "guid": "s6",
+      "type": "Foreground",
+      "enabled": true,
+      "hierarchySorting": true
+    },
+    {
+      "name": "后处理",
+      "topLevelObjectCount": 1,
+      "totalSceneObjectCount": 1,
+      "sceneObjects": [
+        {
+          "kind": "sceneObject",
+          "name": "1998年的夏天",
+          "guid": "s7",
+          "visible": true,
+          "components": [
+            {
+              "kind": "component",
+              "type": "Transform",
+              "guid": "c9",
+              "properties": {
+                "enabled": true,
+                "localPosition": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 40
+                },
+                "localScale": {
+                  "x": 1,
+                  "y": 1,
+                  "z": 1
+                },
+                "eulerAngle": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                }
+              }
+            },
+            {
+              "kind": "component",
+              "type": "Camera",
+              "guid": "c10",
+              "properties": {
+                "enabled": true,
+                "renderLayer": {
+                  "hexadecimal": 1
+                },
+                "renderTexture": {
+                  "guid": "r1"
+                },
+                "depthRenderTexture": {
+                  "guid": "null"
+                },
+                "enableMask": false,
+                "maskTexture": {
+                  "guid": "r2"
+                },
+                "renderOrder": 0,
+                "viewport": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 1,
+                  "height": 1
+                },
+                "cameraType": {
+                  "type": "Enum",
+                  "data": "PERSPECTIVE",
+                  "options": [
+                    "PERSPECTIVE",
+                    "ORTHO"
+                  ]
+                },
+                "orthoHeight": 1,
+                "physicalFovy": false,
+                "fov": 60,
+                "near": 0.1,
+                "far": 1000,
+                "clearType": {
+                  "type": "Enum",
+                  "data": "DEPTH",
+                  "options": [
+                    "COLOR_DEPTH",
+                    "COLOR",
+                    "DEPTH",
+                    "DEPTH_STENCIL",
+                    "COLOR_DEPTH_STENCIL",
+                    "DONT",
+                    "STENCIL",
+                    "COLOR_STENCIL",
+                    "TEXTURE",
+                    "TEXTURE_DEPTH"
+                  ]
+                },
+                "clearColor": {
+                  "r": 0,
+                  "g": 0,
+                  "b": 0,
+                  "a": 1
+                },
+                "inputTexture": {
+                  "guid": "null"
+                }
+              }
+            },
+            {
+              "kind": "component",
+              "type": "PostProcess",
+              "guid": "c11",
+              "properties": {
+                "enabled": true,
+                "postProcessList": [
+                  {
+                    "type": "Enum",
+                    "data": "Custom",
+                    "options": [
+                      "Bloom",
+                      "FXAA",
+                      "ChromaticAberration",
+                      "Distort",
+                      "Grain",
+                      "Vignette",
+                      "LensFlare",
+                      "MotionBlur",
+                      "BokehBlur",
+                      "Custom"
+                    ]
+                  }
+                ],
+                "custom": {
+                  "enabled": true,
+                  "_material": {
+                    "guid": "r6"
+                  },
+                  "_passGraphMaterial": null
+                }
+              }
+            },
+            {
+              "kind": "component",
+              "type": "FilmProbe",
+              "guid": "c12",
+              "properties": {
+                "enabled": true,
+                "resGuid": "r7",
+                "effectOn": true,
+                "colorOn": true,
+                "grainOn": true,
+                "bloomOn": true,
+                "halationOn": true,
+                "strength": 1,
+                "colorStrength": 1,
+                "exposure": 0.05,
+                "grainStrength": 0.6,
+                "grainSize": 1,
+                "bloomStrength": 0.22,
+                "halationStrength": 0.35,
+                "glowScale": 1,
+                "diagnosticMode": 0,
+                "freezeTime": true,
+                "profile": false,
+                "material": {
+                  "guid": "r6"
+                },
+                "grainMaterial": {
+                  "guid": "r8"
+                },
+                "bloomHost": {
+                  "guid": "r9"
+                }
+              }
+            },
+            {
+              "kind": "component",
+              "type": "RenderChainProbe",
+              "guid": "c19",
+              "properties": {
+                "enabled": true,
+                "resGuid": "r11",
+                "imaging": {
+                  "guid": "r6"
+                },
+                "grain": {
+                  "guid": "r8"
+                },
+                "bloomHost": {
+                  "guid": "r9"
+                },
+                "boost": false,
+                "colorGain": 3,
+                "boostExposure": -0.65,
+                "report": false
+              }
+            }
+          ],
+          "componentTypes": [
+            "Transform",
+            "Camera",
+            "PostProcess",
+            "FilmProbe",
+            "RenderChainProbe"
+          ],
+          "childCount": 0,
+          "renderOrder": 4
+        }
+      ],
+      "guid": "s8",
+      "type": "PostEffect",
+      "enabled": true,
+      "hierarchySorting": true
+    },
+    {
+      "name": "后处理 (1)",
+      "topLevelObjectCount": 1,
+      "totalSceneObjectCount": 1,
+      "sceneObjects": [
+        {
+          "kind": "sceneObject",
+          "name": "光学泛光",
+          "guid": "s9",
+          "visible": true,
+          "components": [
+            {
+              "kind": "component",
+              "type": "Transform",
+              "guid": "c13",
+              "properties": {
+                "enabled": true,
+                "localPosition": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 40
+                },
+                "localScale": {
+                  "x": 1,
+                  "y": 1,
+                  "z": 1
+                },
+                "eulerAngle": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                }
+              }
+            },
+            {
+              "kind": "component",
+              "type": "Camera",
+              "guid": "c14",
+              "properties": {
+                "enabled": true,
+                "renderLayer": {
+                  "hexadecimal": 1
+                },
+                "renderTexture": {
+                  "guid": "r1"
+                },
+                "depthRenderTexture": {
+                  "guid": "null"
+                },
+                "enableMask": false,
+                "maskTexture": {
+                  "guid": "r2"
+                },
+                "renderOrder": 0,
+                "viewport": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 1,
+                  "height": 1
+                },
+                "cameraType": {
+                  "type": "Enum",
+                  "data": "PERSPECTIVE",
+                  "options": [
+                    "PERSPECTIVE",
+                    "ORTHO"
+                  ]
+                },
+                "orthoHeight": 1,
+                "physicalFovy": false,
+                "fov": 60,
+                "near": 0.1,
+                "far": 1000,
+                "clearType": {
+                  "type": "Enum",
+                  "data": "DEPTH",
+                  "options": [
+                    "COLOR_DEPTH",
+                    "COLOR",
+                    "DEPTH",
+                    "DEPTH_STENCIL",
+                    "COLOR_DEPTH_STENCIL",
+                    "DONT",
+                    "STENCIL",
+                    "COLOR_STENCIL",
+                    "TEXTURE",
+                    "TEXTURE_DEPTH"
+                  ]
+                },
+                "clearColor": {
+                  "r": 0,
+                  "g": 0,
+                  "b": 0,
+                  "a": 1
+                },
+                "inputTexture": {
+                  "guid": "null"
+                }
+              }
+            },
+            {
+              "kind": "component",
+              "type": "PostProcess",
+              "guid": "c15",
+              "properties": {
+                "enabled": true,
+                "postProcessList": [
+                  {
+                    "type": "Enum",
+                    "data": "Bloom",
+                    "options": [
+                      "Bloom",
+                      "FXAA",
+                      "ChromaticAberration",
+                      "Distort",
+                      "Grain",
+                      "Vignette",
+                      "LensFlare",
+                      "MotionBlur",
+                      "BokehBlur",
+                      "Custom"
+                    ]
+                  }
+                ],
+                "bloom": {
+                  "enabled": true,
+                  "pBloomColor": {
+                    "r": 1,
+                    "g": 1,
+                    "b": 1,
+                    "a": 1
+                  },
+                  "pBloomIntensity": 0.242,
+                  "pBloomThreshold": 0.88,
+                  "pBloomSoftknee": 0.15,
+                  "pBloomClamp": 65513,
+                  "pBloomAnamorphicRatio": 0,
+                  "pBloomFastMode": true,
+                  "pBloomDiffuse": 2.5
+                }
+              }
+            }
+          ],
+          "componentTypes": [
+            "Transform",
+            "Camera",
+            "PostProcess"
+          ],
+          "childCount": 0,
+          "renderOrder": 5
+        }
+      ],
+      "guid": "s10",
+      "type": "PostEffect",
+      "enabled": true,
+      "hierarchySorting": true
+    },
+    {
+      "name": "后处理 (2)",
+      "topLevelObjectCount": 1,
+      "totalSceneObjectCount": 1,
+      "sceneObjects": [
+        {
+          "kind": "sceneObject",
+          "name": "胶片颗粒",
+          "guid": "s11",
+          "visible": true,
+          "components": [
+            {
+              "kind": "component",
+              "type": "Transform",
+              "guid": "c16",
+              "properties": {
+                "enabled": true,
+                "localPosition": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 40
+                },
+                "localScale": {
+                  "x": 1,
+                  "y": 1,
+                  "z": 1
+                },
+                "eulerAngle": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                }
+              }
+            },
+            {
+              "kind": "component",
+              "type": "Camera",
+              "guid": "c17",
+              "properties": {
+                "enabled": true,
+                "renderLayer": {
+                  "hexadecimal": 1
+                },
+                "renderTexture": {
+                  "guid": "r1"
+                },
+                "depthRenderTexture": {
+                  "guid": "null"
+                },
+                "enableMask": false,
+                "maskTexture": {
+                  "guid": "r2"
+                },
+                "renderOrder": 0,
+                "viewport": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 1,
+                  "height": 1
+                },
+                "cameraType": {
+                  "type": "Enum",
+                  "data": "PERSPECTIVE",
+                  "options": [
+                    "PERSPECTIVE",
+                    "ORTHO"
+                  ]
+                },
+                "orthoHeight": 1,
+                "physicalFovy": false,
+                "fov": 60,
+                "near": 0.1,
+                "far": 1000,
+                "clearType": {
+                  "type": "Enum",
+                  "data": "DEPTH",
+                  "options": [
+                    "COLOR_DEPTH",
+                    "COLOR",
+                    "DEPTH",
+                    "DEPTH_STENCIL",
+                    "COLOR_DEPTH_STENCIL",
+                    "DONT",
+                    "STENCIL",
+                    "COLOR_STENCIL",
+                    "TEXTURE",
+                    "TEXTURE_DEPTH"
+                  ]
+                },
+                "clearColor": {
+                  "r": 0,
+                  "g": 0,
+                  "b": 0,
+                  "a": 1
+                },
+                "inputTexture": {
+                  "guid": "null"
+                }
+              }
+            },
+            {
+              "kind": "component",
+              "type": "PostProcess",
+              "guid": "c18",
+              "properties": {
+                "enabled": true,
+                "postProcessList": [
+                  {
+                    "type": "Enum",
+                    "data": "Custom",
+                    "options": [
+                      "Bloom",
+                      "FXAA",
+                      "ChromaticAberration",
+                      "Distort",
+                      "Grain",
+                      "Vignette",
+                      "LensFlare",
+                      "MotionBlur",
+                      "BokehBlur",
+                      "Custom"
+                    ]
+                  }
+                ],
+                "custom": {
+                  "enabled": true,
+                  "_material": {
+                    "guid": "r8"
+                  },
+                  "_passGraphMaterial": null
+                }
+              }
+            }
+          ],
+          "componentTypes": [
+            "Transform",
+            "Camera",
+            "PostProcess"
+          ],
+          "childCount": 0,
+          "renderOrder": 6
+        }
+      ],
+      "guid": "s12",
+      "type": "PostEffect",
+      "enabled": true,
+      "hierarchySorting": true
+    }
+  ]
+}

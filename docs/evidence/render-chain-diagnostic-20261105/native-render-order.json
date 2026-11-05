@@ -1,0 +1,92 @@
+[
+  {
+    "name": "滤镜",
+    "type": {
+      "__class": "EffectNodeTag",
+      "value": "Filter"
+    },
+    "renderOrder": "2001",
+    "input": {
+      "localId": "1",
+      "path": "share://input.texture"
+    },
+    "output": [
+      {
+        "localId": "1",
+        "path": "00000000-0000-0000-0000-000000000009"
+      }
+    ]
+  },
+  {
+    "name": "2D 前景",
+    "type": {
+      "__class": "EffectNodeTag",
+      "value": "Other"
+    },
+    "renderOrder": "9001",
+    "input": {
+      "localId": "1",
+      "path": "share://input.texture"
+    },
+    "output": [
+      {
+        "localId": "1",
+        "path": "00000000-0000-0000-0000-000000000009"
+      }
+    ]
+  },
+  {
+    "name": "后处理",
+    "type": {
+      "__class": "EffectNodeTag",
+      "value": "Other"
+    },
+    "renderOrder": "10001",
+    "input": {
+      "localId": "1",
+      "path": "share://input.texture"
+    },
+    "output": [
+      {
+        "localId": "1",
+        "path": "00000000-0000-0000-0000-000000000009"
+      }
+    ]
+  },
+  {
+    "name": "后处理 (1)",
+    "type": {
+      "__class": "EffectNodeTag",
+      "value": "Other"
+    },
+    "renderOrder": "10002",
+    "input": {
+      "localId": "1",
+      "path": "share://input.texture"
+    },
+    "output": [
+      {
+        "localId": "1",
+        "path": "00000000-0000-0000-0000-000000000009"
+      }
+    ]
+  },
+  {
+    "name": "后处理 (2)",
+    "type": {
+      "__class": "EffectNodeTag",
+      "value": "Other"
+    },
+    "renderOrder": "10003",
+    "input": {
+      "localId": "1",
+      "path": "share://input.texture"
+    },
+    "output": [
+      {
+        "localId": "1",
+        "path": "00000000-0000-0000-0000-000000000009"
+      }
+    ]
+  }
+]
